@@ -444,11 +444,13 @@ function askName(tok: number): Promise<Person> {
       ear.abort();
       namesBox.hidden = true;
       listenBox.hidden = true;
+      body.classList.remove('asking');
       p ? resolve(p) : reject(new Aborted());
     };
     pick = (p) => finish(p);
     cancelAsk = () => finish(null);
     namesBox.hidden = false;
+    body.classList.add('asking');
 
     const round = () => {
       if (busy || finished) return;
@@ -563,7 +565,7 @@ function endCall(withTone: boolean) {
   phone.classList.remove('ringing');
   namesBox.hidden = true;
   listenBox.hidden = true;
-  body.classList.remove('in-call');
+  body.classList.remove('in-call', 'asking');
 }
 
 $('callBtn').addEventListener('click', () => void call());
@@ -650,4 +652,4 @@ addEventListener('keydown', (e) => {
 });
 
 // Für automatische Tests
-Object.assign(window, { __show: { people, call, setScene, enterRoom, shakeGlobe, matchName, ear } });
+Object.assign(window, { __show: { people, call, setScene, enterRoom, shakeGlobe, matchName, ear, media: { voice, introVoice, lips } } });

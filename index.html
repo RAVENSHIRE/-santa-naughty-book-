@@ -40,6 +40,7 @@
     <!-- Bedienoberfläche, immer im sichtbaren Bereich -->
     <div id="ui">
       <p id="deskHint" class="hint scene-desk">Tippe auf die Schneekugel</p>
+      <p class="rotate-hint scene-desk">📱 Quer halten für das beste Bild</p>
       <button id="skipIntro" class="ghost scene-intro">Überspringen ›</button>
 
       <div id="caption" class="caption scene-room"></div>
@@ -55,13 +56,16 @@
           <span id="phoneTimer">00:00</span>
           <button id="hangupBtn" class="hangup" aria-label="Auflegen">Auflegen</button>
         </div>
-        <div id="listen" class="listen" data-state="idle" hidden>
-          <button id="micBtn" class="mic-btn" aria-label="Tippen und Namen sagen">
-            <span class="mic-ring"></span><span class="mic-ico">🎙️</span>
-          </button>
-          <span id="listenText">Sag deinen Namen …</span>
+        <!-- unten gestapelt: Namen zum Antippen über dem Mikrofon – überlappen sich nie -->
+        <div class="phone-bottom">
+          <div id="names" class="names" hidden></div>
+          <div id="listen" class="listen" data-state="idle" hidden>
+            <button id="micBtn" class="mic-btn" aria-label="Tippen und Namen sagen">
+              <span class="mic-ring"></span><span class="mic-ico">🎙️</span>
+            </button>
+            <span id="listenText">Sag deinen Namen …</span>
+          </div>
         </div>
-        <div id="names" class="names" hidden></div>
       </div>
 
       <div id="help" class="help" hidden>

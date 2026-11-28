@@ -139,7 +139,10 @@
    "id": "roger",
    "name": "Roger",
    "names": [
-    "Roger"
+    "Roger",
+    "Rodscher",
+    "Rotscher",
+    "Rocher"
    ],
    "title": "Der sparsame Superbanker",
    "audio": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261127_221602_69456011-efa9-4d86-a9f6-c4200f329897.mp3",
@@ -607,7 +610,8 @@
    "name": "Simon",
    "names": [
     "Simon",
-    "Simi"
+    "Simi",
+    "Simu"
    ],
    "title": "Der enttarnte Geheimagent auf der Vespa",
    "audio": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261127_221603_a49ed47e-08c8-4431-bddc-0db519e70711.mp3",
@@ -945,7 +949,9 @@
     "Mathias",
     "Matias",
     "Matze",
-    "Thias"
+    "Thias",
+    "Mättu",
+    "Mätthu"
    ],
    "title": "Der charmante Zahlenkönig",
    "audio": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261127_221602_3191795a-5b7d-4591-a67a-d017f0bd73b2.mp3",
@@ -1106,7 +1112,8 @@
     "Thomas",
     "Tomas",
     "Tom",
-    "Tommy"
+    "Tommy",
+    "Tomi"
    ],
    "title": "Der Vielflieger",
    "audio": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261127_221640_41cf95cc-6d39-4f26-8a4a-e7dd8b4f3dd3.mp3",
@@ -1254,7 +1261,8 @@
    "id": "diego",
    "name": "Diego",
    "names": [
-    "Diego"
+    "Diego",
+    "Djego"
    ],
    "title": "Der Chef, der seinen Chefposten verloren hat",
    "audio": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261127_221640_ec5dc63c-05e5-4252-a972-01cb729388e1.mp3",

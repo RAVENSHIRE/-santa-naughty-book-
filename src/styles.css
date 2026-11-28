@@ -238,21 +238,36 @@ body[data-scene='room'].arriving .call-bar { opacity: 0; transform: translate(-5
   backdrop-filter: blur(8px);
   font: 600 clamp(14px, 1.3vw, 20px) var(--sans);
   white-space: nowrap;
+  max-width: 96vw;
   animation: dropIn 0.6s var(--soft) both;
 }
+#phoneState { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+@media (max-width: 520px) { .phone-top { gap: 0.6em; padding-left: 0.9em; font-size: 13px; } }
 @keyframes dropIn { from { opacity: 0; transform: translate(-50%, -140%); } to { opacity: 1; transform: translate(-50%, 0); } }
 #phoneTimer { font-variant-numeric: tabular-nums; opacity: 0.75; }
 .live-dot { width: 0.65em; height: 0.65em; border-radius: 50%; background: var(--green); box-shadow: 0 0 10px var(--green); }
 .phone-ui.ringing .live-dot { background: var(--gold); box-shadow: 0 0 10px var(--gold); animation: blink 0.6s steps(2) infinite; }
 @keyframes blink { 50% { opacity: 0.2; } }
-.hangup { border: 0; border-radius: 999px; padding: 0.35em 1em; background: var(--red); color: #fff; font-weight: 700; }
+.hangup { flex: none; min-height: 38px; border: 0; border-radius: 999px; padding: 0.4em 1.1em; background: var(--red); color: #fff; font-weight: 700; }
+
+/* unten gestapelt: Namen über dem Mikrofon */
+.phone-bottom {
+  position: absolute;
+  left: 50%;
+  bottom: max(3vh, env(safe-area-inset-bottom));
+  transform: translateX(-50%);
+  width: min(94vw, 1100px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: min(1.6vh, 12px);
+  pointer-events: none;
+}
+/* Während er nach dem Namen fragt, stehen die Untertitel oben – unten sind Mikrofon und Namen */
+body.asking .caption { bottom: auto; top: calc(3vh + 64px); }
 
 /* Zuhören: grosser Mikrofon-Knopf + Text */
 .listen {
-  position: absolute;
-  left: 50%;
-  bottom: 5vh;
-  transform: translateX(-50%);
   display: flex;
   align-items: center;
   gap: 0.8em;
@@ -264,7 +279,7 @@ body[data-scene='room'].arriving .call-bar { opacity: 0; transform: translate(-5
   font: 600 clamp(15px, 1.7vw, 26px) var(--sans);
   animation: riseIn 0.45s var(--soft) both;
 }
-@keyframes riseIn { from { opacity: 0; transform: translate(-50%, 20px); } to { opacity: 1; transform: translate(-50%, 0); } }
+@keyframes riseIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: none; } }
 .mic-btn {
   position: relative;
   flex: none;
@@ -289,15 +304,11 @@ body[data-scene='room'].arriving .call-bar { opacity: 0; transform: translate(-5
 .listen[data-state='busy'] .mic-btn { opacity: 0.45; }
 
 .names {
-  position: absolute;
-  left: 50%;
-  bottom: 15vh;
-  transform: translateX(-50%);
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
   gap: 0.6em;
-  width: min(92vw, 1100px);
+  width: 100%;
   animation: fadeIn 0.6s ease 0.2s both;
 }
 @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
@@ -314,7 +325,9 @@ body[data-scene='room'].arriving .call-bar { opacity: 0; transform: translate(-5
 .help {
   position: absolute;
   left: 2vw;
-  top: 2vh;
+  top: calc(3vh + 64px);
+  max-height: calc(100vh - 3vh - 80px);
+  overflow: auto;
   max-width: 460px;
   padding: 0.8em 1em;
   border-radius: 12px;
@@ -323,7 +336,10 @@ body[data-scene='room'].arriving .call-bar { opacity: 0; transform: translate(-5
   line-height: 1.5;
 }
 .help-row { margin-top: 0.5em; display: flex; gap: 0.6em; align-items: center; flex-wrap: wrap; }
-.small-btn { border: 1px solid rgba(255, 255, 255, 0.3); border-radius: 8px; background: rgba(255, 255, 255, 0.08); padding: 0.3em 0.7em; font-size: 13px; }
+.small-btn { min-height: 34px; border: 1px solid rgba(255, 255, 255, 0.3); border-radius: 8px; background: rgba(255, 255, 255, 0.08); padding: 0.35em 0.8em; font-size: 13px; }
+/* Hochformat auf dem Handy: freundlicher Hinweis zum Drehen */
+.rotate-hint { display: none; position: absolute; top: 3vh; left: 50%; transform: translateX(-50%); margin: 0; padding: 0.5em 1em; border-radius: 999px; background: var(--glass); font: 600 14px var(--sans); white-space: nowrap; pointer-events: none; }
+@media (orientation: portrait) and (max-width: 760px) { .rotate-hint { display: block; } }
 #micTestOut { opacity: 0.85; }
 
 .fade { position: absolute; inset: 0; background: #05080f; opacity: 0; pointer-events: none; transition: opacity 0.7s ease; }
