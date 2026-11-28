@@ -1,6 +1,7 @@
 import './styles.css';
 import show from './show.json';
 import { matchName } from './names';
+import { ear, primeMic, explain, isFatal } from './ear';
 import * as sfx from './sfx';
 
 /* ======================================================================
@@ -11,6 +12,8 @@ interface Line {
   audio: string;
   text: string;
   cues?: Cue[];
+  /** lippensynchroner Clip (mit Ton) – wenn vorhanden, spricht der Samichlaus sichtbar mit */
+  video?: string;
 }
 interface Person extends Line {
   id: string;
@@ -28,24 +31,31 @@ const closing = show.closing as Line;
 const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
 const body = document.body;
 const stage = $('stage');
+const desk = $('desk');
 const deskImg = $<HTMLImageElement>('deskImg');
 const globe = $<HTMLButtonElement>('globe');
 const globeImg = globe.querySelector('.globe-img') as HTMLElement;
 const globeSnow = $<HTMLCanvasElement>('globeSnow');
 const deskSnow = $<HTMLCanvasElement>('deskSnow');
 const introVideo = $<HTMLVideoElement>('introVideo');
+const room = $('room');
 const idleVideo = $<HTMLVideoElement>('idleVideo');
 const talkVideo = $<HTMLVideoElement>('talkVideo');
+const lips = [$<HTMLVideoElement>('lipA'), $<HTMLVideoElement>('lipB')];
+const glow = $('glow');
 const caption = $('caption');
 const phone = $('phone');
 const phoneState = $('phoneState');
 const phoneTimer = $('phoneTimer');
 const listenBox = $('listen');
 const listenText = $('listenText');
+const micBtn = $<HTMLButtonElement>('micBtn');
 const namesBox = $('names');
 const fade = $('fade');
 const loading = $('loading');
 const help = $('help');
+const engineInfo = $('engineInfo');
+const micTestOut = $('micTestOut');
 
 const voice = new Audio();
 voice.preload = 'auto';
@@ -63,13 +73,7 @@ function setScene(s: Scene) {
   body.dataset.scene = s;
 }
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
-async function blackout(during: () => void) {
-  fade.classList.add('on');
-  await sleep(750);
-  during();
-  await sleep(150);
-  fade.classList.remove('on');
-}
+const frame = () => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
 
 /* ---------- Szene 1: Schreibtisch mit dunkler Schneekugel ---------- */
 const G = show.desk.globe;
@@ -89,9 +93,8 @@ function layoutGlobe() {
   globeImg.style.backgroundSize = `${W}px ${H}px`;
   globeImg.style.backgroundPosition = `${-(G.x * W - R)}px ${-(G.y * H - R)}px`;
   for (const c of [globeSnow, deskSnow]) {
-    const r = c.getBoundingClientRect();
-    c.width = Math.max(1, Math.round(r.width));
-    c.height = Math.max(1, Math.round(r.height));
+    c.width = Math.max(1, Math.round(c.offsetWidth));
+    c.height = Math.max(1, Math.round(c.offsetHeight));
   }
 }
 addEventListener('resize', layoutGlobe);
@@ -100,7 +103,7 @@ layoutGlobe();
 /* Schnee: draussen leise, in der Kugel beim Schütteln ein Wirbel */
 interface Flake { x: number; y: number; vx: number; vy: number; r: number }
 const outside: Flake[] = Array.from({ length: 140 }, () => ({ x: Math.random(), y: Math.random(), vx: 0, vy: 0.0006 + Math.random() * 0.0012, r: 0.6 + Math.random() * 1.8 }));
-let inside: Flake[] = Array.from({ length: 90 }, () => ({ x: Math.random(), y: 0.75 + Math.random() * 0.2, vx: 0, vy: 0, r: 0.6 + Math.random() * 1.6 }));
+const inside: Flake[] = Array.from({ length: 110 }, () => ({ x: 0.2 + Math.random() * 0.6, y: 0.75 + Math.random() * 0.15, vx: 0, vy: 0, r: 0.6 + Math.random() * 1.6 }));
 let swirlUntil = 0;
 function snowFrame(now: number) {
   requestAnimationFrame(snowFrame);
@@ -121,16 +124,17 @@ function snowFrame(now: number) {
   const h = globeSnow.height;
   gc.clearRect(0, 0, w, h);
   const swirling = now < swirlUntil;
-  gc.fillStyle = 'rgba(255,255,255,0.9)';
+  gc.fillStyle = 'rgba(255,255,255,0.92)';
+  gc.globalAlpha = globe.classList.contains('lit') ? 0.95 : 0.35;
   for (const f of inside) {
     if (swirling) {
       const dx = f.x - 0.5;
       const dy = f.y - 0.5;
-      f.vx += -dy * 0.0025 + (Math.random() - 0.5) * 0.004;
-      f.vy += dx * 0.0025 + (Math.random() - 0.5) * 0.004;
+      f.vx += -dy * 0.003 + (Math.random() - 0.5) * 0.004;
+      f.vy += dx * 0.003 + (Math.random() - 0.5) * 0.004;
     } else {
-      f.vy += 0.00004;
-      f.vx *= 0.96;
+      f.vy += 0.00003;
+      f.vx += Math.sin(now / 900 + f.r * 7) * 0.00002;
     }
     f.vx *= 0.97;
     f.vy *= 0.97;
@@ -140,7 +144,6 @@ function snowFrame(now: number) {
     const dy = f.y - 0.5;
     const d = Math.hypot(dx, dy);
     if (d > 0.44) { f.x = 0.5 + (dx / d) * 0.44; f.y = 0.5 + (dy / d) * 0.44; f.vx *= -0.3; f.vy *= -0.3; }
-    gc.globalAlpha = globe.classList.contains('lit') ? 0.95 : 0.35;
     gc.beginPath();
     gc.arc(f.x * w, f.y * h, f.r * (w / 300), 0, 6.283);
     gc.fill();
@@ -148,36 +151,83 @@ function snowFrame(now: number) {
 }
 requestAnimationFrame(snowFrame);
 
+function sparkles(n: number) {
+  for (let i = 0; i < n; i++) {
+    const s = document.createElement('span');
+    s.className = 'sparkle';
+    const a = Math.random() * Math.PI * 2;
+    const r0 = 20 + Math.random() * 25;
+    const r1 = r0 + 10 + Math.random() * 25;
+    s.style.left = `${50 + Math.cos(a) * r0}%`;
+    s.style.top = `${50 + Math.sin(a) * r0}%`;
+    s.style.setProperty('--dx', `${Math.cos(a) * (r1 - r0)}px`);
+    s.style.setProperty('--dy', `${Math.sin(a) * (r1 - r0) - 20}px`);
+    s.style.animationDelay = `${Math.random() * 0.7}s`;
+    globe.appendChild(s);
+    setTimeout(() => s.remove(), 2200);
+  }
+}
+
+let shaking = false;
 globe.addEventListener('click', () => void shakeGlobe());
 async function shakeGlobe() {
-  if (scene !== 'desk' || globe.classList.contains('shake')) return;
+  if (scene !== 'desk' || shaking) return;
+  shaking = true;
+  body.classList.add('shaking');
   sfx.unlockAudio();
   sfx.shake();
-  inside.forEach((f) => { f.vx = (Math.random() - 0.5) * 0.03; f.vy = -Math.random() * 0.03; });
-  swirlUntil = performance.now() + 1600;
-  globe.classList.add('shake', 'lit');
-  // Video schon laden und stumm anwerfen, damit der Übergang nahtlos ist
-  introVideo.currentTime = 0;
+  inside.forEach((f) => { f.vx = (Math.random() - 0.5) * 0.035; f.vy = -Math.random() * 0.035; });
+  swirlUntil = performance.now() + 1900;
+  desk.classList.remove('shake');
+  void desk.offsetWidth;
+  desk.classList.add('shake');
+  globe.classList.add('lit');
+  sparkles(16);
+  // Video im Klick einmal anwerfen (iPhone erlaubt sonst später keinen Ton)
   introVideo.muted = true;
-  void introVideo.play().catch(() => {});
-  introVideo.pause();
+  introVideo.currentTime = 0;
+  introVideo.play().then(() => { if (scene === 'desk') introVideo.pause(); }, () => {});
   await sleep(1500);
-  startIntro();
+  if (scene !== 'desk') return;
+  // Licht zurücknehmen, damit das Bild genau ins erste Filmbild übergeht
+  globe.classList.add('settled');
+  await sleep(350);
+  if (scene === 'desk') startIntro();
 }
 
 /* ---------- Szene 2: Intro-Film ---------- */
 introVideo.src = show.intro.video;
+// Wohin die Kamera am Ende «hineinfährt» (die leuchtende Haustür)
+const exitAt = (show.intro as { exit?: number[] }).exit;
+if (exitAt) {
+  stage.style.setProperty('--ex', `${exitAt[0] * 100}%`);
+  stage.style.setProperty('--ey', `${exitAt[1] * 100}%`);
+}
 function startIntro() {
   setScene('intro');
+  body.classList.remove('rolling');
+  introVideo.classList.remove('exit');
+  introVideo.pause();
   introVideo.currentTime = 0;
   introVideo.muted = false;
   introVideo.volume = show.intro.videoVolume;
-  void introVideo.play().catch(() => {});
+  // Erst einblenden, wenn das erste Bild wirklich gezeigt wird – kein schwarzes Blitzen
+  const roll = () => body.classList.add('rolling');
+  const v = introVideo as HTMLVideoElement & { requestVideoFrameCallback?: (cb: () => void) => void };
+  if (v.requestVideoFrameCallback) v.requestVideoFrameCallback(roll);
+  else introVideo.addEventListener('playing', () => setTimeout(roll, 60), { once: true });
+  setTimeout(roll, 1500);
+  void introVideo.play().catch(() => {
+    // Ton blockiert → stumm weiter, Stimme kommt trotzdem
+    introVideo.muted = true;
+    void introVideo.play().catch(() => {});
+  });
   introVoice.currentTime = 0;
   if (show.intro.voice) setTimeout(() => { if (scene === 'intro') void introVoice.play().catch(() => {}); }, show.intro.voiceDelay * 1000);
 }
 // Erst in die Stube, wenn auch der letzte Satz fertig ist
 introVideo.addEventListener('ended', () => {
+  if (scene !== 'intro') return;
   if (show.intro.voice && !introVoice.paused && !introVoice.ended) introVoice.onended = () => void enterRoom();
   else void enterRoom();
 });
@@ -187,15 +237,35 @@ $('skipIntro').addEventListener('click', () => void enterRoom());
 idleVideo.src = show.room.idle;
 talkVideo.src = show.room.talk;
 idleVideo.poster = talkVideo.poster = show.room.poster;
+let entering = false;
 async function enterRoom() {
-  if (scene === 'room') return;
+  if (scene === 'room' || entering) return;
+  entering = true;
+  introVoice.onended = null;
   introVoice.pause();
-  await blackout(() => {
-    introVideo.pause();
-    setScene('room');
-    void idleVideo.play().catch(() => {});
-    void talkVideo.play().catch(() => {});
-  });
+  if (scene === 'intro') {
+    // Kamera fährt zur Tür hinein, warmes Licht füllt das Bild
+    introVideo.classList.add('exit');
+    glow.classList.add('on');
+    await sleep(1000);
+  } else {
+    fade.classList.add('on');
+    await sleep(700);
+  }
+  introVideo.pause();
+  room.classList.add('arrive');
+  body.classList.add('arriving');
+  setScene('room');
+  void idleVideo.play().catch(() => {});
+  void talkVideo.play().catch(() => {});
+  await frame();
+  room.classList.remove('arrive');
+  glow.classList.remove('on');
+  fade.classList.remove('on');
+  await sleep(1300);
+  body.classList.remove('arriving', 'rolling', 'shaking');
+  introVideo.classList.remove('exit');
+  entering = false;
 }
 function talking(on: boolean) {
   body.classList.toggle('talking', on);
@@ -211,42 +281,132 @@ const check = (tok: number) => {
   if (tok !== gen) throw new Aborted();
 };
 
-function say(line: Line, tok: number): Promise<void> {
+let shownCue = '';
+function showCaption(t: string) {
+  if (t === shownCue) return;
+  shownCue = t;
+  caption.textContent = '';
+  if (!t) return;
+  const s = document.createElement('span');
+  s.textContent = t;
+  caption.appendChild(s);
+}
+
+/* Lippensynchrone Clips: zwei Player wechseln sich ab – einer spielt, der andere lädt schon den nächsten */
+let activeLip: HTMLVideoElement | null = null;
+let lipZ = 1;
+const absUrl = (u: string) => new URL(u, location.href).href;
+function lipFor(url: string) {
+  const ready = lips.find((v) => v.src === absUrl(url));
+  if (ready) return ready;
+  const free = lips.find((v) => v !== activeLip) ?? lips[0];
+  free.src = url;
+  return free;
+}
+function preloadLine(line?: Line) {
+  if (!line?.video || lips.some((v) => v.src === absUrl(line.video!))) return;
+  const free = lips.find((v) => v !== activeLip);
+  if (free) {
+    free.src = line.video;
+    free.load();
+  }
+}
+/** Im Klick aufrufen: schaltet die Player für Ton frei (iPhone) und lädt die ersten Clips vor */
+function primeLips(first?: Line, second?: Line) {
+  [first, second].forEach((l, i) => l?.video && !lips[i].src.endsWith(l.video) && (lips[i].src = l.video));
+  for (const v of lips) {
+    if (!v.src) continue;
+    v.muted = true;
+    v.play().then(() => { if (v !== activeLip) v.pause(); }, () => {});
+  }
+}
+
+class NoClip extends Error {}
+let stopSay: (() => void) | null = null;
+let currentMedia: HTMLMediaElement = voice;
+function playLine(line: Line, tok: number, next: Line | undefined, useClip: boolean): Promise<void> {
+  stopSay?.();
   return new Promise((resolve, reject) => {
-    voice.src = line.audio;
-    voice.currentTime = 0;
+    const vid = useClip && line.video ? lipFor(line.video) : null;
+    const media: HTMLMediaElement = vid ?? voice;
+    currentMedia = media;
+    if (!vid) voice.src = line.audio;
+    media.currentTime = 0;
+    media.muted = false;
     let raf = 0;
-    const done = (ok: boolean) => {
+    let finished = false;
+    const cleanup = () => {
+      finished = true;
+      if (stopSay === stop) stopSay = null;
       cancelAnimationFrame(raf);
-      voice.onended = voice.onerror = null;
-      talking(false);
-      caption.textContent = '';
+      media.onended = media.onerror = null;
+      if (vid) {
+        vid.classList.remove('on');
+        if (activeLip === vid) activeLip = null;
+        body.classList.remove('talking');
+      } else talking(false);
+      showCaption('');
+    };
+    const done = (ok: boolean) => {
+      if (finished) return;
+      cleanup();
       ok ? resolve() : reject(new Aborted());
     };
+    const stop = () => {
+      media.pause();
+      done(false);
+    };
+    stopSay = stop;
     const tick = () => {
-      if (tok !== gen) return done(false);
-      const t = voice.currentTime;
+      if (tok !== gen) return stop();
+      const t = media.currentTime;
       if (line.cues?.length) {
         const cue = line.cues.find(([s, e]) => t >= s - 0.05 && t <= e + 0.35);
-        caption.textContent = cue ? cue[2] : '';
-      } else caption.textContent = line.text;
+        showCaption(cue ? cue[2] : '');
+      } else showCaption(line.text);
       raf = requestAnimationFrame(tick);
     };
-    voice.onended = () => done(true);
-    voice.onerror = () => done(true);
-    talking(true);
-    voice.play().then(tick, () => done(true));
+    media.onended = () => done(true);
+    media.onerror = () => (vid ? fail() : done(true));
+    // Clip lädt nicht oder darf nicht starten → mit der reinen Tonspur weiter
+    const fail = () => {
+      if (finished) return;
+      media.pause();
+      cleanup();
+      reject(new NoClip());
+    };
+    if (vid) {
+      activeLip = vid;
+      vid.style.zIndex = String(++lipZ);
+      vid.classList.add('on');
+      body.classList.add('talking');
+    } else talking(true);
+    media.play().then(
+      () => {
+        tick();
+        preloadLine(next);
+      },
+      () => (vid ? fail() : done(true)),
+    );
   });
+}
+/** Spricht eine Zeile – mit lippensynchronem Clip, sonst mit Ton und Sprech-Schleife */
+async function say(line: Line, tok: number, next?: Line): Promise<void> {
+  try {
+    return await playLine(line, tok, next, true);
+  } catch (e) {
+    if (!(e instanceof NoClip)) throw e;
+    check(tok);
+    return playLine(line, tok, next, false);
+  }
 }
 
 /* ======================================================================
    Anruf: klingeln → «Wie heisst du?» → zuhören → Geschichte
    ====================================================================== */
-type SR = { lang: string; interimResults: boolean; maxAlternatives: number; continuous: boolean; start(): void; stop(): void; abort(): void; onresult: ((e: any) => void) | null; onend: (() => void) | null; onerror: ((e: any) => void) | null };
-const SRClass: (new () => SR) | undefined = (window as any).SpeechRecognition || (window as any).webkitSpeechRecognition;
-let micOk = !!SRClass;
-let recognizer: SR | null = null;
-let pick: ((p: Person | null) => void) | null = null;
+let pick: ((p: Person) => void) | null = null;
+let micTap: (() => void) | null = null;
+let cancelAsk: (() => void) | null = null;
 
 namesBox.innerHTML = people.map((p) => `<button data-id="${p.id}">${p.name}</button>`).join('');
 namesBox.addEventListener('click', (e) => {
@@ -254,69 +414,81 @@ namesBox.addEventListener('click', (e) => {
   const p = people.find((x) => x.id === id);
   if (p && pick) pick(p);
 });
+// Tippen und sprechen: startet die Erkennung direkt im Tipp (nötig auf dem iPhone)
+micBtn.addEventListener('click', () => micTap?.());
 
-function listen(tok: number): Promise<string[]> {
-  return new Promise((resolve) => {
-    if (!SRClass || !micOk) return resolve([]);
-    const rec = new SRClass();
-    recognizer = rec;
-    rec.lang = 'de-CH';
-    rec.interimResults = true;
-    rec.maxAlternatives = 5;
-    rec.continuous = false;
-    const heard: string[] = [];
-    listenBox.hidden = false;
-    listenText.textContent = 'Sag deinen Namen …';
-    const timer = setTimeout(() => rec.stop(), 8000);
-    rec.onresult = (e: any) => {
-      for (let i = e.resultIndex; i < e.results.length; i++) {
-        const r = e.results[i];
-        listenText.textContent = `«${r[0].transcript.trim()}»`;
-        if (r.isFinal) for (let a = 0; a < r.length; a++) heard.push(r[a].transcript);
-        else heard.push(r[0].transcript);
-      }
-    };
-    rec.onerror = (e: any) => {
-      if (e.error === 'not-allowed' || e.error === 'service-not-allowed') micOk = false;
-    };
-    rec.onend = () => {
-      clearTimeout(timer);
-      recognizer = null;
-      listenBox.hidden = true;
-      resolve(tok === gen ? heard : []);
-    };
-    try {
-      rec.start();
-    } catch {
-      clearTimeout(timer);
-      listenBox.hidden = true;
-      resolve([]);
-    }
-  });
+type ListenState = 'listening' | 'idle' | 'busy';
+function setListen(state: ListenState, text: string) {
+  listenBox.hidden = false;
+  listenBox.dataset.state = state;
+  listenText.textContent = text;
+  micBtn.disabled = state !== 'idle';
+  if (state !== 'listening') listenBox.style.removeProperty('--lvl');
 }
 
-/** Wartet auf Sprache oder einen Tipp auf einen Namen */
-async function askName(tok: number): Promise<Person | null> {
-  namesBox.hidden = false;
-  let tapped: Person | null = null;
-  const tap = new Promise<Person | null>((r) => (pick = (p) => { tapped = p; recognizer?.abort(); r(p); }));
-  try {
-    for (let attempt = 0; attempt < 2 && micOk; attempt++) {
-      const heard = await Promise.race([listen(tok), tap.then(() => [] as string[])]);
-      check(tok);
-      if (tapped) return tapped;
-      const id = matchName(heard, people);
-      const person = people.find((p) => p.id === id);
-      if (person) return person;
-      await say(attempt === 0 ? lines.retry : lines.notfound, tok);
-    }
-    if (!micOk) listenText.textContent = 'Tippe deinen Namen an';
-    return await tap;
-  } finally {
-    pick = null;
-    namesBox.hidden = true;
-    listenBox.hidden = true;
-  }
+const findPerson = (texts: string[]) => {
+  const id = matchName(texts, people);
+  return people.find((p) => p.id === id) ?? null;
+};
+
+/** Hört zu, bis ein Name erkannt oder angetippt wird */
+function askName(tok: number): Promise<Person> {
+  return new Promise((resolve, reject) => {
+    let misses = 0;
+    let busy = false;
+    let finished = false;
+    const finish = (p: Person | null) => {
+      if (finished) return;
+      finished = true;
+      pick = micTap = cancelAsk = null;
+      ear.abort();
+      namesBox.hidden = true;
+      listenBox.hidden = true;
+      p ? resolve(p) : reject(new Aborted());
+    };
+    pick = (p) => finish(p);
+    cancelAsk = () => finish(null);
+    namesBox.hidden = false;
+
+    const round = () => {
+      if (busy || finished) return;
+      if (!ear.available) return setListen('busy', `${explain('unsupported')} – tippe deinen Namen an`);
+      busy = true;
+      setListen('listening', 'Ich höre zu … sag deinen Namen');
+      // listen() startet synchron – zählt also noch als Tipp, wenn round() aus einem Klick kommt
+      ear
+        .listen({
+          onText: (t) => t && (listenText.textContent = `«${t}»`),
+          onLevel: (v) => listenBox.style.setProperty('--lvl', v.toFixed(2)),
+          enough: (texts) => !!findPerson(texts),
+        })
+        .then(async (r) => {
+          busy = false;
+          if (finished) return;
+          if (tok !== gen) return finish(null);
+          const person = findPerson(r.texts);
+          if (person) return finish(person);
+          if (r.error === 'aborted') return;
+          if (isFatal(r.error)) return setListen('idle', `${explain(r.error)} – tippe deinen Namen an`);
+          // Ohne Tipp darf der Browser nicht zuhören (iPhone) → auf den Mikrofon-Knopf warten
+          if (r.error === 'not-allowed' || r.error === 'start-failed') return setListen('idle', explain(r.error) === 'Nicht verstanden' ? 'Tippe aufs 🎙️ und sag deinen Namen' : explain(r.error));
+          misses++;
+          const heard = r.texts.at(-1)?.trim();
+          setListen('busy', heard ? `«${heard}»` : explain(r.error));
+          try {
+            await say(misses === 1 ? lines.retry : lines.notfound, tok);
+          } catch {
+            if (!finished && tok !== gen) finish(null);
+            return;
+          }
+          if (finished) return;
+          if (misses === 1) round();
+          else setListen('idle', 'Tippe aufs 🎙️ und sag deinen Namen – oder tippe ihn an');
+        });
+    };
+    micTap = round;
+    round();
+  });
 }
 
 let timerId = 0;
@@ -336,6 +508,9 @@ async function call(preset?: Person | Line) {
   const tok = ++gen;
   inCall = true;
   sfx.unlockAudio();
+  // Noch im Klick: Clips für Ton freischalten und vorladen, Mikrofon-Erlaubnis holen
+  primeLips(preset ?? lines.greet, preset ? undefined : lines.found);
+  if (!preset) void primeMic();
   body.classList.add('in-call');
   phone.hidden = false;
   phone.classList.add('ringing');
@@ -353,13 +528,12 @@ async function call(preset?: Person | Line) {
     if (preset) {
       await say(preset, tok);
     } else {
-      await say(lines.greet, tok);
+      await say(lines.greet, tok, lines.found);
       const person = await askName(tok);
       check(tok);
-      if (!person) return endCall(true);
       phoneState.textContent = `Samichlaus · im Gespräch mit ${person.name}`;
-      await say(lines.found, tok);
-      await say(person, tok);
+      await say(lines.found, tok, person);
+      await say(person, tok, lines.bye);
       await say(lines.bye, tok);
     }
     endCall(true);
@@ -372,10 +546,17 @@ function endCall(withTone: boolean) {
   if (!inCall) return;
   inCall = false;
   gen++;
-  recognizer?.abort();
+  cancelAsk?.();
+  stopSay?.();
+  ear.abort();
   voice.pause();
+  for (const v of lips) {
+    v.pause();
+    v.classList.remove('on');
+  }
+  activeLip = null;
   talking(false);
-  caption.textContent = '';
+  showCaption('');
   clearInterval(timerId);
   if (withTone) sfx.hangup();
   phone.hidden = true;
@@ -389,31 +570,78 @@ $('callBtn').addEventListener('click', () => void call());
 $('hangupBtn').addEventListener('click', () => endCall(true));
 
 /* ======================================================================
-   Gastgeber-Tasten
+   Gastgeber: Tasten, Mikrofon-Test, Schlüssel
    ====================================================================== */
+function updateEngineInfo() {
+  engineInfo.textContent =
+    ear.engine === 'scribe' ? 'ElevenLabs Scribe' : ear.engine === 'browser' ? `Browser (${ear.lang})` : 'keine – nur Antippen';
+}
+updateEngineInfo();
+
+async function micTest() {
+  help.hidden = false;
+  updateEngineInfo();
+  micTestOut.textContent = 'Sag jetzt einen Namen …';
+  const r = await ear.listen({ onText: (t) => t && (micTestOut.textContent = `«${t}»`), enough: (t) => !!findPerson(t) });
+  const p = findPerson(r.texts);
+  updateEngineInfo();
+  micTestOut.textContent = p
+    ? `✔ erkannt: ${p.name}`
+    : r.texts.length
+      ? `gehört «${r.texts.at(-1)!.trim()}» – kein Name aus dem Buch`
+      : `✖ ${explain(r.error)}`;
+}
+$('micTestBtn').addEventListener('click', () => void micTest());
+
+function askKey() {
+  const v = prompt(
+    ear.hasKey
+      ? 'ElevenLabs-Schlüssel ist gespeichert. Neuen eingeben oder leer lassen zum Entfernen:'
+      : 'Optional: ElevenLabs-API-Schlüssel für die Spracherkennung (bleibt nur in diesem Browser):',
+    '',
+  );
+  if (v === null) return;
+  ear.setKey(v.trim());
+  updateEngineInfo();
+}
+
 function backToDesk() {
   endCall(false);
+  introVoice.onended = null;
   introVoice.pause();
   introVideo.pause();
   idleVideo.pause();
   talkVideo.pause();
-  globe.classList.remove('shake', 'lit');
+  globe.classList.remove('lit', 'settled');
+  desk.classList.remove('shake');
+  introVideo.classList.remove('exit');
+  glow.classList.remove('on');
+  fade.classList.remove('on');
+  body.classList.remove('shaking', 'rolling', 'arriving');
+  shaking = entering = false;
   setScene('desk');
 }
 
 addEventListener('keydown', (e) => {
+  if (e.metaKey || e.ctrlKey || e.altKey) return;
   const k = e.key;
   if (k === 'f' || k === 'F') {
     if (document.fullscreenElement) void document.exitFullscreen();
     else void document.documentElement.requestFullscreen?.();
-  } else if (k === 'h' || k === 'H') help.hidden = !help.hidden;
+  } else if (k === 'h' || k === 'H') {
+    updateEngineInfo();
+    help.hidden = !help.hidden;
+  } else if (k === 'm' || k === 'M') void micTest();
+  else if (k === 'k' || k === 'K') askKey();
   else if (k === 'Escape') backToDesk();
   else if (k === ' ') {
     if (scene === 'desk') void shakeGlobe();
     else if (scene === 'intro') void enterRoom();
-    else if (inCall) voice.paused ? void voice.play() : voice.pause();
+    else if (micTap && listenBox.dataset.state === 'idle') micTap();
+    else if (inCall) currentMedia.paused ? void currentMedia.play() : currentMedia.pause();
     else void call();
-  } else if (scene === 'room' && /^[1-8]$/.test(k)) {
+  } else if (/^[1-8]$/.test(k) && pick) pick(people[Number(k) - 1]);
+  else if (scene === 'room' && /^[1-8]$/.test(k)) {
     const p = people[Number(k) - 1];
     if (p) void call(p);
   } else if (scene === 'room' && (k === 's' || k === 'S')) void call(closing);
@@ -422,4 +650,4 @@ addEventListener('keydown', (e) => {
 });
 
 // Für automatische Tests
-Object.assign(window, { __show: { people, call, setScene, enterRoom, shakeGlobe, matchName } });
+Object.assign(window, { __show: { people, call, setScene, enterRoom, shakeGlobe, matchName, ear } });

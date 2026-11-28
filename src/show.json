@@ -8,116 +8,130 @@
   }
  },
  "intro": {
-  "video": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261126_131121_8a20ff0b-b0f7-412b-9c0a-2853a4bc3859.mp4",
-  "voice": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261125_083539_5342957b-b9be-406f-987a-35a2c3484ea8.mp3",
-  "voiceDelay": 0.3,
-  "videoVolume": 0.45
+  "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/abf10a76-f8d8-4cfc-a5b4-ef057300e631.mp4",
+  "voice": "",
+  "voiceDelay": 0,
+  "videoVolume": 1.0,
+  "exit": [
+   0.8,
+   0.55
+  ]
  },
  "room": {
-  "poster": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261126_131126_7808b37e-c141-423e-ae4e-e013535fa006.png",
-  "idle": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261126_131318_6c464669-9c8e-4e55-8aaf-f18d77d87b8c.mp4",
-  "talk": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261126_131321_76aa6869-00c7-4785-a592-b117ce2aa741.mp4"
+  "poster": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/dc44e66a-fb30-4bf3-9d0d-b07a28e2a320.jpg",
+  "idle": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/a50673e5-c20c-45ba-9f24-2e906bf4dc6f.mp4",
+  "talk": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/5c98377f-e542-4473-ae82-813ed9b846e9.mp4"
  },
  "lines": {
   "greet": {
-   "audio": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261126_130106_94c31ad6-5004-466f-b712-5586d4034639.mp3",
-   "text": "Ho, ho, ho! Grüezi, hier ist der Samichlaus, direkt aus dem Flughafen-Hauptquartier. Wer ist am Apparat? Wie heisst du?",
+   "audio": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261127_221338_ed3df781-b1a6-493e-b611-fc13fe49ba9d.mp3",
+   "text": "Ho, ho, ho! Grüezi mitenand! Hier ist der Samichlaus, direkt aus dem Flughafen-Hauptquartier. Wer ist denn am Apparat? Wie heisst du?",
    "cues": [
     [
-     0.0,
-     1.0,
+     0.05,
+     1.39,
      "Ho, ho, ho!"
     ],
     [
-     1.42,
-     6.05,
-     "Grüezi, hier ist der Samichlaus, direkt aus dem Flughafen-Hauptquartier."
+     1.44,
+     2.34,
+     "Grüezi mitenand!"
     ],
     [
-     7.08,
-     8.26,
-     "Wer ist am Apparat?"
+     2.76,
+     5.02,
+     "Hier ist der Samichlaus, direkt aus dem Flughafen-Hauptquartier."
     ],
     [
-     8.94,
-     9.75,
+     6.9,
+     7.96,
+     "Wer ist denn am Apparat?"
+    ],
+    [
+     8.42,
+     9.07,
      "Wie heisst du?"
     ]
-   ]
+   ],
+   "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/e2f069fd-331e-402d-9702-e119ada83bb8.mp4"
   },
   "found": {
-   "audio": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261126_130103_def140c3-796f-4e87-b289-700647654421.mp3",
+   "audio": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261127_221334_49e7055d-66e5-49e9-8af4-8155bd38223b.mp3",
    "text": "Ah, wunderbar! Dich habe ich in meinem goldenen Buch gefunden. Hör gut zu!",
    "cues": [
     [
      0.0,
-     1.16,
+     1.26,
      "Ah, wunderbar!"
     ],
     [
-     1.78,
-     4.16,
+     1.52,
+     3.96,
      "Dich habe ich in meinem goldenen Buch gefunden."
     ],
     [
-     4.94,
-     5.83,
+     4.3,
+     4.99,
      "Hör gut zu!"
     ]
-   ]
+   ],
+   "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/9da42d4c-8b0c-44f7-8de8-273bfe0f2f0f.mp4"
   },
   "retry": {
-   "audio": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261126_130103_ec808c72-d061-4202-a774-6de5c23c110e.mp3",
-   "text": "Hmm, die Leitung zum Nordpol rauscht ein bisschen. Sag mir bitte nochmals deinen Namen.",
+   "audio": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261127_221335_58371d54-e058-4e12-a521-9fbe3525f197.mp3",
+   "text": "Hoppla, die Leitung zum Nordpol rauscht ein bisschen! Sag mir doch bitte nochmals deinen Namen.",
    "cues": [
     [
-     0.74,
-     2.9,
-     "Hmm, die Leitung zum Nordpol rauscht ein bisschen."
+     0.0,
+     2.64,
+     "Hoppla, die Leitung zum Nordpol rauscht ein bisschen!"
     ],
     [
-     3.62,
-     5.68,
-     "Sag mir bitte nochmals deinen Namen."
+     3.36,
+     5.28,
+     "Sag mir doch bitte nochmals deinen Namen."
     ]
-   ]
+   ],
+   "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/feec2b9c-a716-48c0-ace2-9a78b8b7d446.mp4"
   },
   "notfound": {
-   "audio": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261126_130104_aa95cfe5-af8b-4c44-a43f-79f4f6216f1d.mp3",
-   "text": "Diesen Namen finde ich nicht in meinem goldenen Buch. Tipp ihn doch einfach unten an.",
+   "audio": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261127_221334_e57d9289-90c7-44f6-bbda-47d30e8d3313.mp3",
+   "text": "Hmm, diesen Namen finde ich nicht in meinem goldenen Buch. Tipp ihn doch einfach unten an!",
    "cues": [
     [
-     0.0,
-     2.78,
-     "Diesen Namen finde ich nicht in meinem goldenen Buch."
+     0.8,
+     3.34,
+     "Hmm, diesen Namen finde ich nicht in meinem goldenen Buch."
     ],
     [
-     3.54,
-     5.18,
-     "Tipp ihn doch einfach unten an."
+     3.86,
+     5.34,
+     "Tipp ihn doch einfach unten an!"
     ]
-   ]
+   ],
+   "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/15a3eccc-322b-4ce5-bffd-61cc7e175fb4.mp4"
   },
   "bye": {
-   "audio": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261126_130103_d0cdb3ad-5b35-4303-a978-b691d3d588eb.mp3",
-   "text": "Das war deine Geschichte! Wer ruft als Nächstes an? Ho, ho, ho!",
+   "audio": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261127_221334_8c7246fc-b194-4dec-b3a5-702ffac9dfed.mp3",
+   "text": "Ho, ho, ho! Das war deine Geschichte! Wer ruft als Nächstes an?",
    "cues": [
     [
      0.0,
-     1.36,
+     0.9,
+     "Ho, ho, ho!"
+    ],
+    [
+     1.0,
+     2.02,
      "Das war deine Geschichte!"
     ],
     [
-     2.16,
-     3.68,
+     2.44,
+     3.7,
      "Wer ruft als Nächstes an?"
-    ],
-    [
-     4.3,
-     5.36,
-     "Ho, ho, ho!"
     ]
-   ]
+   ],
+   "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/977c876a-8f56-4dd8-bb8c-8b31999777c4.mp4"
   }
  },
  "people": [
@@ -128,7 +142,7 @@
     "Roger"
    ],
    "title": "Der sparsame Superbanker",
-   "audio": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261126_130241_78a078e3-4854-4590-80af-e9f83052b10a.mp3",
+   "audio": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261127_221602_69456011-efa9-4d86-a9f6-c4200f329897.mp3",
    "text": "Lieber Roger! Beginnen wir mit einem Mann, der gleich mehrere bemerkenswerte Eigenschaften vereint. Du bist ein ausgezeichneter Banker, verfügst über ein enormes Fachwissen und bist ein absoluter Profi. Das Problem ist nur: Du weisst das leider auch selbst! Dein Selbstvertrauen ist so gross, dass der Samichlaus vermutet, du würdest sogar deinem eigenen Spiegelbild noch Anlageempfehlungen geben. Roger, du bist aber auch ein ausgesprochener Sparfuchs. Der Samichlaus hat gehört, dass du beim Fondue Chinoise die Bouillon zweimal verwendest. Und wenn du beim Wichteln ein Geschenk für 20 Franken kaufen sollst, suchst du zuerst nach einem Rabattcode auf Temu. Seit ungefähr zwei Jahren spielst du leidenschaftlich Padel. Und du bist mächtig stolz auf deine Fortschritte! Das ist auch gut so. Denn der Samichlaus hat gehört, dass du mit Padel nicht nur deine sportliche Karriere vorantreiben, sondern auch deine körperlichen Reserven etwas reduzieren möchtest. Wobei wir ehrlich sein müssen: Dein Fachwissen ist immer noch grösser als dein Kalorienverbrauch! Aber lieber Roger, eines muss man dir lassen: Du bist ein hervorragender Banker, ein wertvoller Kollege und ein Mann mit einer beneidenswerten Ruhe und Selbstvertrauen. Und falls du heute Abend etwas beleidigt bist: Keine Sorge, Roger. Dein Ego wird sich davon schneller erholen als dein Muskelkater nach dem Padel!",
    "cues": [
     [
@@ -137,101 +151,102 @@
      "Lieber Roger!"
     ],
     [
-     1.68,
-     6.98,
+     1.06,
+     5.62,
      "Beginnen wir mit einem Mann, der gleich mehrere bemerkenswerte Eigenschaften vereint."
     ],
     [
-     7.9,
-     15.06,
+     6.12,
+     12.5,
      "Du bist ein ausgezeichneter Banker, verfügst über ein enormes Fachwissen und bist ein absoluter Profi."
     ],
     [
-     15.84,
-     16.84,
+     13.1,
+     14.08,
      "Das Problem ist nur:"
     ],
     [
-     17.5,
-     18.98,
+     14.72,
+     16.16,
      "Du weisst das leider auch selbst!"
     ],
     [
-     19.94,
-     28.4,
+     16.92,
+     24.86,
      "Dein Selbstvertrauen ist so gross, dass der Samichlaus vermutet, du würdest sogar deinem eigenen Spiegelbild noch Anlageempfehlungen geben."
     ],
     [
-     28.4,
-     33.4,
+     25.64,
+     28.84,
      "Roger, du bist aber auch ein ausgesprochener Sparfuchs."
     ],
     [
-     34.24,
-     39.34,
+     29.36,
+     35.0,
      "Der Samichlaus hat gehört, dass du beim Fondue Chinoise die Bouillon zweimal verwendest."
     ],
     [
-     40.08,
-     46.96,
+     35.48,
+     42.4,
      "Und wenn du beim Wichteln ein Geschenk für 20 Franken kaufen sollst, suchst du zuerst nach einem Rabattcode auf Temu."
     ],
     [
-     47.78,
-     50.91,
+     43.12,
+     45.86,
      "Seit ungefähr zwei Jahren spielst du leidenschaftlich Padel."
     ],
     [
-     51.12,
-     54.16,
+     46.3,
+     49.02,
      "Und du bist mächtig stolz auf deine Fortschritte!"
     ],
     [
-     54.16,
-     56.08,
+     49.5,
+     50.58,
      "Das ist auch gut so."
     ],
     [
-     56.82,
-     66.5,
+     51.1,
+     60.6,
      "Denn der Samichlaus hat gehört, dass du mit Padel nicht nur deine sportliche Karriere vorantreiben, sondern auch deine körperlichen Reserven etwas reduzieren möchtest."
     ],
     [
-     67.26,
-     68.68,
+     61.14,
+     62.56,
      "Wobei wir ehrlich sein müssen:"
     ],
     [
-     69.46,
-     73.0,
+     63.14,
+     66.64,
      "Dein Fachwissen ist immer noch grösser als dein Kalorienverbrauch!"
     ],
     [
-     73.68,
-     76.72,
+     67.38,
+     69.86,
      "Aber lieber Roger, eines muss man dir lassen:"
     ],
     [
-     76.72,
-     85.22,
+     70.56,
+     77.52,
      "Du bist ein hervorragender Banker, ein wertvoller Kollege und ein Mann mit einer beneidenswerten Ruhe und Selbstvertrauen."
     ],
     [
-     85.94,
-     88.38,
+     78.22,
+     80.62,
      "Und falls du heute Abend etwas beleidigt bist:"
     ],
     [
-     89.16,
-     90.14,
+     81.14,
+     82.12,
      "Keine Sorge, Roger."
     ],
     [
-     90.92,
-     94.62,
+     82.12,
+     86.5,
      "Dein Ego wird sich davon schneller erholen als dein Muskelkater nach dem Padel!"
     ]
-   ]
+   ],
+   "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/7a9cd4c8-cd26-4119-8568-cb7684a334aa.mp4"
   },
   {
    "id": "sandro",
@@ -240,170 +255,171 @@
     "Sandro"
    ],
    "title": "Die UBS-Familiendynastie",
-   "audio": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261126_130240_61f2e8a6-17d8-4f1c-a657-897156bca8ae.mp3",
+   "audio": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261127_221605_a18206a3-e199-4e82-b281-5d951342ccdf.mp3",
    "text": "Lieber Sandro! Bei dir musste der Samichlaus zuerst einmal überprüfen, ob du überhaupt eine Privatadresse hast. Denn offenbar arbeitet deine gesamte Familie bei der UBS! Deine Frau, deine Kinder und natürlich du selbst. Andere Familien treffen sich am Sonntag zum Mittagessen. Bei euch reicht vermutlich eine Teams-Sitzung! Der Samichlaus fragt sich ernsthaft: Habt ihr eure Kinder eigentlich zu Hause oder im Pausenraum auf der UBS gezeugt? Vielleicht gibt es ja sogar eine interne Kostenstelle dafür! Jedenfalls ist klar: Wenn deine Familie einmal geschlossen kündigen würde, müsste die UBS wahrscheinlich eine Gewinnwarnung herausgeben. Neben deiner UBS-Leidenschaft bist du auch ein begeisterter Fischer. Am liebsten zieht es dich in den hohen Norden. Dort suchst du Ruhe, Einsamkeit und grosse Fische. Wenigstens dort ziehst Du die ganz Grossen an Land. Und neuerdings spielst du auch noch Golf! Sandro, hast du langsam genug vom Banking? Bereitest du dich bereits auf eine zweite Karriere vor? Oder trainierst du einfach schon für den Ruhestand? Beim Golf ist es ja ähnlich wie beim Banking: Man schlägt kräftig zu, hofft auf ein gutes Ergebnis und sucht anschliessend verzweifelt nach dem, was verschwunden ist! Ich bin natürlich etwas misstrauisch geworden, weil du zum Golfspielen offenbar verdächtig häufig nach Málaga fliegst! Sandro, jetzt mal ganz ehrlich: Wieso muss man eigentlich ständig nach Málaga fliegen, um einen kleinen weissen Ball in ein Loch zu schlagen? Golfplätze gibt es schliesslich auch in der Schweiz! Der Samichlaus vermutet deshalb, dass du dort nicht nur an deinem Handicap arbeitest. Vielleicht gibt es in Málaga ja noch ein anderes Handicap, das du vor deiner UBS-Familie geheim halten möchtest? Aber keine Sorge, Sandro. Der Samichlaus schweigt. Zumindest solange, bis deine Frau das nächste Mal nach Málaga mitfliegen möchte! Lieber Sandro, bleib uns erhalten. Denn ohne dich würde die UBS nicht nur einen guten Banker verlieren. Sondern möglicherweise gleich eine ganze Familienabteilung!",
    "cues": [
     [
      0.0,
-     0.96,
+     0.9,
      "Lieber Sandro!"
     ],
     [
-     1.66,
-     7.56,
+     1.18,
+     6.86,
      "Bei dir musste der Samichlaus zuerst einmal überprüfen, ob du überhaupt eine Privatadresse hast."
     ],
     [
-     8.18,
-     11.58,
+     7.66,
+     11.24,
      "Denn offenbar arbeitet deine gesamte Familie bei der UBS!"
     ],
     [
-     12.46,
-     16.08,
+     11.96,
+     15.2,
      "Deine Frau, deine Kinder und natürlich du selbst."
     ],
     [
-     16.94,
-     19.92,
+     15.94,
+     19.08,
      "Andere Familien treffen sich am Sonntag zum Mittagessen."
     ],
     [
-     20.6,
-     23.12,
+     19.74,
+     22.22,
      "Bei euch reicht vermutlich eine Teams-Sitzung!"
     ],
     [
-     23.8,
-     25.84,
+     22.22,
+     24.6,
      "Der Samichlaus fragt sich ernsthaft:"
     ],
     [
-     26.56,
-     31.56,
+     25.1,
+     30.3,
      "Habt ihr eure Kinder eigentlich zu Hause oder im Pausenraum auf der UBS gezeugt?"
     ],
     [
-     32.22,
-     35.66,
+     30.8,
+     34.14,
      "Vielleicht gibt es ja sogar eine interne Kostenstelle dafür!"
     ],
     [
-     36.46,
-     37.72,
+     34.8,
+     35.9,
      "Jedenfalls ist klar:"
     ],
     [
-     38.46,
-     44.94,
+     36.58,
+     43.42,
      "Wenn deine Familie einmal geschlossen kündigen würde, müsste die UBS wahrscheinlich eine Gewinnwarnung herausgeben."
     ],
     [
-     46.0,
-     50.06,
+     44.26,
+     48.3,
      "Neben deiner UBS-Leidenschaft bist du auch ein begeisterter Fischer."
     ],
     [
-     51.02,
-     53.42,
+     49.0,
+     51.5,
      "Am liebsten zieht es dich in den hohen Norden."
     ],
     [
-     54.0,
-     57.76,
+     51.5,
+     55.66,
      "Dort suchst du Ruhe, Einsamkeit und grosse Fische."
     ],
     [
-     58.66,
-     61.48,
+     56.4,
+     59.48,
      "Wenigstens dort ziehst Du die ganz Grossen an Land."
     ],
     [
-     62.08,
-     64.16,
+     60.14,
+     62.36,
      "Und neuerdings spielst du auch noch Golf!"
     ],
     [
-     64.94,
-     67.78,
+     62.98,
+     65.72,
      "Sandro, hast du langsam genug vom Banking?"
     ],
     [
-     68.46,
-     71.14,
+     66.2,
+     69.12,
      "Bereitest du dich bereits auf eine zweite Karriere vor?"
     ],
     [
-     71.98,
-     74.4,
+     70.02,
+     72.58,
      "Oder trainierst du einfach schon für den Ruhestand?"
     ],
     [
-     75.26,
-     85.84,
+     72.58,
+     84.04,
      "Beim Golf ist es ja ähnlich wie beim Banking: Man schlägt kräftig zu, hofft auf ein gutes Ergebnis und sucht anschliessend verzweifelt nach dem, was verschwunden ist!"
     ],
     [
-     86.56,
-     93.22,
+     84.9,
+     91.7,
      "Ich bin natürlich etwas misstrauisch geworden, weil du zum Golfspielen offenbar verdächtig häufig nach Málaga fliegst!"
     ],
     [
-     94.02,
-     96.0,
+     91.7,
+     94.18,
      "Sandro, jetzt mal ganz ehrlich:"
     ],
     [
-     97.0,
-     103.04,
+     94.92,
+     101.06,
      "Wieso muss man eigentlich ständig nach Málaga fliegen, um einen kleinen weissen Ball in ein Loch zu schlagen?"
     ],
     [
-     103.94,
-     106.22,
+     101.82,
+     104.18,
      "Golfplätze gibt es schliesslich auch in der Schweiz!"
     ],
     [
-     107.2,
-     111.92,
+     105.04,
+     109.92,
      "Der Samichlaus vermutet deshalb, dass du dort nicht nur an deinem Handicap arbeitest."
     ],
     [
-     112.76,
-     119.24,
+     110.46,
+     116.92,
      "Vielleicht gibt es in Málaga ja noch ein anderes Handicap, das du vor deiner UBS-Familie geheim halten möchtest?"
     ],
     [
-     120.08,
-     121.6,
+     117.83,
+     119.4,
      "Aber keine Sorge, Sandro."
     ],
     [
-     122.22,
-     123.54,
+     119.88,
+     121.12,
      "Der Samichlaus schweigt."
     ],
     [
-     124.34,
-     128.38,
+     121.72,
+     126.04,
      "Zumindest solange, bis deine Frau das nächste Mal nach Málaga mitfliegen möchte!"
     ],
     [
-     129.32,
-     131.78,
+     126.88,
+     129.12,
      "Lieber Sandro, bleib uns erhalten."
     ],
     [
-     132.7,
-     136.42,
+     129.72,
+     133.66,
      "Denn ohne dich würde die UBS nicht nur einen guten Banker verlieren."
     ],
     [
-     136.8,
-     139.9,
+     134.14,
+     136.92,
      "Sondern möglicherweise gleich eine ganze Familienabteilung!"
     ]
-   ]
+   ],
+   "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/7c93fc26-e2fa-41e4-85e7-4f37a79041df.mp4"
   },
   {
    "id": "pavel",
@@ -415,175 +431,176 @@
     "Pablo"
    ],
    "title": "Der Aargauer Macho mit Maserati",
-   "audio": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261126_130240_9c305a30-4349-4de0-9e25-8f4bdc0f6df0.mp3",
+   "audio": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261127_221602_4375e8b9-a114-4724-afbf-2958ac7a406e.mp3",
    "text": "Lieber Pavel! Jetzt kommen wir zu einem besonders interessanten Exemplar. Unserem Aargauer! Der Samichlaus hat lange überlegt, ob er dich überhaupt besuchen soll. Denn bekanntlich braucht man für eine Reise in den Aargau drei Dinge: Einen gültigen Pass, starke Nerven und ein Paar weisse Socken! Pavel, du bist ein echter Macho. Ein Mann, wie er im Buche steht. Du liebst schöne Frauen, schnelle Autos und natürlich deinen Maserati. Wobei der Samichlaus gehört hat, dass du über Frauen deutlich mehr Sprüche machst als über Kollegen. Deine Frauensprüche sind teilweise so alt, dass sogar der Samichlaus sagt: «Pavel, diesen Witz habe ich schon erzählt, als Frauen noch keinen Führerschein hatten!» Aber du bist natürlich ein harmloser Macho. Du redest gerne wie ein italienischer Filmstar. Und wenn du dann mit deinem Maserati vorfährst, könnte man tatsächlich glauben, Don Giovanni sei persönlich angekommen. Bis du aus dem Wagen aussteigst und man die weissen Aargauer Socken sieht! Aber Pavel, der Samichlaus hat noch etwas anderes über dich erfahren. Du bist ein absoluter Zahlenmensch! Du liebst Ranglisten, Statistiken, Performancezahlen und natürlich den ersten Platz. Für dich ist der zweite Platz ungefähr so attraktiv wie ein Maserati mit einem Dreizylindermotor! Und da gibt es offenbar einen Kollegen, der dir dieses Jahr besonders schwer im Magen liegt. Unseren Matthias! Der hat nämlich dieses Jahr die besseren Zahlen geliefert. Und seitdem steht er dir gewaltig in der Sonne! Der Samichlaus hat gehört, dass du inzwischen morgens zuerst die UBS-Rangliste kontrollierst, bevor du überhaupt deinen ersten Kaffee trinkst. Und wenn Matthias wieder einen Abschluss macht, steigt bei dir der Blutdruck schneller als die Drehzahl deines Maserati! Aber lieber Pavel, tröste dich: Matthias mag dieses Jahr bei den Zahlen vorne liegen. Dafür hast du den schnelleren Wagen, die schöneren Socken und vermutlich den höheren Benzinverbrauch! Lieber Pavel, wir wissen natürlich alle, dass hinter deiner Machofassade ein sympathischer und liebenswerter Kollege steckt. Aber eines möchte dir der Samichlaus noch mitgeben: Ein Maserati macht aus einem Mann noch keinen Casanova. Und weisse Socken machen die Sache definitiv nicht besser!",
    "cues": [
     [
-     0.0,
-     0.9,
+     0.28,
+     1.03,
      "Lieber Pavel!"
     ],
     [
-     1.64,
-     4.64,
+     1.08,
+     4.18,
      "Jetzt kommen wir zu einem besonders interessanten Exemplar."
     ],
     [
-     5.5,
-     6.5,
+     4.66,
+     5.56,
      "Unserem Aargauer!"
     ],
     [
-     7.56,
-     11.08,
+     6.28,
+     9.78,
      "Der Samichlaus hat lange überlegt, ob er dich überhaupt besuchen soll."
     ],
     [
-     11.72,
-     15.28,
+     10.26,
+     13.76,
      "Denn bekanntlich braucht man für eine Reise in den Aargau drei Dinge:"
     ],
     [
-     16.24,
-     20.4,
+     14.44,
+     18.66,
      "Einen gültigen Pass, starke Nerven und ein Paar weisse Socken!"
     ],
     [
-     21.16,
-     23.56,
+     19.28,
+     21.48,
      "Pavel, du bist ein echter Macho."
     ],
     [
-     24.16,
-     25.72,
+     21.78,
+     23.48,
      "Ein Mann, wie er im Buche steht."
     ],
     [
-     26.28,
-     30.72,
+     24.04,
+     28.18,
      "Du liebst schöne Frauen, schnelle Autos und natürlich deinen Maserati."
     ],
     [
-     31.58,
-     37.04,
+     28.18,
+     34.3,
      "Wobei der Samichlaus gehört hat, dass du über Frauen deutlich mehr Sprüche machst als über Kollegen."
     ],
     [
-     38.18,
-     42.7,
+     35.16,
+     39.54,
      "Deine Frauensprüche sind teilweise so alt, dass sogar der Samichlaus sagt:"
     ],
     [
-     43.46,
-     47.92,
+     39.98,
+     44.74,
      "«Pavel, diesen Witz habe ich schon erzählt, als Frauen noch keinen Führerschein hatten!»"
     ],
     [
-     48.9,
-     51.12,
+     45.22,
+     47.54,
      "Aber du bist natürlich ein harmloser Macho."
     ],
     [
-     51.88,
-     54.2,
+     48.1,
+     50.56,
      "Du redest gerne wie ein italienischer Filmstar."
     ],
     [
-     54.69,
-     61.68,
+     51.18,
+     58.2,
      "Und wenn du dann mit deinem Maserati vorfährst, könnte man tatsächlich glauben, Don Giovanni sei persönlich angekommen."
     ],
     [
-     62.25,
-     66.82,
+     59.02,
+     63.04,
      "Bis du aus dem Wagen aussteigst und man die weissen Aargauer Socken sieht!"
     ],
     [
-     67.68,
-     71.86,
+     63.58,
+     67.54,
      "Aber Pavel, der Samichlaus hat noch etwas anderes über dich erfahren."
     ],
     [
-     72.72,
-     74.8,
+     68.24,
+     70.22,
      "Du bist ein absoluter Zahlenmensch!"
     ],
     [
-     75.56,
-     81.08,
+     70.74,
+     75.52,
      "Du liebst Ranglisten, Statistiken, Performancezahlen und natürlich den ersten Platz."
     ],
     [
-     81.74,
-     87.72,
+     76.24,
+     81.52,
      "Für dich ist der zweite Platz ungefähr so attraktiv wie ein Maserati mit einem Dreizylindermotor!"
     ],
     [
-     88.48,
-     93.62,
+     82.16,
+     87.1,
      "Und da gibt es offenbar einen Kollegen, der dir dieses Jahr besonders schwer im Magen liegt."
     ],
     [
-     94.46,
-     95.44,
+     88.02,
+     88.92,
      "Unseren Matthias!"
     ],
     [
-     96.22,
-     98.92,
+     89.34,
+     92.0,
      "Der hat nämlich dieses Jahr die besseren Zahlen geliefert."
     ],
     [
-     99.68,
-     102.02,
+     92.56,
+     94.98,
      "Und seitdem steht er dir gewaltig in der Sonne!"
     ],
     [
-     102.88,
-     111.08,
+     95.78,
+     103.86,
      "Der Samichlaus hat gehört, dass du inzwischen morgens zuerst die UBS-Rangliste kontrollierst, bevor du überhaupt deinen ersten Kaffee trinkst."
     ],
     [
-     111.72,
-     118.12,
+     104.44,
+     110.52,
      "Und wenn Matthias wieder einen Abschluss macht, steigt bei dir der Blutdruck schneller als die Drehzahl deines Maserati!"
     ],
     [
-     119.2,
-     121.2,
+     111.32,
+     113.32,
      "Aber lieber Pavel, tröste dich:"
     ],
     [
-     121.98,
-     124.7,
+     113.92,
+     116.46,
      "Matthias mag dieses Jahr bei den Zahlen vorne liegen."
     ],
     [
-     125.38,
-     131.32,
+     117.06,
+     122.68,
      "Dafür hast du den schnelleren Wagen, die schöneren Socken und vermutlich den höheren Benzinverbrauch!"
     ],
     [
-     132.04,
-     139.58,
+     123.28,
+     130.54,
      "Lieber Pavel, wir wissen natürlich alle, dass hinter deiner Machofassade ein sympathischer und liebenswerter Kollege steckt."
     ],
     [
-     140.42,
-     143.24,
+     131.22,
+     134.0,
      "Aber eines möchte dir der Samichlaus noch mitgeben:"
     ],
     [
-     144.26,
-     147.4,
+     134.86,
+     137.84,
      "Ein Maserati macht aus einem Mann noch keinen Casanova."
     ],
     [
-     147.94,
-     151.32,
+     137.84,
+     141.44,
      "Und weisse Socken machen die Sache definitiv nicht besser!"
     ]
-   ]
+   ],
+   "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/d85787f3-b7c1-4a3a-b5a4-875adb62a597.mp4"
   },
   {
    "id": "simon",
@@ -593,7 +610,7 @@
     "Simi"
    ],
    "title": "Der enttarnte Geheimagent auf der Vespa",
-   "audio": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261126_130239_ac21129c-709d-438e-8e7f-737df3c5145c.mp3",
+   "audio": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261127_221603_a49ed47e-08c8-4431-bddc-0db519e70711.mp3",
    "text": "Lieber Simon! Bei dir hatte der Samichlaus bisher ein echtes Problem. Normalerweise weiss ich über jeden Menschen alles. Aber bei dir? Fast nichts! Du bist offenbar ein Meister der Zurückhaltung. Nur mit viel Mühe und intensiver Recherche ist noch etwas ans Licht gekommen. Hinter der stillen Fassade von Simon steckt ein ehemaliger UBS-Geschäftsstellenleiter! In Regensdorf warst du einmal Chef. Und heute sitzt du im Team Zürich Nord. Simon, was ist da eigentlich passiert? War das eine raffinierte Karriereentscheidung? Schau dir mal diesen Haufen an! Immerhin hast du dich damit für ein erfolgreichste Team entschieden. Ganz dumm kann die Entscheidung also nicht gewesen sein! Und dann wäre da noch deine äussere Erscheinung. Der Samichlaus hat erfahren, dass du früher einen Schnauz getragen hast. Eine sogenannte Schnuderbremse! Wobei die Betonung offenbar auf Bremse lag. Denn besonders vorteilhaft soll das Ding ja nicht gewesen sein! Gut, dass du ihn abrasiert hast. Jetzt sieht man wenigstens wieder, dass Du noch lächelst! Auch privat hat der Samichlaus inzwischen einiges herausgefunden. Du hast eine Partnerin und eine gemeinsame Tochter. Ihr seid beide berufstätig und eure Kleine besucht die Krippe. Das verlangt natürlich einiges an Organisation. Andere Banker schaffen es kaum, ihre Outlook-Termine richtig zu koordinieren. Du organisierst nebenbei noch einen kompletten Familienbetrieb. Und weil das offenbar noch nicht anstrengend genug ist, hast du dir wegen deiner Rückenprobleme auch noch einen Personaltrainer gegönnt. Simon, früher hast du eine ganze UBS-Geschäftsstelle geführt. Heute brauchst du einen Personaltrainer, damit du dich morgens überhaupt noch selber aufrichten kannst! Und in deiner Freizeit fährst du Vespa. Das passt natürlich hervorragend! Andere Männer kaufen sich in der Midlife-Crisis einen Porsche. Simon kauft sich eine Vespa und lässt sich vom Personaltrainer wieder geradebiegen! Aber eines muss man dir lassen: Du bist ruhig, überlegt und verschwendest deine Energie nicht mit unnötigem Geschwätz und ausgedehnten Kaffeepausen. Lieber Simon, der Samichlaus wird dich weiterhin beobachten. Und falls du eines Tages wieder einen Schnauz wachsen lässt, wissen wir wenigstens, dass deine nächste Karrierekrise unmittelbar bevorsteht!",
    "cues": [
     [
@@ -602,196 +619,197 @@
      "Lieber Simon!"
     ],
     [
-     1.72,
-     5.02,
+     1.08,
+     4.0,
      "Bei dir hatte der Samichlaus bisher ein echtes Problem."
     ],
     [
-     6.06,
-     8.8,
+     4.5,
+     6.78,
      "Normalerweise weiss ich über jeden Menschen alles."
     ],
     [
-     9.7,
-     10.6,
+     7.24,
+     7.87,
      "Aber bei dir?"
     ],
     [
-     11.18,
-     12.08,
+     7.92,
+     9.1,
      "Fast nichts!"
     ],
     [
-     12.8,
-     15.34,
+     9.56,
+     12.0,
      "Du bist offenbar ein Meister der Zurückhaltung."
     ],
     [
-     16.02,
-     20.7,
+     12.24,
+     16.48,
      "Nur mit viel Mühe und intensiver Recherche ist noch etwas ans Licht gekommen."
     ],
     [
-     21.76,
-     26.34,
+     16.82,
+     20.3,
      "Hinter der stillen Fassade von Simon steckt ein ehemaliger UBS-Geschäftsstellenleiter!"
     ],
     [
-     27.26,
-     30.16,
+     22.44,
+     24.2,
      "In Regensdorf warst du einmal Chef."
     ],
     [
-     30.16,
-     33.18,
+     24.2,
+     26.72,
      "Und heute sitzt du im Team Zürich Nord."
     ],
     [
-     34.08,
-     36.44,
+     27.08,
+     28.98,
      "Simon, was ist da eigentlich passiert?"
     ],
     [
-     37.28,
-     39.68,
+     28.98,
+     31.64,
      "War das eine raffinierte Karriereentscheidung?"
     ],
     [
-     40.52,
-     42.1,
+     31.96,
+     33.3,
      "Schau dir mal diesen Haufen an!"
     ],
     [
-     42.92,
-     46.06,
+     33.54,
+     36.66,
      "Immerhin hast du dich damit für ein erfolgreichste Team entschieden."
     ],
     [
-     47.02,
-     49.7,
+     36.96,
+     39.62,
      "Ganz dumm kann die Entscheidung also nicht gewesen sein!"
     ],
     [
-     50.54,
-     53.32,
+     39.92,
+     42.22,
      "Und dann wäre da noch deine äussere Erscheinung."
     ],
     [
-     54.08,
-     57.78,
+     42.44,
+     46.12,
      "Der Samichlaus hat erfahren, dass du früher einen Schnauz getragen hast."
     ],
     [
-     58.48,
-     60.68,
+     46.34,
+     48.26,
      "Eine sogenannte Schnuderbremse!"
     ],
     [
-     61.58,
-     64.14,
+     48.52,
+     51.02,
      "Wobei die Betonung offenbar auf Bremse lag."
     ],
     [
-     64.88,
-     68.04,
+     51.4,
+     54.38,
      "Denn besonders vorteilhaft soll das Ding ja nicht gewesen sein!"
     ],
     [
-     68.88,
-     70.42,
+     54.66,
+     56.48,
      "Gut, dass du ihn abrasiert hast."
     ],
     [
-     71.22,
-     73.88,
+     56.48,
+     59.56,
      "Jetzt sieht man wenigstens wieder, dass Du noch lächelst!"
     ],
     [
-     74.84,
-     78.34,
+     59.78,
+     63.28,
      "Auch privat hat der Samichlaus inzwischen einiges herausgefunden."
     ],
     [
-     78.34,
-     82.06,
+     63.66,
+     66.32,
      "Du hast eine Partnerin und eine gemeinsame Tochter."
     ],
     [
-     82.76,
-     86.5,
+     66.6,
+     69.68,
      "Ihr seid beide berufstätig und eure Kleine besucht die Krippe."
     ],
     [
-     87.3,
-     89.52,
+     70.3,
+     72.52,
      "Das verlangt natürlich einiges an Organisation."
     ],
     [
-     90.7,
-     95.04,
+     73.28,
+     77.36,
      "Andere Banker schaffen es kaum, ihre Outlook-Termine richtig zu koordinieren."
     ],
     [
-     95.92,
-     99.34,
+     77.66,
+     81.12,
      "Du organisierst nebenbei noch einen kompletten Familienbetrieb."
     ],
     [
-     100.0,
-     107.26,
+     81.4,
+     88.34,
      "Und weil das offenbar noch nicht anstrengend genug ist, hast du dir wegen deiner Rückenprobleme auch noch einen Personaltrainer gegönnt."
     ],
     [
-     108.08,
-     112.38,
+     88.54,
+     92.32,
      "Simon, früher hast du eine ganze UBS-Geschäftsstelle geführt."
     ],
     [
-     113.04,
-     118.42,
+     92.58,
+     97.68,
      "Heute brauchst du einen Personaltrainer, damit du dich morgens überhaupt noch selber aufrichten kannst!"
     ],
     [
-     119.26,
-     121.34,
+     97.98,
+     100.02,
      "Und in deiner Freizeit fährst du Vespa."
     ],
     [
-     122.22,
-     124.02,
+     100.32,
+     101.94,
      "Das passt natürlich hervorragend!"
     ],
     [
-     124.98,
-     128.08,
+     102.16,
+     105.26,
      "Andere Männer kaufen sich in der Midlife-Crisis einen Porsche."
     ],
     [
-     128.08,
-     133.75,
+     105.62,
+     109.48,
      "Simon kauft sich eine Vespa und lässt sich vom Personaltrainer wieder geradebiegen!"
     ],
     [
-     134.64,
-     136.1,
+     110.56,
+     111.98,
      "Aber eines muss man dir lassen:"
     ],
     [
-     136.84,
-     144.6,
+     111.98,
+     119.4,
      "Du bist ruhig, überlegt und verschwendest deine Energie nicht mit unnötigem Geschwätz und ausgedehnten Kaffeepausen."
     ],
     [
-     145.34,
-     149.14,
+     119.62,
+     122.96,
      "Lieber Simon, der Samichlaus wird dich weiterhin beobachten."
     ],
     [
-     149.14,
-     158.54,
+     123.24,
+     131.12,
      "Und falls du eines Tages wieder einen Schnauz wachsen lässt, wissen wir wenigstens, dass deine nächste Karrierekrise unmittelbar bevorsteht!"
     ]
-   ]
+   ],
+   "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/d28bfebb-5f72-4e66-b72e-dd6bddbc75ad.mp4"
   },
   {
    "id": "nicola",
@@ -803,120 +821,121 @@
     "Nico"
    ],
    "title": "Der UBS-Lebensretter",
-   "audio": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261126_130240_321f1fb5-d372-430d-8e44-7ca7f71f418e.mp3",
+   "audio": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261127_221602_afcfff94-7c40-486e-bc3a-73a1764faf3d.mp3",
    "text": "Lieber Nicola! Bei dir weiss der Samichlaus gar nicht, wo er anfangen soll. Du bist intelligent, engagiert und offenbar schon seit deiner Geburt mit der UBS verbunden. Andere Kinder bekommen nach der Geburt einen Schnuller. Nicola, du bekamst vermutlich direkt einen UBS-Mitarbeiterausweis! Und statt Gutenachtgeschichten gab es bei euch wahrscheinlich den Geschäftsbericht. Aber neben deiner Leidenschaft fürs Banking hast du noch ein anderes grosses Thema: Gesundheit! Wellbeing! Work-Life-Balance! Du besuchst regelmässig Kurse und beschäftigst dich intensiv damit, wie Menschen gesund und ausgeglichen bleiben. Das ist natürlich sehr lobenswert. Allerdings fragt sich der Samichlaus: Wie viel Freizeit bleibt eigentlich noch übrig, wenn man ständig Kurse über Work-Life-Balance besucht? Und als wäre das nicht genug, bist du auch noch ausgebildeter Betriebssanitäter. Das ist für dieses Team natürlich ein unglaublicher Vorteil und bei so viel Stress ein MUSS! Denn wenn Roger nach dem Padel zusammenbricht, Pavel beim Anblick einer schönen Frau Herzrasen bekommt oder Sandro beim Golf seinen letzten Ball verliert, bist du sofort zur Stelle! Lieber Nicola, ich habe deshalb einen Vorschlag: Beim heutigen Fondue Chinoise setzt du dich am besten direkt neben Roger. Falls der beim Dessert seinen Cholesterinspiegel sieht, brauchen wir dich möglicherweise schneller als gedacht! Aber im Ernst: Es ist beruhigend zu wissen, dass wir jemanden im Team haben, der nicht nur unser finanzielles, sondern notfalls auch unser körperliches Überleben sicherstellt.",
    "cues": [
     [
-     0.0,
-     1.07,
+     0.26,
+     1.09,
      "Lieber Nicola!"
     ],
     [
-     1.74,
-     4.86,
+     1.14,
+     4.02,
      "Bei dir weiss der Samichlaus gar nicht, wo er anfangen soll."
     ],
     [
-     5.48,
-     11.64,
+     4.44,
+     9.88,
      "Du bist intelligent, engagiert und offenbar schon seit deiner Geburt mit der UBS verbunden."
     ],
     [
-     12.66,
-     15.58,
+     10.28,
+     13.02,
      "Andere Kinder bekommen nach der Geburt einen Schnuller."
     ],
     [
-     16.56,
-     20.79,
+     13.4,
+     15.96,
      "Nicola, du bekamst vermutlich direkt einen UBS-Mitarbeiterausweis!"
     ],
     [
+     18.26,
      22.16,
-     26.74,
      "Und statt Gutenachtgeschichten gab es bei euch wahrscheinlich den Geschäftsbericht."
     ],
     [
-     26.74,
-     32.24,
+     22.64,
+     26.86,
      "Aber neben deiner Leidenschaft fürs Banking hast du noch ein anderes grosses Thema:"
     ],
     [
-     33.12,
-     34.02,
+     26.86,
+     27.96,
      "Gesundheit!"
     ],
     [
-     35.14,
-     36.04,
+     28.01,
+     30.97,
      "Wellbeing!"
     ],
     [
-     36.48,
-     37.38,
+     31.02,
+     30.97,
      "Work-Life-Balance!"
     ],
     [
-     37.82,
-     44.64,
+     31.02,
+     37.1,
      "Du besuchst regelmässig Kurse und beschäftigst dich intensiv damit, wie Menschen gesund und ausgeglichen bleiben."
     ],
     [
-     45.62,
-     47.26,
+     37.62,
+     39.14,
      "Das ist natürlich sehr lobenswert."
     ],
     [
-     48.02,
-     50.02,
+     39.66,
+     40.76,
      "Allerdings fragt sich der Samichlaus:"
     ],
     [
-     50.78,
-     56.64,
+     41.92,
+     47.68,
      "Wie viel Freizeit bleibt eigentlich noch übrig, wenn man ständig Kurse über Work-Life-Balance besucht?"
     ],
     [
-     57.54,
-     62.5,
+     48.24,
+     52.72,
      "Und als wäre das nicht genug, bist du auch noch ausgebildeter Betriebssanitäter."
     ],
     [
-     63.4,
-     69.26,
+     52.72,
+     58.56,
      "Das ist für dieses Team natürlich ein unglaublicher Vorteil und bei so viel Stress ein MUSS!"
     ],
     [
-     70.02,
-     81.32,
+     59.14,
+     69.68,
      "Denn wenn Roger nach dem Padel zusammenbricht, Pavel beim Anblick einer schönen Frau Herzrasen bekommt oder Sandro beim Golf seinen letzten Ball verliert, bist du sofort zur Stelle!"
     ],
     [
-     82.3,
-     85.5,
+     70.2,
+     72.86,
      "Lieber Nicola, ich habe deshalb einen Vorschlag:"
     ],
     [
-     86.36,
-     90.82,
+     73.36,
+     77.64,
      "Beim heutigen Fondue Chinoise setzt du dich am besten direkt neben Roger."
     ],
     [
-     91.96,
-     97.48,
+     77.64,
+     83.82,
      "Falls der beim Dessert seinen Cholesterinspiegel sieht, brauchen wir dich möglicherweise schneller als gedacht!"
     ],
     [
-     98.64,
-     99.54,
+     84.46,
+     85.42,
      "Aber im Ernst:"
     ],
     [
-     100.12,
-     109.32,
+     85.56,
+     93.0,
      "Es ist beruhigend zu wissen, dass wir jemanden im Team haben, der nicht nur unser finanzielles, sondern notfalls auch unser körperliches Überleben sicherstellt."
     ]
-   ]
+   ],
+   "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/b3cc18fe-553f-4cd5-a1c1-93601543200e.mp4"
   },
   {
    "id": "matthias",
@@ -929,155 +948,156 @@
     "Thias"
    ],
    "title": "Der charmante Zahlenkönig",
-   "audio": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261126_130703_8171821f-fe4e-44ad-ab83-eec033073ed9.mp3",
+   "audio": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261127_221602_3191795a-5b7d-4591-a67a-d017f0bd73b2.mp3",
    "text": "Lieber Matthias! Jetzt kommen wir zu einem ganz besonderen Fall. Ein Mann, der fast immer gut gelaunt ist. Der gerne lacht, gerne Sprüche macht und dafür sorgt, dass es im Team selten langweilig wird. Matthias hat ein ausgesprochen gutes Gespür für Menschen und seine Kunden. Er versteht es, auf sie einzugehen, ihre Bedürfnisse zu erkennen und Vertrauen aufzubauen. Und offenbar funktioniert das hervorragend. Denn dieses Jahr hat Matthias die besten Zahlen im Team erreicht! – gell Pavel! Das ist natürlich eine beachtliche Leistung. Oder Pavel? Wobei der Samichlaus sich fragt: Liegt das tatsächlich an seinem aussergewöhnlichen Verkaufstalent? Oder lachen die Kunden einfach so lange über seine Witze, bis sie irgendwann alles unterschreiben? Matthias ist jedenfalls ein Meister darin, gute Stimmung und gute Geschäfte miteinander zu verbinden. Natürlich könnte man jetzt meinen, dass ihm der Erfolg zu Kopf gestiegen ist. Aber das wäre unfair. Wobei … wenn man sich Matthias’ Kopf so anschaut, könnte man tatsächlich meinen, der Erfolg sei ihm zu Kopf gestiegen! Die Haare jedenfalls haben offenbar längst kapituliert und das Weite gesucht! Der Samichlaus vermutet, dass Matthias seine Haare nicht verloren hat, sondern dass sie vor lauter Erfolgsdruck freiwillig gekündigt haben. Aber Matthias, mach dir nichts draus: Andere Banker haben ein dichtes Haar. Du hast dafür eine dichte Kundenpipeline! Denn trotz seiner guten Resultate ist Matthias ein umgänglicher, hilfsbereiter und humorvoller Kollege geblieben. Der Samichlaus notiert deshalb: Viel Drive, viel Herz – und auch dann noch ansprechbar, wenn bei allen anderen der Puls hochgeht. Und lieber Matthias: Mach weiter so. Aber denk daran: Nächstes Jahr beginnt die Rangliste wieder bei null!",
    "cues": [
     [
-     0.34,
-     1.24,
+     0.26,
+     1.16,
      "Lieber Matthias!"
     ],
     [
-     1.56,
-     3.84,
+     1.22,
+     3.4,
      "Jetzt kommen wir zu einem ganz besonderen Fall."
     ],
     [
-     4.64,
-     7.22,
+     3.74,
+     5.96,
      "Ein Mann, der fast immer gut gelaunt ist."
     ],
     [
-     7.84,
-     13.84,
+     6.28,
+     11.34,
      "Der gerne lacht, gerne Sprüche macht und dafür sorgt, dass es im Team selten langweilig wird."
     ],
     [
-     14.6,
-     19.32,
+     11.6,
+     15.64,
      "Matthias hat ein ausgesprochen gutes Gespür für Menschen und seine Kunden."
     ],
     [
-     20.32,
-     25.72,
+     15.98,
+     21.08,
      "Er versteht es, auf sie einzugehen, ihre Bedürfnisse zu erkennen und Vertrauen aufzubauen."
     ],
     [
-     26.34,
-     29.12,
+     21.36,
+     23.6,
      "Und offenbar funktioniert das hervorragend."
     ],
     [
-     29.12,
-     33.34,
+     23.94,
+     27.66,
      "Denn dieses Jahr hat Matthias die besten Zahlen im Team erreicht!"
     ],
     [
-     33.83,
-     34.73,
+     27.71,
+     28.87,
      "– gell Pavel!"
     ],
     [
-     35.32,
-     38.04,
+     28.92,
+     31.0,
      "Das ist natürlich eine beachtliche Leistung."
     ],
     [
-     38.54,
-     39.44,
+     31.14,
+     32.04,
      "Oder Pavel?"
     ],
     [
-     40.16,
-     42.28,
+     32.1,
+     34.1,
      "Wobei der Samichlaus sich fragt:"
     ],
     [
-     42.7,
-     46.16,
+     34.16,
+     37.82,
      "Liegt das tatsächlich an seinem aussergewöhnlichen Verkaufstalent?"
     ],
     [
-     46.8,
-     52.48,
+     38.2,
+     43.9,
      "Oder lachen die Kunden einfach so lange über seine Witze, bis sie irgendwann alles unterschreiben?"
     ],
     [
-     53.62,
-     59.76,
+     44.2,
+     49.96,
      "Matthias ist jedenfalls ein Meister darin, gute Stimmung und gute Geschäfte miteinander zu verbinden."
     ],
     [
-     60.68,
-     64.94,
+     50.32,
+     54.52,
      "Natürlich könnte man jetzt meinen, dass ihm der Erfolg zu Kopf gestiegen ist."
     ],
     [
-     65.44,
-     66.5,
+     54.84,
+     55.88,
      "Aber das wäre unfair."
     ],
     [
-     67.42,
-     74.88,
+     55.88,
+     63.46,
      "Wobei … wenn man sich Matthias’ Kopf so anschaut, könnte man tatsächlich meinen, der Erfolg sei ihm zu Kopf gestiegen!"
     ],
     [
-     75.82,
-     80.16,
+     63.76,
+     68.08,
      "Die Haare jedenfalls haben offenbar längst kapituliert und das Weite gesucht!"
     ],
     [
-     81.1,
-     89.38,
+     68.38,
+     76.0,
      "Der Samichlaus vermutet, dass Matthias seine Haare nicht verloren hat, sondern dass sie vor lauter Erfolgsdruck freiwillig gekündigt haben."
     ],
     [
-     90.24,
-     95.34,
+     76.3,
+     80.72,
      "Aber Matthias, mach dir nichts draus: Andere Banker haben ein dichtes Haar."
     ],
     [
-     95.9,
-     98.26,
+     81.14,
+     83.36,
      "Du hast dafür eine dichte Kundenpipeline!"
     ],
     [
-     98.92,
-     106.04,
+     83.36,
+     90.36,
      "Denn trotz seiner guten Resultate ist Matthias ein umgänglicher, hilfsbereiter und humorvoller Kollege geblieben."
     ],
     [
-     106.88,
-     108.76,
+     90.78,
+     92.5,
      "Der Samichlaus notiert deshalb:"
     ],
     [
-     108.76,
-     116.08,
+     92.5,
+     99.48,
      "Viel Drive, viel Herz – und auch dann noch ansprechbar, wenn bei allen anderen der Puls hochgeht."
     ],
     [
-     116.76,
-     117.98,
+     99.84,
+     100.84,
      "Und lieber Matthias:"
     ],
     [
-     118.38,
-     119.28,
+     101.12,
+     102.16,
      "Mach weiter so."
     ],
     [
-     119.96,
-     120.86,
+     102.44,
+     103.34,
      "Aber denk daran:"
     ],
     [
-     121.5,
-     123.9,
+     103.62,
+     106.02,
      "Nächstes Jahr beginnt die Rangliste wieder bei null!"
     ]
-   ]
+   ],
+   "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/c267c71b-6cbe-4661-aabc-6ddda4763458.mp4"
   },
   {
    "id": "thomas",
@@ -1089,7 +1109,7 @@
     "Tommy"
    ],
    "title": "Der Vielflieger",
-   "audio": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261126_130239_5f618f88-e71e-41bf-9440-79b7e456b962.mp3",
+   "audio": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261127_221640_41cf95cc-6d39-4f26-8a4a-e7dd8b4f3dd3.mp3",
    "text": "Lieber Thomas! Du bist für den Samichlaus ein ganz besonders schwieriger Fall. Denn über dein Privatleben weiss man ungefähr so viel wie über die genaue Rezeptur des Appenzeller Käses. Nämlich herzlich wenig! Du bist ein ziemlich geheimnisvoller Zeitgenosse. Aber eines weiss der Samichlaus mit absoluter Sicherheit: Du bist häufiger in der Luft als die meisten Zugvögel! Andere Menschen haben ein Wohnzimmer mit Sofa, Fernseher und gemütlichem Cheminée. Thomas hat einen Airbus! Und während andere am Wochenende gemütlich auf dem Sofa sitzen, fragst du dich vermutlich bereits, wohin du als Nächstes fliegen könntest. Der Samichlaus hat gehört, dass du inzwischen sogar den legendären HON Circle Member Status erreicht hast! Das ist bei der Lufthansa bekanntlich die höchste Stufe für Vielflieger. Thomas, ganz ehrlich: Wie oft muss man eigentlich von zu Hause flüchten, bis einem eine Fluggesellschaft einen solchen Status verleiht? Der Samichlaus vermutet, dass du inzwischen mehr Flugstunden gesammelt hast als so mancher Berufspilot! Lieber Thomas, eines muss man dir lassen: Du bist ein echter Weltenbummler, ein leidenschaftlicher Flieger und wahrscheinlich der einzige Mensch in diesem Team, der beim Wort «Heimat» zuerst an die Swiss Business Lounge denkt! Der Samichlaus hat deshalb nur noch eine einzige Frage: Thomas, wenn du eines Tages in Pension gehst – ziehst du dann eigentlich nach Hause oder gleich definitiv in den Terminal A am Flughafen Zürich? Und jetzt wünsche ich dir für 2027 weiterhin viele schöne Flüge, möglichst wenig Verspätungen und vor allem eines: Dass du irgendwann wieder einmal genügend Zeit findest, um deine eigene Wohnung zu besuchen! Und übrigens… Know Your Customer! Aber bei Dir Thomas müssten wir zuerst einmal einführen: Know Your Colleague! Lieber Thomas, der Samichlaus empfiehlt dir deshalb für 2027 etwas mehr Transparenz. Sonst muss die Compliance-Abteilung tatsächlich noch ein Dossier über dich eröffnen!",
    "cues": [
     [
@@ -1098,136 +1118,137 @@
      "Lieber Thomas!"
     ],
     [
-     1.54,
-     5.1,
+     1.26,
+     4.34,
      "Du bist für den Samichlaus ein ganz besonders schwieriger Fall."
     ],
     [
-     5.8,
-     12.32,
+     4.74,
+     10.92,
      "Denn über dein Privatleben weiss man ungefähr so viel wie über die genaue Rezeptur des Appenzeller Käses."
     ],
     [
-     13.04,
-     14.96,
+     11.48,
+     12.96,
      "Nämlich herzlich wenig!"
     ],
     [
-     15.76,
-     18.26,
+     13.58,
+     16.02,
      "Du bist ein ziemlich geheimnisvoller Zeitgenosse."
     ],
     [
-     18.98,
-     22.04,
+     16.54,
+     19.84,
      "Aber eines weiss der Samichlaus mit absoluter Sicherheit:"
     ],
     [
-     22.9,
-     25.82,
+     20.58,
+     23.6,
      "Du bist häufiger in der Luft als die meisten Zugvögel!"
     ],
     [
-     26.66,
-     32.06,
+     24.12,
+     28.68,
      "Andere Menschen haben ein Wohnzimmer mit Sofa, Fernseher und gemütlichem Cheminée."
     ],
     [
-     32.78,
-     34.16,
+     29.42,
+     31.06,
      "Thomas hat einen Airbus!"
     ],
     [
-     35.04,
-     42.82,
+     31.7,
+     39.22,
      "Und während andere am Wochenende gemütlich auf dem Sofa sitzen, fragst du dich vermutlich bereits, wohin du als Nächstes fliegen könntest."
     ],
     [
-     43.6,
-     50.54,
+     39.6,
+     46.64,
      "Der Samichlaus hat gehört, dass du inzwischen sogar den legendären HON Circle Member Status erreicht hast!"
     ],
     [
-     50.54,
-     55.06,
+     47.08,
+     50.7,
      "Das ist bei der Lufthansa bekanntlich die höchste Stufe für Vielflieger."
     ],
     [
-     55.86,
-     56.92,
+     51.16,
+     52.48,
      "Thomas, ganz ehrlich:"
     ],
     [
-     57.82,
-     63.94,
+     52.98,
+     59.5,
      "Wie oft muss man eigentlich von zu Hause flüchten, bis einem eine Fluggesellschaft einen solchen Status verleiht?"
     ],
     [
-     64.84,
-     70.42,
+     59.9,
+     65.52,
      "Der Samichlaus vermutet, dass du inzwischen mehr Flugstunden gesammelt hast als so mancher Berufspilot!"
     ],
     [
-     71.26,
-     74.12,
+     66.18,
+     68.66,
      "Lieber Thomas, eines muss man dir lassen:"
     ],
     [
-     74.8,
-     85.92,
+     69.28,
+     80.0,
      "Du bist ein echter Weltenbummler, ein leidenschaftlicher Flieger und wahrscheinlich der einzige Mensch in diesem Team, der beim Wort «Heimat» zuerst an die Swiss Business Lounge denkt!"
     ],
     [
-     86.68,
-     89.82,
+     80.0,
+     83.26,
      "Der Samichlaus hat deshalb nur noch eine einzige Frage:"
     ],
     [
-     90.8,
-     101.02,
+     84.12,
+     93.84,
      "Thomas, wenn du eines Tages in Pension gehst – ziehst du dann eigentlich nach Hause oder gleich definitiv in den Terminal A am Flughafen Zürich?"
     ],
     [
-     101.62,
-     110.6,
+     94.24,
+     102.78,
      "Und jetzt wünsche ich dir für 2027 weiterhin viele schöne Flüge, möglichst wenig Verspätungen und vor allem eines:"
     ],
     [
-     111.5,
-     116.46,
+     103.38,
+     108.32,
      "Dass du irgendwann wieder einmal genügend Zeit findest, um deine eigene Wohnung zu besuchen!"
     ],
     [
-     117.02,
-     117.92,
+     108.32,
+     109.44,
      "Und übrigens…"
     ],
     [
-     118.56,
-     119.46,
+     110.16,
+     111.1,
      "Know Your Customer!"
     ],
     [
-     120.3,
-     123.14,
+     111.66,
+     114.92,
      "Aber bei Dir Thomas müssten wir zuerst einmal einführen:"
     ],
     [
-     123.78,
-     124.86,
+     115.4,
+     116.38,
      "Know Your Colleague!"
     ],
     [
-     125.8,
-     132.66,
+     117.0,
+     123.62,
      "Lieber Thomas, der Samichlaus empfiehlt dir deshalb für 2027 etwas mehr Transparenz."
     ],
     [
-     132.66,
-     137.66,
+     124.08,
+     128.62,
      "Sonst muss die Compliance-Abteilung tatsächlich noch ein Dossier über dich eröffnen!"
     ]
-   ]
+   ],
+   "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/2e183dad-115d-40c6-8dab-b8e2951df219.mp4"
   },
   {
    "id": "diego",
@@ -1236,481 +1257,482 @@
     "Diego"
    ],
    "title": "Der Chef, der seinen Chefposten verloren hat",
-   "audio": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261126_130652_c2327a01-ea35-4dea-b8ef-3277a1bc80e7.mp3",
+   "audio": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261127_221640_ec5dc63c-05e5-4252-a972-01cb729388e1.mp3",
    "text": "Und nun kommen wir zum Höhepunkt des heutigen Abends. Zu unserem Chef! Lieber Diego! Du bist der Zweitjüngste im Team. Intelligent, sympathisch, kompetent und offenbar bei allen beliebt. Der Samichlaus hat wirklich intensiv nach deinen Schwächen gesucht und bis auf eine Sache nichts gefunden! Dazu komme ich aber später. Das ist natürlich höchst verdächtig. Entweder bist du tatsächlich so perfekt … Oder du hast deine Personalakte bei der UBS so gründlich bereinigt, dass selbst die Compliance nichts mehr findet! Aber eines ist sicher: Wer in so jungen Jahren bereits Chef von diesem Haufen geworden ist, muss entweder aussergewöhnlich talentiert sein … Oder beim Stellenentscheid ist damals etwas gewaltig schiefgelaufen! Sportlich warst du jedenfalls schon immer! Als talentierter Innenverteidiger beim FC Seuzach in der 2. Liga warst du mit deiner Körpergrösse eine gefürchtete Waffe in der Defensive. Die gegnerischen Stürmer hatten vermutlich mehr Angst vor dir als unsere Kunden vor einer negativen Börsenperformance! Und man sieht dir noch heute an, dass du ein Sportler bist. Tennis, Fahrradfahren und neuerdings sogar Schöppelen gehören zu deinen Freizeitbeschäftigungen. Wobei wir auf das Schöppelen gleich noch zurückkommen. Aber Diego, bei aller Führungsstärke und sportlichen Disziplin: Deine private Agenda hast du offenbar überhaupt nicht im Griff! Deine Sixfull-Buebe würden nämlich liebend gerne wieder einmal mit dir nach Ibiza reisen. Aber einen gemeinsamen Termin mit dir zu finden, ist inzwischen schwieriger als eine Privataudienz beim Papst! Die Jungs fragen sich wahrscheinlich schon, ob sie für einen Termin bei dir zuerst ein Mandat abschliessen müssen. Diego, jetzt mal im Ernst: Dein iPhone hat doch auch eine Kalenderfunktion! Wobei … wenn man sein Handy auf Ibiza verliert, so wie du damals, nützt natürlich auch der beste Kalender nichts! Doch dieses Jahr hat sich in deinem Leben etwas Entscheidendes verändert. Du bist vor wenigen Tagen Vater einer kleinen Tochter geworden – Solean! Dazu gratuliert dir der Samichlaus von Herzen. Allerdings frage ich mich, ob du dir wirklich bewusst bist, was du da angerichtet hast. Jetzt hast du zu Hause eine neue Chefin, die das Sagen hat. Bei deiner Tochter funktionieren weder Mitarbeitergespräche noch Zielvereinbarungen. Und wenn sie nachts um drei eine Eskalation meldet, hilft dir auch kein Vaterschaftsurlaub mehr! Du wirst bald feststellen: Ein Team von Bankern zu führen, ist ein Kinderspiel. Denn deine neue Chefin wird dich Dinge lehren, die in keinem UBS-Führungsseminar vorkommen. Haushalt, Krisenmanagement und bedingungslose Unterordnung! Früher hast du beim FC Seuzach gegnerische Stürmer gestoppt. Heute versuchst du nachts um drei, den Milchfluss zu organisieren! Lieber Diego, geniesse deine letzten Jahre als vermeintlicher Chef. Denn zu Hause hast du die Führungsposition bereits verloren! Und was deine Sixfull-Buebe betrifft: Die nächste Ibiza-Reise kannst du vorläufig vergessen. Dein neues All-inclusive-Resort heisst Kinderzimmer – mit 24-Stunden-Service und ohne Happy Hour!",
    "cues": [
     [
      0.0,
-     3.34,
+     3.18,
      "Und nun kommen wir zum Höhepunkt des heutigen Abends."
     ],
     [
-     4.06,
-     4.96,
+     3.72,
+     4.62,
      "Zu unserem Chef!"
     ],
     [
-     6.08,
-     6.98,
+     5.02,
+     5.92,
      "Lieber Diego!"
     ],
     [
-     7.44,
-     8.98,
+     6.12,
+     7.88,
      "Du bist der Zweitjüngste im Team."
     ],
     [
-     9.54,
-     14.4,
+     8.5,
+     13.46,
      "Intelligent, sympathisch, kompetent und offenbar bei allen beliebt."
     ],
     [
-     15.32,
-     21.36,
+     13.94,
+     20.44,
      "Der Samichlaus hat wirklich intensiv nach deinen Schwächen gesucht und bis auf eine Sache nichts gefunden!"
     ],
     [
-     22.38,
-     23.68,
+     21.16,
+     22.8,
      "Dazu komme ich aber später."
     ],
     [
-     24.64,
-     26.44,
+     23.2,
+     25.3,
      "Das ist natürlich höchst verdächtig."
     ],
     [
-     27.16,
-     29.28,
+     25.56,
+     28.06,
      "Entweder bist du tatsächlich so perfekt …"
     ],
     [
-     30.0,
-     37.14,
+     28.06,
+     36.3,
      "Oder du hast deine Personalakte bei der UBS so gründlich bereinigt, dass selbst die Compliance nichts mehr findet!"
     ],
     [
-     37.92,
-     39.1,
+     36.76,
+     38.1,
      "Aber eines ist sicher:"
     ],
     [
-     40.0,
-     46.64,
+     38.7,
+     45.96,
      "Wer in so jungen Jahren bereits Chef von diesem Haufen geworden ist, muss entweder aussergewöhnlich talentiert sein …"
     ],
     [
-     47.33,
-     50.98,
+     45.96,
+     50.08,
      "Oder beim Stellenentscheid ist damals etwas gewaltig schiefgelaufen!"
     ],
     [
-     51.76,
-     53.72,
+     51.24,
+     53.46,
      "Sportlich warst du jedenfalls schon immer!"
     ],
     [
-     54.72,
-     62.92,
+     53.46,
+     63.34,
      "Als talentierter Innenverteidiger beim FC Seuzach in der 2. Liga warst du mit deiner Körpergrösse eine gefürchtete Waffe in der Defensive."
     ],
     [
-     63.64,
-     70.41,
+     63.74,
+     70.08,
      "Die gegnerischen Stürmer hatten vermutlich mehr Angst vor dir als unsere Kunden vor einer negativen Börsenperformance!"
     ],
     [
-     71.28,
-     74.52,
+     71.52,
+     74.44,
      "Und man sieht dir noch heute an, dass du ein Sportler bist."
     ],
     [
-     75.22,
-     80.9,
+     74.8,
+     81.04,
      "Tennis, Fahrradfahren und neuerdings sogar Schöppelen gehören zu deinen Freizeitbeschäftigungen."
     ],
     [
-     81.68,
-     84.1,
+     81.04,
+     83.92,
      "Wobei wir auf das Schöppelen gleich noch zurückkommen."
     ],
     [
-     84.96,
-     88.92,
+     84.32,
+     88.14,
      "Aber Diego, bei aller Führungsstärke und sportlichen Disziplin:"
     ],
     [
-     89.55,
-     92.88,
+     88.74,
+     92.28,
      "Deine private Agenda hast du offenbar überhaupt nicht im Griff!"
     ],
     [
-     93.8,
-     99.1,
+     92.72,
+     98.12,
      "Deine Sixfull-Buebe würden nämlich liebend gerne wieder einmal mit dir nach Ibiza reisen."
     ],
     [
-     99.64,
-     106.9,
+     98.46,
+     105.28,
      "Aber einen gemeinsamen Termin mit dir zu finden, ist inzwischen schwieriger als eine Privataudienz beim Papst!"
     ],
     [
-     107.52,
-     113.5,
+     105.58,
+     111.7,
      "Die Jungs fragen sich wahrscheinlich schon, ob sie für einen Termin bei dir zuerst ein Mandat abschliessen müssen."
     ],
     [
-     114.62,
-     116.58,
+     112.14,
+     113.66,
      "Diego, jetzt mal im Ernst:"
     ],
     [
-     117.32,
-     119.72,
+     114.06,
+     116.62,
      "Dein iPhone hat doch auch eine Kalenderfunktion!"
     ],
     [
-     120.64,
-     127.96,
+     117.08,
+     124.46,
      "Wobei … wenn man sein Handy auf Ibiza verliert, so wie du damals, nützt natürlich auch der beste Kalender nichts!"
     ],
     [
-     128.88,
-     132.38,
+     124.94,
+     128.82,
      "Doch dieses Jahr hat sich in deinem Leben etwas Entscheidendes verändert."
     ],
     [
-     133.42,
-     137.66,
+     129.46,
+     133.96,
      "Du bist vor wenigen Tagen Vater einer kleinen Tochter geworden – Solean!"
     ],
     [
-     138.68,
-     141.36,
+     133.96,
+     137.1,
      "Dazu gratuliert dir der Samichlaus von Herzen."
     ],
     [
-     142.24,
-     147.0,
+     137.5,
+     142.38,
      "Allerdings frage ich mich, ob du dir wirklich bewusst bist, was du da angerichtet hast."
     ],
     [
-     147.94,
-     151.08,
+     143.02,
+     146.6,
      "Jetzt hast du zu Hause eine neue Chefin, die das Sagen hat."
     ],
     [
-     152.16,
-     156.66,
+     146.98,
+     152.18,
      "Bei deiner Tochter funktionieren weder Mitarbeitergespräche noch Zielvereinbarungen."
     ],
     [
-     157.58,
-     162.84,
+     152.58,
+     158.28,
      "Und wenn sie nachts um drei eine Eskalation meldet, hilft dir auch kein Vaterschaftsurlaub mehr!"
     ],
     [
-     163.76,
-     165.12,
+     158.62,
+     159.88,
      "Du wirst bald feststellen:"
     ],
     [
-     165.94,
-     169.08,
+     160.38,
+     163.42,
      "Ein Team von Bankern zu führen, ist ein Kinderspiel."
     ],
     [
-     169.83,
-     175.36,
+     163.94,
+     169.58,
      "Denn deine neue Chefin wird dich Dinge lehren, die in keinem UBS-Führungsseminar vorkommen."
     ],
     [
-     176.38,
-     180.34,
+     170.0,
+     174.26,
      "Haushalt, Krisenmanagement und bedingungslose Unterordnung!"
     ],
     [
-     181.3,
-     184.9,
+     174.68,
+     178.38,
      "Früher hast du beim FC Seuzach gegnerische Stürmer gestoppt."
     ],
     [
-     185.66,
-     189.42,
+     178.88,
+     182.5,
      "Heute versuchst du nachts um drei, den Milchfluss zu organisieren!"
     ],
     [
-     190.44,
-     194.46,
+     182.88,
+     186.9,
      "Lieber Diego, geniesse deine letzten Jahre als vermeintlicher Chef."
     ],
     [
-     195.18,
-     198.22,
+     187.4,
+     190.62,
      "Denn zu Hause hast du die Führungsposition bereits verloren!"
     ],
     [
-     199.08,
-     204.9,
+     190.62,
+     196.68,
      "Und was deine Sixfull-Buebe betrifft: Die nächste Ibiza-Reise kannst du vorläufig vergessen."
     ],
     [
-     205.96,
-     213.14,
+     197.14,
+     204.5,
      "Dein neues All-inclusive-Resort heisst Kinderzimmer – mit 24-Stunden-Service und ohne Happy Hour!"
     ]
    ]
   }
  ],
  "closing": {
-  "audio": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261126_130239_bd1358c3-68f9-4754-928d-9b59001910a8.mp3",
+  "audio": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261127_221640_40516174-9316-47bc-8b06-9557d82b638c.mp3",
   "text": "So, meine lieben UBS-Sünder! Ich habe mein goldenes Buch geschlossen. Und ich muss sagen: Was für ein Team! Wir haben einen Sparfuchs mit einem riesigen Ego. Einen Banker, der gleich seine ganze Familie bei der UBS untergebracht hat. Einen Aargauer Macho mit Maserati und weissen Socken. Einen stillen Geheimnisträger. Einen Gesundheitspapst mit Sanitäterausbildung. Einen charmanten Zahlenkönig. Einen Vielflieger, dessen Privatleben selbst für den Nachrichtendienst ein Rätsel wäre. Und einen jungen Chef, der gerade gelernt hat, dass die wahre Macht nicht im Büro, sondern im Kinderzimmer liegt. Wenn das keine schlagkräftige Truppe ist! Aber halt! Da fehlt noch etwas! Der Samichlaus hat nämlich noch einige weitere Namen in seinem goldenen Buch stehen. Und diese Menschen haben etwas gemeinsam: Sie müssen tagtäglich dafür sorgen, dass die acht zuvor erwähnten Spezialisten nicht vollkommen im Chaos versinken! Es ist die sehr geschätzte ImmoPartnerin «Suzi», der Riskmanager «Gaetano», die BEM «Jenny» und die bezaubernde Assistentin Sandy sowie weitere Wegbegleiter und Fachkräfte. Nennen wir Sie heute einfachheitshalber Assistenten. Ihr Assistenten seid es, die im Hintergrund die Fäden zusammenhaltet. Ihr organisiert, koordiniert, kontrolliert, unterstützt und verzweifelt an den Aufträgen und Pendenzen! Denn während die Kollegen Kundenberater fleissig Geschäfte abschliessen, grosse Reden schwingen und sich gegenseitig ihre Performancezahlen um die Ohren hauen, sorgt Ihr dafür, dass der Laden überhaupt funktioniert und nicht auseinander fliegt! Ohne euch wäre das Team Zürich Nord ungefähr so erfolgreich wie ein Maserati ohne Motor! Ihr haltet den Beratern den Rücken frei. Ihr entlastet, wo immer es geht. Ihr denkt mit, springt ein, löst Probleme und sorgt dafür, dass aus guten Ideen auch tatsächlich gute Resultate werden. Und seien wir ehrlich: Manchmal müsst ihr wahrscheinlich sogar Probleme lösen, von denen die Berater noch gar nicht wissen, dass sie sie selbst verursacht haben! Der Samichlaus hat deshalb eine klare Botschaft: Ihr Assistenten seid keine Nebendarsteller. Ihr seid ein entscheidender Teil dieses Erfolgs! Dank euch ist aus diesem Team eine beinahe unschlagbare Truppe geworden. Und dafür habt ihr ein ganz besonders dickes Lob verdient! Eigentlich sogar einen Extrabonus! Und deshalb hat er heute eine ganz besondere Entscheidung getroffen: Die acht Beraterkollegen werden euch heute Abend eine Runde spendieren! Und Roger … Du brauchst jetzt gar nicht erst nach einem Rabattcode zu suchen! Aber jetzt einmal ganz ohne Spass: Bei allen Macken, Eigenheiten und kleinen Verrücktheiten seid ihr ein grossartiges Team. Jeder bringt seine eigenen Stärken mit. Und genau diese Mischung macht euch aus. Der Samichlaus wünscht euch weiterhin viel Erfolg, Gesundheit und vor allem genügend Humor, um auch 2027 gemeinsam durchzustehen. Und jetzt habe ich nur noch eine letzte Bitte: Lasst uns endlich essen! Denn ich habe gehört, es gibt Fondue Chinoise. Ho, ho, ho! Der Samichlaus wünscht euch eine fröhliche Weihnachtszeit!",
   "cues": [
    [
-    0.0,
-    2.14,
+    0.28,
+    1.18,
     "So, meine lieben UBS-Sünder!"
    ],
    [
-    3.04,
-    4.98,
+    2.18,
+    4.04,
     "Ich habe mein goldenes Buch geschlossen."
    ],
    [
-    5.8,
-    6.7,
+    4.04,
+    5.24,
     "Und ich muss sagen:"
    ],
    [
-    7.18,
-    8.1,
+    5.62,
+    6.52,
     "Was für ein Team!"
    ],
    [
-    9.08,
-    11.68,
+    7.12,
+    9.7,
     "Wir haben einen Sparfuchs mit einem riesigen Ego."
    ],
    [
-    12.46,
-    16.48,
+    10.16,
+    14.06,
     "Einen Banker, der gleich seine ganze Familie bei der UBS untergebracht hat."
    ],
    [
-    17.36,
-    20.6,
+    14.54,
+    17.74,
     "Einen Aargauer Macho mit Maserati und weissen Socken."
    ],
    [
-    21.36,
-    23.08,
+    18.36,
+    19.92,
     "Einen stillen Geheimnisträger."
    ],
    [
-    23.96,
-    26.72,
+    20.4,
+    23.04,
     "Einen Gesundheitspapst mit Sanitäterausbildung."
    ],
    [
-    27.64,
-    29.5,
+    23.64,
+    25.46,
     "Einen charmanten Zahlenkönig."
    ],
    [
-    30.28,
-    34.9,
+    25.46,
+    30.46,
     "Einen Vielflieger, dessen Privatleben selbst für den Nachrichtendienst ein Rätsel wäre."
    ],
    [
-    35.56,
-    42.54,
+    30.46,
+    37.42,
     "Und einen jungen Chef, der gerade gelernt hat, dass die wahre Macht nicht im Büro, sondern im Kinderzimmer liegt."
    ],
    [
-    43.36,
-    45.7,
+    37.88,
+    40.12,
     "Wenn das keine schlagkräftige Truppe ist!"
    ],
    [
-    46.48,
-    47.38,
+    40.58,
+    41.48,
     "Aber halt!"
    ],
    [
-    47.66,
-    48.58,
+    41.54,
+    42.5,
     "Da fehlt noch etwas!"
    ],
    [
-    49.32,
-    53.92,
+    43.1,
+    47.48,
     "Der Samichlaus hat nämlich noch einige weitere Namen in seinem goldenen Buch stehen."
    ],
    [
-    54.54,
-    56.86,
+    47.48,
+    50.1,
     "Und diese Menschen haben etwas gemeinsam:"
    ],
    [
-    57.76,
-    65.06,
+    50.1,
+    57.62,
     "Sie müssen tagtäglich dafür sorgen, dass die acht zuvor erwähnten Spezialisten nicht vollkommen im Chaos versinken!"
    ],
    [
-    66.2,
-    78.44,
+    58.44,
+    70.26,
     "Es ist die sehr geschätzte ImmoPartnerin «Suzi», der Riskmanager «Gaetano», die BEM «Jenny» und die bezaubernde Assistentin Sandy sowie weitere Wegbegleiter und Fachkräfte."
    ],
    [
-    79.26,
-    82.44,
+    70.82,
+    73.84,
     "Nennen wir Sie heute einfachheitshalber Assistenten."
    ],
    [
-    83.22,
-    87.28,
+    74.4,
+    78.54,
     "Ihr Assistenten seid es, die im Hintergrund die Fäden zusammenhaltet."
    ],
    [
-    87.86,
-    95.06,
+    78.54,
+    86.08,
     "Ihr organisiert, koordiniert, kontrolliert, unterstützt und verzweifelt an den Aufträgen und Pendenzen!"
    ],
    [
-    95.06,
-    111.53,
+    86.66,
+    99.74,
     "Denn während die Kollegen Kundenberater fleissig Geschäfte abschliessen, grosse Reden schwingen und sich gegenseitig ihre Performancezahlen um die Ohren hauen, sorgt Ihr dafür, dass der Laden überhaupt funktioniert und nicht auseinander fliegt!"
    ],
    [
-    112.18,
-    119.06,
+    101.34,
+    107.42,
     "Ohne euch wäre das Team Zürich Nord ungefähr so erfolgreich wie ein Maserati ohne Motor!"
    ],
    [
-    119.86,
-    122.38,
+    107.42,
+    110.2,
     "Ihr haltet den Beratern den Rücken frei."
    ],
    [
-    123.2,
-    124.94,
+    110.74,
+    112.52,
     "Ihr entlastet, wo immer es geht."
    ],
    [
-    125.82,
-    134.06,
+    113.22,
+    121.24,
     "Ihr denkt mit, springt ein, löst Probleme und sorgt dafür, dass aus guten Ideen auch tatsächlich gute Resultate werden."
    ],
    [
-    134.94,
-    135.9,
+    121.88,
+    122.84,
     "Und seien wir ehrlich:"
    ],
    [
-    136.74,
-    143.86,
+    123.56,
+    130.74,
     "Manchmal müsst ihr wahrscheinlich sogar Probleme lösen, von denen die Berater noch gar nicht wissen, dass sie sie selbst verursacht haben!"
    ],
    [
-    144.62,
-    147.44,
+    131.42,
+    134.06,
     "Der Samichlaus hat deshalb eine klare Botschaft:"
    ],
    [
-    148.3,
-    150.64,
+    134.06,
+    136.96,
     "Ihr Assistenten seid keine Nebendarsteller."
    ],
    [
-    151.4,
-    153.84,
+    137.5,
+    140.08,
     "Ihr seid ein entscheidender Teil dieses Erfolgs!"
    ],
    [
-    154.66,
-    159.46,
+    140.62,
+    144.9,
     "Dank euch ist aus diesem Team eine beinahe unschlagbare Truppe geworden."
    ],
    [
-    160.36,
-    163.68,
+    145.52,
+    148.72,
     "Und dafür habt ihr ein ganz besonders dickes Lob verdient!"
    ],
    [
-    164.54,
-    166.29,
+    149.28,
+    150.5,
     "Eigentlich sogar einen Extrabonus!"
    ],
    [
-    166.8,
-    171.06,
+    152.02,
+    155.08,
     "Und deshalb hat er heute eine ganz besondere Entscheidung getroffen:"
    ],
    [
-    171.96,
-    175.64,
+    155.82,
+    159.58,
     "Die acht Beraterkollegen werden euch heute Abend eine Runde spendieren!"
    ],
    [
-    176.48,
-    177.38,
+    159.58,
+    160.78,
     "Und Roger …"
    ],
    [
-    177.78,
-    180.82,
+    161.46,
+    164.48,
     "Du brauchst jetzt gar nicht erst nach einem Rabattcode zu suchen!"
    ],
    [
-    181.76,
-    183.34,
+    165.26,
+    166.66,
     "Aber jetzt einmal ganz ohne Spass:"
    ],
    [
-    184.4,
-    190.08,
+    167.82,
+    173.32,
     "Bei allen Macken, Eigenheiten und kleinen Verrücktheiten seid ihr ein grossartiges Team."
    ],
    [
-    191.2,
-    193.32,
+    174.04,
+    176.08,
     "Jeder bringt seine eigenen Stärken mit."
    ],
    [
-    193.32,
-    196.6,
+    176.56,
+    178.7,
     "Und genau diese Mischung macht euch aus."
    ],
    [
-    197.62,
-    208.22,
+    179.48,
+    188.78,
     "Der Samichlaus wünscht euch weiterhin viel Erfolg, Gesundheit und vor allem genügend Humor, um auch 2027 gemeinsam durchzustehen."
    ],
    [
-    208.94,
-    211.36,
+    188.78,
+    191.34,
     "Und jetzt habe ich nur noch eine letzte Bitte:"
    ],
    [
-    212.2,
-    213.74,
+    192.34,
+    193.52,
     "Lasst uns endlich essen!"
    ],
    [
-    214.36,
-    217.39,
+    194.14,
+    196.42,
     "Denn ich habe gehört, es gibt Fondue Chinoise."
    ],
    [
-    218.02,
-    219.0,
+    196.98,
+    197.9,
     "Ho, ho, ho!"
    ],
    [
-    219.0,
-    223.16,
+    198.54,
+    201.64,
     "Der Samichlaus wünscht euch eine fröhliche Weihnachtszeit!"
    ]
-  ]
+  ],
+  "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/02da7915-5804-4d64-aae2-e6397a535de5.mp4"
  }
 }

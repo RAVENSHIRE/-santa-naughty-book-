@@ -11,46 +11,68 @@
   <body data-scene="desk">
     <!-- Bühne im 16:9-Format, füllt das Fenster (wie object-fit: cover) -->
     <div id="stage">
-      <img id="deskImg" class="layer desk-only" alt="" />
-      <canvas id="deskSnow" class="layer desk-only"></canvas>
-      <button id="globe" class="desk-only" aria-label="Schneekugel schütteln">
-        <span class="globe-img"></span>
-        <canvas id="globeSnow"></canvas>
-        <span class="globe-shine"></span>
-      </button>
-      <video id="introVideo" class="layer intro-only" playsinline preload="auto"></video>
-      <video id="idleVideo" class="layer room-only" muted loop playsinline preload="auto"></video>
-      <video id="talkVideo" class="layer room-only" muted loop playsinline preload="auto"></video>
+      <!-- Szene 1: Schreibtisch im Flughafen-HQ -->
+      <div id="desk" class="layer scene-desk">
+        <img id="deskImg" class="layer" alt="" />
+        <canvas id="deskSnow" class="layer"></canvas>
+        <button id="globe" aria-label="Schneekugel schütteln">
+          <span class="globe-img"></span>
+          <span class="globe-glow"></span>
+          <canvas id="globeSnow"></canvas>
+          <span class="globe-shine"></span>
+        </button>
+      </div>
+      <!-- Szene 2: Intro-Film -->
+      <video id="introVideo" class="layer scene-intro" playsinline preload="auto"></video>
+      <!-- Szene 3: Stube im Häuschen -->
+      <div id="room" class="layer scene-room">
+        <video id="idleVideo" class="layer" muted loop playsinline preload="auto"></video>
+        <video id="talkVideo" class="layer" muted loop playsinline preload="auto"></video>
+        <!-- lippensynchrone Clips (mit Ton); zwei Player wechseln sich ab, damit der nächste schon lädt -->
+        <video id="lipA" class="layer lip" playsinline preload="auto"></video>
+        <video id="lipB" class="layer lip" playsinline preload="auto"></video>
+        <div class="vignette"></div>
+      </div>
+      <!-- warmes Licht für den Übergang Haus → Stube -->
+      <div id="glow" class="glow"></div>
     </div>
 
     <!-- Bedienoberfläche, immer im sichtbaren Bereich -->
     <div id="ui">
-      <p id="deskHint" class="hint desk-only">Tippe auf die Schneekugel</p>
-      <button id="skipIntro" class="ghost intro-only">Überspringen ›</button>
+      <p id="deskHint" class="hint scene-desk">Tippe auf die Schneekugel</p>
+      <button id="skipIntro" class="ghost scene-intro">Überspringen ›</button>
 
-      <div id="caption" class="caption room-only"></div>
+      <div id="caption" class="caption scene-room"></div>
 
-      <div id="callBar" class="call-bar room-only">
+      <div id="callBar" class="call-bar scene-room">
         <button id="callBtn" class="call-btn"><span class="phone-ico">📞</span> Samichlaus anrufen</button>
       </div>
 
-      <div id="phone" class="phone-ui room-only" hidden>
+      <div id="phone" class="phone-ui scene-room" hidden>
         <div class="phone-top">
           <span class="live-dot"></span>
           <span id="phoneState">Samichlaus · Nordpol-HQ</span>
           <span id="phoneTimer">00:00</span>
           <button id="hangupBtn" class="hangup" aria-label="Auflegen">Auflegen</button>
         </div>
-        <div id="listen" class="listen" hidden>
-          <span class="mic">🎙️</span>
+        <div id="listen" class="listen" data-state="idle" hidden>
+          <button id="micBtn" class="mic-btn" aria-label="Tippen und Namen sagen">
+            <span class="mic-ring"></span><span class="mic-ico">🎙️</span>
+          </button>
           <span id="listenText">Sag deinen Namen …</span>
         </div>
         <div id="names" class="names" hidden></div>
       </div>
 
       <div id="help" class="help" hidden>
-        <b>Gastgeber-Tasten</b><br />
-        1–8 Geschichte direkt · S Schlusswort · Leertaste Pause · Esc zurück zur Kugel · F Vollbild · H Hilfe
+        <b>Gastgeber</b><br />
+        Leertaste: schütteln / weiter / anrufen / Pause · 1–8 Geschichte direkt (oder Name wählen, während er zuhört) ·
+        S Schlusswort · Esc zurück zur Kugel · F Vollbild · M Mikrofon testen · K ElevenLabs-Schlüssel · H Hilfe
+        <div class="help-row">Spracherkennung: <b id="engineInfo">–</b></div>
+        <div class="help-row">
+          <button id="micTestBtn" class="small-btn">🎙️ Mikrofon testen</button>
+          <span id="micTestOut"></span>
+        </div>
       </div>
       <div id="fade" class="fade"></div>
       <div id="loading" class="loading">Der Samichlaus putzt seine Brille …</div>
