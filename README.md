@@ -38,6 +38,12 @@ https://raw.githack.com/RAVENSHIRE/-santa-naughty-book-/main/demo/samichlaus-hot
 Am besten im Querformat und im richtigen Browser (Safari/Chrome, nicht in einer App-Vorschau), Mikrofon erlauben.
 Neu bauen mit `npm run build:single`.
 
+## Versionen
+
+| Version | Stand | Fester Link (ändert sich nie) |
+| --- | --- | --- |
+| **MVP 1** (30.11.) | Miniatur-Figur, Stimme Callum, Geschichten lippensynchron mit Untertiteln, Anruf mit Namenserkennung. Commit `238c4e6`. | https://rawcdn.githack.com/RAVENSHIRE/-santa-naughty-book-/238c4e6481762498e74633b869f22fa101fbb928/demo/samichlaus-hotline.html |
+
 ## Entwickeln
 
 ```bash
