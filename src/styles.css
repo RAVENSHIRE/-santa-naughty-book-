@@ -128,16 +128,27 @@ body[data-scene='intro']:not(.rolling) #desk { opacity: 1; }
 #room { overflow: hidden; }
 #room > video { transition: transform 1.8s var(--soft); }
 /* Ankommen: von etwas näher sanft zurückziehen */
-#room.arrive > video { transform: scale(1.14); transition: none; }
-/* Während des Anrufs fährt die Kamera ganz langsam näher */
-body.in-call #room > video { transform: scale(1.07); transition: transform 40s linear; }
+#room.arrive > video { transform: scale(1.06); transition: none; }
+/* kein Zoom im Anruf – das Bild bleibt in voller Schärfe */
 #talkVideo { opacity: 0; transition: opacity 0.4s ease, transform 1.8s var(--soft); }
-body.in-call #talkVideo { transition: opacity 0.4s ease, transform 40s linear; }
 #talkVideo.on { opacity: 1; }
 /* lippensynchrone Clips liegen über den Schleifen und blenden weich ein/aus */
 #room > video.lip { opacity: 0; transition: opacity 0.35s ease, transform 1.8s var(--soft); }
-body.in-call #room > video.lip { transition: opacity 0.35s ease, transform 40s linear; }
+
 #room > video.lip.on { opacity: 1; }
+/* Szenen zur Geschichte – liegen über dem Samichlaus, Ton und Untertitel laufen weiter */
+.cutaway { z-index: 9000; opacity: 0; overflow: hidden; pointer-events: none; transition: opacity 0.6s ease; background: #05080f; }
+.cutaway.on { opacity: 1; }
+.cutaway img, .cutaway video { opacity: 0; }
+.cutaway[data-kind='still'] img, .cutaway[data-kind='clip'] video { opacity: 1; }
+.cutaway.on[data-kind='still'] img { animation: kenburns var(--dur, 6s) linear both; }
+.cutaway.on[data-kind='clip'] video { animation: drift var(--dur, 6s) linear both; }
+@keyframes kenburns {
+  from { transform: scale(1.03) translate(0, 0); }
+  to { transform: scale(1.16) translate(var(--kx, -2%), var(--ky, -1.5%)); }
+}
+@keyframes drift { from { transform: scale(1.0); } to { transform: scale(1.04); } }
+.vignette { z-index: 9001; }
 /* Kamera fährt am Ende des Intros in die leuchtende Tür (Position aus show.json) */
 #introVideo { transform-origin: var(--ex, 50%) var(--ey, 50%); }
 .vignette { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse at 50% 45%, transparent 55%, rgba(0, 0, 0, 0.45)); }

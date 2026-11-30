@@ -24,12 +24,13 @@ export function koelner(word: string): string {
     else if (c === 'h') d = '';
     else if (c === 'b') d = '1';
     else if (c === 'p') d = next === 'h' ? '3' : '1';
-    else if (c === 'd' || c === 't') d = 'csz'.includes(next) ? '8' : '2';
+    // Achtung: ''.includes('') ist immer true – am Wortende gibt es kein «next»
+    else if (c === 'd' || c === 't') d = next && 'csz'.includes(next) ? '8' : '2';
     else if (c === 'f' || c === 'v' || c === 'w') d = '3';
     else if (c === 'g' || c === 'k' || c === 'q') d = '4';
     else if (c === 'c') {
-      if (i === 0) d = 'ahkloqrux'.includes(next) ? '4' : '8';
-      else d = 'sz'.includes(prev) || !'ahkoqux'.includes(next) ? '8' : '4';
+      if (i === 0) d = next && 'ahkloqrux'.includes(next) ? '4' : '8';
+      else d = 'sz'.includes(prev) || !(next && 'ahkoqux'.includes(next)) ? '8' : '4';
     } else if (c === 'x') d = 'ckq'.includes(prev) ? '8' : '48';
     else if (c === 'l') d = '5';
     else if (c === 'm' || c === 'n') d = '6';
@@ -60,6 +61,12 @@ const norm = (s: string) =>
     .replace(/[̀-ͯ]/g, '')
     .replace(/[^a-z\s]/g, ' ');
 
+/** Wörter, die jemand zum Samichlaus sagt, aber kein Name aus dem Buch sind («Hallo Sami Klaus» ≠ Simi, «Nikolaus» ≠ Nicola) */
+const STOP = new Set([
+  'sami', 'samy', 'sammi', 'samichlaus', 'samiklaus', 'samichlous', 'santiklaus', 'chlaus', 'chlous', 'klaus', 'claus',
+  'nikolaus', 'niklaus', 'nicolaus', 'nikolas', 'santa', 'weihnachtsmann', 'hallo', 'grueezi', 'gruezi', 'salut',
+]);
+
 export interface Candidate {
   id: string;
   names: string[];
@@ -72,7 +79,9 @@ export interface Candidate {
 export function matchName(heard: string[], people: Candidate[]): string | null {
   let best: { id: string; score: number } | null = null;
   for (const text of heard) {
-    const words = norm(text).split(/\s+/).filter((w) => w.length >= 3);
+    const words = norm(text)
+      .split(/\s+/)
+      .filter((w) => w.length >= 3 && !STOP.has(w));
     for (const w of words) {
       const wk = koelner(w);
       for (const p of people) {
@@ -80,11 +89,16 @@ export function matchName(heard: string[], people: Candidate[]): string | null {
           const n = norm(name).trim();
           let score = 0;
           if (w === n) score = 100;
-          else if (wk && wk === koelner(n)) score = 80;
+          // gleicher Klang – nur bei längeren Wörtern (sonst klingt «des» wie «Thias», «zäme» wie «Simi»)
+          else if (w.length >= 5 && n.length >= 5 && wk === koelner(n)) score = 80;
           else {
             const dist = lev(w, n);
             if (dist <= 1 && n.length >= 4) score = 70;
             else if (dist <= 2 && n.length >= 6) score = 55;
+            // Name klebt am Wort davor («Libarroger», «derpavel»)
+            else if (n.length >= 5 && w.length > n.length && w.endsWith(n)) score = 60;
+            // klingt fast gleich und sieht ähnlich aus («Tomath» → Thomas, «Parvel» → Pavel)
+            else if (n.length >= 5 && w.length >= 5 && wk[0] === koelner(n)[0] && lev(wk, koelner(n)) <= 1 && dist <= 2) score = 45;
           }
           if (score && (!best || score > best.score)) best = { id: p.id, score };
         }

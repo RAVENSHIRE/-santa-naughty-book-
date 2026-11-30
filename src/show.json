@@ -8,7 +8,7 @@
   }
  },
  "intro": {
-  "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/abf10a76-f8d8-4cfc-a5b4-ef057300e631.mp4",
+  "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/04b75360-3624-45a5-93dc-f694b2e9ec43.mp4",
   "voice": "",
   "voiceDelay": 0,
   "videoVolume": 1.0,
@@ -19,8 +19,8 @@
  },
  "room": {
   "poster": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/dc44e66a-fb30-4bf3-9d0d-b07a28e2a320.jpg",
-  "idle": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/a50673e5-c20c-45ba-9f24-2e906bf4dc6f.mp4",
-  "talk": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/5c98377f-e542-4473-ae82-813ed9b846e9.mp4"
+  "idle": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/df27fb14-cb1d-4a31-81d4-f5047fe4d337.mp4",
+  "talk": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/a47472b9-6586-426a-b6fd-e6fc469c38be.mp4"
  },
  "lines": {
   "greet": {
@@ -53,7 +53,7 @@
      "Wie heisst du?"
     ]
    ],
-   "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/e2f069fd-331e-402d-9702-e119ada83bb8.mp4"
+   "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/89e69a60-0a32-4a9d-adc9-671a8ec57aa3.mp4"
   },
   "found": {
    "audio": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261127_221334_49e7055d-66e5-49e9-8af4-8155bd38223b.mp3",
@@ -75,7 +75,7 @@
      "Hör gut zu!"
     ]
    ],
-   "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/9da42d4c-8b0c-44f7-8de8-273bfe0f2f0f.mp4"
+   "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/0127fdd3-27b8-494a-a90d-88067c375aa9.mp4"
   },
   "retry": {
    "audio": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261127_221335_58371d54-e058-4e12-a521-9fbe3525f197.mp3",
@@ -92,7 +92,7 @@
      "Sag mir doch bitte nochmals deinen Namen."
     ]
    ],
-   "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/feec2b9c-a716-48c0-ace2-9a78b8b7d446.mp4"
+   "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/d8be1ab9-3717-41b4-ad45-2b95e9cee0f0.mp4"
   },
   "notfound": {
    "audio": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261127_221334_e57d9289-90c7-44f6-bbda-47d30e8d3313.mp3",
@@ -109,7 +109,7 @@
      "Tipp ihn doch einfach unten an!"
     ]
    ],
-   "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/15a3eccc-322b-4ce5-bffd-61cc7e175fb4.mp4"
+   "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/c47b6960-f0cc-4884-be55-9615cb4bd578.mp4"
   },
   "bye": {
    "audio": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261127_221334_8c7246fc-b194-4dec-b3a5-702ffac9dfed.mp3",
@@ -131,7 +131,7 @@
      "Wer ruft als Nächstes an?"
     ]
    ],
-   "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/977c876a-8f56-4dd8-bb8c-8b31999777c4.mp4"
+   "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/097a6b54-3f4c-492e-97c0-d07234465695.mp4"
   }
  },
  "people": [
@@ -142,7 +142,11 @@
     "Roger",
     "Rodscher",
     "Rotscher",
-    "Rocher"
+    "Rocher",
+    "Roschee",
+    "Rosche",
+    "Roché",
+    "Rogé"
    ],
    "title": "Der sparsame Superbanker",
    "audio": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261127_221602_69456011-efa9-4d86-a9f6-c4200f329897.mp3",
@@ -249,7 +253,27 @@
      "Dein Ego wird sich davon schneller erholen als dein Muskelkater nach dem Padel!"
     ]
    ],
-   "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/7a9cd4c8-cd26-4119-8568-cb7684a334aa.mp4"
+   "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/3fdce85e-b761-4230-852c-54a549f26272.mp4",
+   "scenes": [
+    {
+     "at": 17.12,
+     "dur": 5.5,
+     "kind": "still",
+     "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/2e7849be-9e48-4317-938c-56ee83f514b1.jpg"
+    },
+    {
+     "at": 29.56,
+     "dur": 5.5,
+     "kind": "still",
+     "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/3b3565d1-0d86-4f65-b153-c742967b81aa.jpg"
+    },
+    {
+     "at": 43.32,
+     "dur": 5.0,
+     "kind": "clip",
+     "src": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261130_162550_f7837abb-c735-457a-a80e-7621d5ee1baf.mp4"
+    }
+   ]
   },
   {
    "id": "sandro",
@@ -422,7 +446,27 @@
      "Sondern möglicherweise gleich eine ganze Familienabteilung!"
     ]
    ],
-   "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/7c93fc26-e2fa-41e4-85e7-4f37a79041df.mp4"
+   "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/b8136d65-52a3-4b9b-8408-5172d1410f00.mp4",
+   "scenes": [
+    {
+     "at": 19.94,
+     "dur": 5.5,
+     "kind": "still",
+     "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/07616079-8be2-41d5-b00c-3abe636226e8.jpg"
+    },
+    {
+     "at": 44.46,
+     "dur": 5.0,
+     "kind": "clip",
+     "src": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261130_162549_b9a62d25-2e76-41b3-b15e-fe50b4610ce5.mp4"
+    },
+    {
+     "at": 85.1,
+     "dur": 5.5,
+     "kind": "still",
+     "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/1ce01948-0645-49e8-81f5-bade3ca8c5d8.jpg"
+    }
+   ]
   },
   {
    "id": "pavel",
@@ -603,15 +647,34 @@
      "Und weisse Socken machen die Sache definitiv nicht besser!"
     ]
    ],
-   "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/d85787f3-b7c1-4a3a-b5a4-875adb62a597.mp4"
+   "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/1a334a4f-29ec-4fde-8158-05d091a7b4f8.mp4",
+   "scenes": [
+    {
+     "at": 14.64,
+     "dur": 5.5,
+     "kind": "still",
+     "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/c2442901-baf4-4124-8f0c-a8d9088930ef.jpg"
+    },
+    {
+     "at": 51.38,
+     "dur": 5.0,
+     "kind": "clip",
+     "src": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261130_162548_17756e57-8ee9-4f3d-afa7-62c6abbe61cf.mp4"
+    },
+    {
+     "at": 70.94,
+     "dur": 5.5,
+     "kind": "still",
+     "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/235c6249-3d1b-4e76-9c99-7ce12891580f.jpg"
+    }
+   ]
   },
   {
    "id": "simon",
    "name": "Simon",
    "names": [
     "Simon",
-    "Simi",
-    "Simu"
+    "Simi"
    ],
    "title": "Der enttarnte Geheimagent auf der Vespa",
    "audio": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261127_221603_a49ed47e-08c8-4431-bddc-0db519e70711.mp3",
@@ -813,7 +876,27 @@
      "Und falls du eines Tages wieder einen Schnauz wachsen lässt, wissen wir wenigstens, dass deine nächste Karrierekrise unmittelbar bevorsteht!"
     ]
    ],
-   "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/d28bfebb-5f72-4e66-b72e-dd6bddbc75ad.mp4"
+   "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/c621b602-06f0-4ced-9035-12184498d00e.mp4",
+   "scenes": [
+    {
+     "at": 7.44,
+     "dur": 5.5,
+     "kind": "still",
+     "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/0b6cf0f9-17ea-49e2-8b39-70e42e3a74bb.jpg"
+    },
+    {
+     "at": 46.54,
+     "dur": 5.5,
+     "kind": "still",
+     "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/2c0f6aa9-23db-4456-a6e4-89db17824158.jpg"
+    },
+    {
+     "at": 98.18,
+     "dur": 5.0,
+     "kind": "clip",
+     "src": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261130_162548_abf9c369-0078-41e0-a5d7-e2c3c79b437e.mp4"
+    }
+   ]
   },
   {
    "id": "nicola",
@@ -939,7 +1022,27 @@
      "Es ist beruhigend zu wissen, dass wir jemanden im Team haben, der nicht nur unser finanzielles, sondern notfalls auch unser körperliches Überleben sicherstellt."
     ]
    ],
-   "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/b3cc18fe-553f-4cd5-a1c1-93601543200e.mp4"
+   "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/fd10fb95-8acc-4637-bf0d-ee506fc4f51e.mp4",
+   "scenes": [
+    {
+     "at": 13.6,
+     "dur": 5.5,
+     "kind": "still",
+     "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/7d2e8a53-1df1-439f-b78c-2581ff33fad8.jpg"
+    },
+    {
+     "at": 31.22,
+     "dur": 5.5,
+     "kind": "still",
+     "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/d1ebf84f-1958-424f-bd5b-ec72e7317510.jpg"
+    },
+    {
+     "at": 48.44,
+     "dur": 5.0,
+     "kind": "clip",
+     "src": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261130_162554_ca951451-d8aa-46b3-9c2a-e03223462694.mp4"
+    }
+   ]
   },
   {
    "id": "matthias",
@@ -949,9 +1052,7 @@
     "Mathias",
     "Matias",
     "Matze",
-    "Thias",
-    "Mättu",
-    "Mätthu"
+    "Thias"
    ],
    "title": "Der charmante Zahlenkönig",
    "audio": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261127_221602_3191795a-5b7d-4591-a67a-d017f0bd73b2.mp3",
@@ -1103,7 +1204,27 @@
      "Nächstes Jahr beginnt die Rangliste wieder bei null!"
     ]
    ],
-   "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/c267c71b-6cbe-4661-aabc-6ddda4763458.mp4"
+   "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/b2611a9e-aeee-4ab1-ab64-6ed7650b386e.mp4",
+   "scenes": [
+    {
+     "at": 24.14,
+     "dur": 5.5,
+     "kind": "still",
+     "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/541a14e5-3157-44d9-9a49-1e94ee9e1b71.jpg"
+    },
+    {
+     "at": 38.4,
+     "dur": 5.0,
+     "kind": "clip",
+     "src": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261130_162550_b8c42155-a8e4-46e6-a406-5e6e73c2be0b.mp4"
+    },
+    {
+     "at": 63.96,
+     "dur": 5.5,
+     "kind": "still",
+     "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/b1f0e214-a905-4c6c-a6a1-1e1967a3a975.jpg"
+    }
+   ]
   },
   {
    "id": "thomas",
@@ -1255,7 +1376,27 @@
      "Sonst muss die Compliance-Abteilung tatsächlich noch ein Dossier über dich eröffnen!"
     ]
    ],
-   "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/2e183dad-115d-40c6-8dab-b8e2951df219.mp4"
+   "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/4f8fbfb8-35e6-4f99-826d-31d794e8c06b.mp4",
+   "scenes": [
+    {
+     "at": 29.62,
+     "dur": 5.0,
+     "kind": "clip",
+     "src": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261130_162942_50c659b0-2487-4f8a-8163-35d5437b9cfe.mp4"
+    },
+    {
+     "at": 39.8,
+     "dur": 5.5,
+     "kind": "still",
+     "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/55668dbf-e933-440e-880d-00542760f0f2.jpg"
+    },
+    {
+     "at": 84.32,
+     "dur": 5.5,
+     "kind": "still",
+     "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/991918b3-795e-49bf-9537-2de891c0f290.jpg"
+    }
+   ]
   },
   {
    "id": "diego",
@@ -1489,7 +1630,27 @@
      "Dein neues All-inclusive-Resort heisst Kinderzimmer – mit 24-Stunden-Service und ohne Happy Hour!"
     ]
    ],
-   "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/034f6cc5-5b01-4a4e-94e5-2fdd94ba36af.mp4"
+   "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/30322747-2456-41e5-9144-060267a5fc01.mp4",
+   "scenes": [
+    {
+     "at": 53.66,
+     "dur": 5.5,
+     "kind": "still",
+     "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/fdb8ddf6-15f8-4c10-a51d-f14757b44f3a.jpg"
+    },
+    {
+     "at": 92.92,
+     "dur": 5.5,
+     "kind": "still",
+     "src": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261130_154247_95d6d071-5b30-40e3-87ce-d46b5223e345.png"
+    },
+    {
+     "at": 129.66,
+     "dur": 5.0,
+     "kind": "clip",
+     "src": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261130_162943_8f40f6d3-237b-45d2-ab2c-6844a69a3736.mp4"
+    }
+   ]
   }
  ],
  "closing": {
@@ -1742,6 +1903,26 @@
     "Der Samichlaus wünscht euch eine fröhliche Weihnachtszeit!"
    ]
   ],
-  "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/02da7915-5804-4d64-aae2-e6397a535de5.mp4"
+  "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/f371c609-b60b-4b5f-afe2-2e1ab0fe64ad.mp4",
+  "scenes": [
+   {
+    "at": 7.32,
+    "dur": 5.5,
+    "kind": "still",
+    "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/5db44978-ca71-4935-b1c2-562b58621a9c.jpg"
+   },
+   {
+    "at": 71.02,
+    "dur": 5.5,
+    "kind": "still",
+    "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/1984a809-321b-42e3-b63a-fc4d812d4783.jpg"
+   },
+   {
+    "at": 194.34,
+    "dur": 5.0,
+    "kind": "clip",
+    "src": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261130_162942_9f96c061-b9fb-453e-803f-1694ad401b1c.mp4"
+   }
+  ]
  }
 }

@@ -5,12 +5,18 @@ Interaktive Webseite für das Team-Weihnachtsessen – alles im selben Miniatur-
 1. **Startbild** – Schreibtisch im Flughafen-Hauptquartier, auf dem Tisch eine dunkle Schneekugel.
 2. **Klick auf die Kugel** – die Aufnahme ruckelt wie von Hand geschüttelt, der Schnee wirbelt, die Kugel leuchtet auf,
    und der Film startet nahtlos: Die Kamera fährt in die Kugel, die Samichlaus-Figur landet mit dem Schlitten,
-   steigt ab, begrüsst alle («Ihr Sünder: Macht euch bereit!») und geht ins Häuschen. Die Kamera fliegt ins warme Licht der Tür.
+   und in der **Nahaufnahme begrüsst er alle lippensynchron** (dieselbe Stimme wie im Anruf, darunter nur Wind,
+   Schlittenglocken, Schritte im Schnee und die Tür – keine KI-Geräusche). Dann geht er ins Häuschen.
 3. **Stube** – die Figur sitzt im Sessel mit dem goldenen Buch.
 4. **Anruf** – «Samichlaus anrufen» → es klingelt → «Wie heisst du?» → der Gast sagt seinen Namen →
    der Samichlaus erzählt seine Geschichte, **lippensynchron**, mit Untertiteln.
-   - Spracherkennung im Browser (Chrome, Edge, Safari). Hört er nichts oder darf er nicht zuhören (iPhone),
-     erscheint ein grüner 🎙️-Knopf: antippen und Namen sagen. Oder einfach den Namen antippen.
+   Zu jeder Geschichte erscheinen **drei kurze Szenen** (ein KI-Filmclip und zwei Bilder mit Kamerafahrt) –
+   passend zum gerade gesprochenen Satz, während er weitererzählt. Alles in 1080p.
+   - **Eingebaute Spracherkennung** (Whisper, läuft direkt im Browser, lädt beim ersten Öffnen ca. 80 MB und
+     merkt sich das Modell). Parallel dazu die Browser-Erkennung von Chrome/Edge. Sie kennt die Namen und
+     Spitznamen und ignoriert «Hallo Samichlaus». Hört er nichts, erscheint ein grüner 🎙️-Knopf:
+     antippen und Namen sagen. Oder einfach den Namen antippen.
+   - Tipp für den Abend: die Seite **vorher einmal öffnen** (lädt das Erkennungsmodell) und mit Taste **M** testen.
    - Optional genauer: eigenen ElevenLabs-Schlüssel mit Taste **K** hinterlegen (bleibt nur in diesem Browser).
 
 Bilder und Filme: Higgsfield (GPT Image 2.6, Kling 3.0), Lippensynchronisation: Sync Lipsync 3.
@@ -42,6 +48,7 @@ Neu bauen mit `npm run build:single`.
 
 | Version | Stand | Fester Link (ändert sich nie) |
 | --- | --- | --- |
+| **V4** (30.11.) | Intro lippensynchron mit sauberem Ton, eingebaute Spracherkennung, 27 Szenen zu den Geschichten, alles 1080p. | (Link folgt nach dem Hochladen) |
 | **MVP 1** (30.11.) | Miniatur-Figur, Stimme Callum, Geschichten lippensynchron mit Untertiteln, Anruf mit Namenserkennung. Commit `238c4e6`. | https://rawcdn.githack.com/RAVENSHIRE/-santa-naughty-book-/238c4e6481762498e74633b869f22fa101fbb928/demo/samichlaus-hotline.html |
 
 ## Entwickeln

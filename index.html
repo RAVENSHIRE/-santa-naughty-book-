@@ -31,6 +31,11 @@
         <!-- lippensynchrone Clips (mit Ton); zwei Player wechseln sich ab, damit der nächste schon lädt -->
         <video id="lipA" class="layer lip" playsinline preload="auto"></video>
         <video id="lipB" class="layer lip" playsinline preload="auto"></video>
+        <!-- Szenen zur Geschichte: Bild mit Kamerafahrt oder kurzer Clip, während der Samichlaus weiterspricht -->
+        <div id="cutaway" class="layer cutaway" data-kind="still">
+          <img id="cutImg" class="layer" alt="" />
+          <video id="cutVid" class="layer" muted playsinline preload="auto"></video>
+        </div>
         <div class="vignette"></div>
       </div>
       <!-- warmes Licht für den Übergang Haus → Stube -->

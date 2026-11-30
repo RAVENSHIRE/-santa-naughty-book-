@@ -1,7 +1,7 @@
 import './styles.css';
 import show from './show.json';
 import { matchName } from './names';
-import { ear, primeMic, explain, isFatal } from './ear';
+import { ear, primeMic, explain, isFatal, preloadLocal } from './ear';
 import * as sfx from './sfx';
 
 /* ======================================================================
@@ -14,6 +14,14 @@ interface Line {
   cues?: Cue[];
   /** lippensynchroner Clip (mit Ton) – wenn vorhanden, spricht der Samichlaus sichtbar mit */
   video?: string;
+  /** Szenen zur Geschichte: ab Sekunde «at» für «dur» Sekunden eingeblendet */
+  scenes?: SceneCue[];
+}
+interface SceneCue {
+  at: number;
+  dur: number;
+  kind: 'still' | 'clip';
+  src: string;
 }
 interface Person extends Line {
   id: string;
@@ -42,6 +50,9 @@ const room = $('room');
 const idleVideo = $<HTMLVideoElement>('idleVideo');
 const talkVideo = $<HTMLVideoElement>('talkVideo');
 const lips = [$<HTMLVideoElement>('lipA'), $<HTMLVideoElement>('lipB')];
+const cutaway = $('cutaway');
+const cutImg = $<HTMLImageElement>('cutImg');
+const cutVid = $<HTMLVideoElement>('cutVid');
 const glow = $('glow');
 const caption = $('caption');
 const phone = $('phone');
@@ -321,6 +332,52 @@ function primeLips(first?: Line, second?: Line) {
   }
 }
 
+/* ---------- Szenen zur Geschichte ---------- */
+let shownScene: SceneCue | null = null;
+const preloaded = new Set<string>();
+function preloadScene(sc: SceneCue) {
+  if (preloaded.has(sc.src)) return;
+  preloaded.add(sc.src);
+  if (sc.kind === 'still') {
+    const im = new Image();
+    im.src = sc.src;
+  } else if (!shownScene || shownScene.kind !== 'clip') {
+    cutVid.src = sc.src;
+    cutVid.load();
+  }
+}
+function showScene(sc: SceneCue | null) {
+  if (sc === shownScene) return;
+  shownScene = sc;
+  if (!sc) {
+    cutaway.classList.remove('on');
+    setTimeout(() => { if (!shownScene) cutVid.pause(); }, 700);
+    return;
+  }
+  cutaway.dataset.kind = sc.kind;
+  cutaway.style.setProperty('--dur', `${sc.dur + 1}s`);
+  // jede Szene fährt in eine andere Richtung
+  const k = Math.round(sc.at) % 4;
+  cutaway.style.setProperty('--kx', ['-2.5%', '2.5%', '-1.5%', '2%'][k]);
+  cutaway.style.setProperty('--ky', ['-1.5%', '-2%', '1.5%', '1%'][k]);
+  if (sc.kind === 'still') cutImg.src = sc.src;
+  else {
+    if (!cutVid.src.endsWith(sc.src)) cutVid.src = sc.src;
+    cutVid.currentTime = 0;
+    void cutVid.play().catch(() => {});
+  }
+  // Animation neu starten
+  cutaway.classList.remove('on');
+  void cutaway.offsetWidth;
+  cutaway.classList.add('on');
+}
+function sceneTick(line: Line, t: number) {
+  if (!line.scenes?.length) return;
+  showScene(line.scenes.find((sc) => t >= sc.at && t < sc.at + sc.dur) ?? null);
+  const next = line.scenes.find((sc) => sc.at > t && sc.at - t < 6);
+  if (next) preloadScene(next);
+}
+
 class NoClip extends Error {}
 let stopSay: (() => void) | null = null;
 let currentMedia: HTMLMediaElement = voice;
@@ -346,6 +403,7 @@ function playLine(line: Line, tok: number, next: Line | undefined, useClip: bool
         body.classList.remove('talking');
       } else talking(false);
       showCaption('');
+      showScene(null);
     };
     const done = (ok: boolean) => {
       if (finished) return;
@@ -360,6 +418,7 @@ function playLine(line: Line, tok: number, next: Line | undefined, useClip: bool
     const tick = () => {
       if (tok !== gen) return stop();
       const t = media.currentTime;
+      sceneTick(line, t);
       if (line.cues?.length) {
         const cue = line.cues.find(([s, e]) => t >= s - 0.05 && t <= e + 0.35);
         showCaption(cue ? cue[2] : '');
@@ -460,7 +519,7 @@ function askName(tok: number): Promise<Person> {
       // listen() startet synchron – zählt also noch als Tipp, wenn round() aus einem Klick kommt
       ear
         .listen({
-          onText: (t) => t && (listenText.textContent = `«${t}»`),
+          onText: (t) => t && (listenText.textContent = t === '…' ? 'Moment … ich schaue im goldenen Buch nach' : `«${t}»`),
           onLevel: (v) => listenBox.style.setProperty('--lvl', v.toFixed(2)),
           enough: (texts) => !!findPerson(texts),
         })
@@ -557,6 +616,7 @@ function endCall(withTone: boolean) {
     v.classList.remove('on');
   }
   activeLip = null;
+  showScene(null);
   talking(false);
   showCaption('');
   clearInterval(timerId);
@@ -575,16 +635,18 @@ $('hangupBtn').addEventListener('click', () => endCall(true));
    Gastgeber: Tasten, Mikrofon-Test, Schlüssel
    ====================================================================== */
 function updateEngineInfo() {
-  engineInfo.textContent =
-    ear.engine === 'scribe' ? 'ElevenLabs Scribe' : ear.engine === 'browser' ? `Browser (${ear.lang})` : 'keine – nur Antippen';
+  engineInfo.textContent = ear.engines.join(' + ') || 'keine – nur Antippen';
 }
 updateEngineInfo();
+ear.onChange(updateEngineInfo);
+// Eingebaute Spracherkennung schon beim Start im Hintergrund laden (bis zum Anruf ist sie bereit)
+setTimeout(() => void preloadLocal().catch(() => {}), 2500);
 
 async function micTest() {
   help.hidden = false;
   updateEngineInfo();
   micTestOut.textContent = 'Sag jetzt einen Namen …';
-  const r = await ear.listen({ onText: (t) => t && (micTestOut.textContent = `«${t}»`), enough: (t) => !!findPerson(t) });
+  const r = await ear.listen({ onText: (t) => t && (micTestOut.textContent = t === '…' ? 'werte aus …' : `«${t}»`), enough: (t) => !!findPerson(t) });
   const p = findPerson(r.texts);
   updateEngineInfo();
   micTestOut.textContent = p
