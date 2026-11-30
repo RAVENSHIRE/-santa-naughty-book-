@@ -199,7 +199,17 @@ body:not([data-scene='desk']) .hint, body.shaking .hint { animation: none; visib
   text-shadow: 0 2px 14px rgba(0, 0, 0, 0.85), 0 0 3px rgba(0, 0, 0, 0.9);
   pointer-events: none;
 }
-.caption span { display: inline-block; animation: capIn 0.35s var(--soft) both; }
+.caption span {
+  display: inline-block;
+  max-width: 100%;
+  padding: 0.18em 0.65em 0.24em;
+  border-radius: 0.45em;
+  /* dunkler Hintergrund, damit die Schrift auch auf dem hellen Teppich und am Beamer lesbar bleibt */
+  background: rgba(8, 10, 18, 0.58);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  animation: capIn 0.35s var(--soft) both;
+}
 @keyframes capIn { from { opacity: 0; transform: translateY(0.4em); } to { opacity: 1; transform: none; } }
 
 .call-bar { position: absolute; left: 50%; bottom: 6vh; transform: translateX(-50%); transition: opacity 0.5s, transform 0.5s var(--soft); }
