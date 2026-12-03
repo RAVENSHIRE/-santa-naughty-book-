@@ -16,12 +16,18 @@ interface Line {
   video?: string;
   /** Szenen zur Geschichte: ab Sekunde «at» für «dur» Sekunden eingeblendet */
   scenes?: SceneCue[];
+  /** Buch-Modus [von, bis]: dazwischen bleibt die Kamera im goldenen Buch (Bilder, sonst der gesprochene Satz als Buchseite) */
+  book?: [number, number];
 }
 interface SceneCue {
   at: number;
   dur: number;
-  kind: 'still' | 'clip';
-  src: string;
+  /** still = Bild mit Kamerafahrt, clip = kurzer Film, page = Titelseite im goldenen Buch */
+  kind: 'still' | 'clip' | 'page' | 'text';
+  src?: string;
+  kicker?: string;
+  title?: string;
+  sub?: string;
 }
 interface Person extends Line {
   id: string;
@@ -53,6 +59,11 @@ const lips = [$<HTMLVideoElement>('lipA'), $<HTMLVideoElement>('lipB')];
 const cutaway = $('cutaway');
 const cutImg = $<HTMLImageElement>('cutImg');
 const cutVid = $<HTMLVideoElement>('cutVid');
+const pageKicker = $('pageKicker');
+const pageTitle = $('pageTitle');
+const pageSub = $('pageSub');
+const readText = $('readText');
+const page = cutaway.querySelector<HTMLElement>('.page')!;
 const glow = $('glow');
 const caption = $('caption');
 const phone = $('phone');
@@ -336,7 +347,7 @@ function primeLips(first?: Line, second?: Line) {
 let shownScene: SceneCue | null = null;
 const preloaded = new Set<string>();
 function preloadScene(sc: SceneCue) {
-  if (preloaded.has(sc.src)) return;
+  if (!sc.src || preloaded.has(sc.src)) return;
   preloaded.add(sc.src);
   if (sc.kind === 'still') {
     const im = new Image();
@@ -346,37 +357,108 @@ function preloadScene(sc: SceneCue) {
     cutVid.load();
   }
 }
+/** Buchseite mit dem gerade gesprochenen Satz */
+const TEXT_PAGE: SceneCue = { at: 0, dur: 0, kind: 'text' };
+let readNow = '';
+function setReading(text: string) {
+  if (!text || text === readNow) return;
+  readNow = text;
+  const sp = document.createElement('span');
+  sp.textContent = text;
+  readText.replaceChildren(sp);
+  readText.style.fontSize = text.length > 170 ? '2.5vw' : text.length > 110 ? '2.9vw' : text.length > 60 ? '3.4vw' : '3.9vw';
+  readText.classList.remove('in');
+  void readText.offsetWidth;
+  readText.classList.add('in');
+}
 function showScene(sc: SceneCue | null) {
   if (sc === shownScene) return;
+  const wasOn = !!shownScene;
   shownScene = sc;
+  body.classList.toggle('reading', sc === TEXT_PAGE);
   if (!sc) {
+    // Seite blendet aus, danach fährt die Kamera aus dem Buch zurück zum Samichlaus
     cutaway.classList.remove('on');
-    setTimeout(() => { if (!shownScene) cutVid.pause(); }, 700);
+    room.classList.remove('book');
+    readNow = '';
+    setTimeout(() => { if (!shownScene) cutVid.pause(); }, 900);
     return;
   }
+  // Kamera fährt ins goldene Buch, die Seite blendet darin auf
+  room.classList.add('book');
   cutaway.dataset.kind = sc.kind;
   cutaway.style.setProperty('--dur', `${sc.dur + 1}s`);
   // jede Szene fährt in eine andere Richtung
   const k = Math.round(sc.at) % 4;
   cutaway.style.setProperty('--kx', ['-2.5%', '2.5%', '-1.5%', '2%'][k]);
   cutaway.style.setProperty('--ky', ['-1.5%', '-2%', '1.5%', '1%'][k]);
-  if (sc.kind === 'still') cutImg.src = sc.src;
+  if (sc.kind === 'page') {
+    pageKicker.textContent = sc.kicker ?? '';
+    pageTitle.textContent = sc.title ?? '';
+    pageSub.textContent = sc.sub ?? '';
+  } else if (sc.kind === 'still') cutImg.src = sc.src!;
   else {
-    if (!cutVid.src.endsWith(sc.src)) cutVid.src = sc.src;
+    if (!cutVid.src.endsWith(sc.src!)) cutVid.src = sc.src!;
     cutVid.currentTime = 0;
     void cutVid.play().catch(() => {});
   }
+  if (sc.kind === 'text') readNow = '';
+  if (wasOn) {
+    // schon im Buch: nur umblättern
+    page.classList.remove('flip');
+    void page.offsetWidth;
+    page.classList.add('flip');
+    cutaway.classList.remove('anim');
+    void cutaway.offsetWidth;
+    cutaway.classList.add('anim', 'on');
+    return;
+  }
   // Animation neu starten
-  cutaway.classList.remove('on');
+  cutaway.classList.remove('on', 'anim');
   void cutaway.offsetWidth;
-  cutaway.classList.add('on');
+  cutaway.classList.add('on', 'anim');
 }
-function sceneTick(line: Line, t: number) {
-  if (!line.scenes?.length) return;
-  showScene(line.scenes.find((sc) => t >= sc.at && t < sc.at + sc.dur) ?? null);
-  const next = line.scenes.find((sc) => sc.at > t && sc.at - t < 6);
+function sceneTick(line: Line, t: number, said = '') {
+  const inBook = !!line.book && t >= line.book[0] && t < line.book[1];
+  if (!line.scenes?.length && !inBook) return;
+  const sc = line.scenes?.find((x) => t >= x.at && t < x.at + x.dur) ?? (inBook ? TEXT_PAGE : null);
+  showScene(sc);
+  if (sc === TEXT_PAGE) setReading(said);
+  const next = line.scenes?.find((x) => x.at > t && x.at - t < 6);
   if (next) preloadScene(next);
 }
+
+/* ---------- UBS-Schlüssel auf der Mütze: folgt dem Kopf (Spur aus show.hat, 8 Werte/s) ---------- */
+const hatTracks = (show as unknown as { hat?: Record<string, [number, string][]> }).hat ?? {};
+const A64 = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_';
+const embHat = $('embHat');
+/** Lage des Emblems im Ruhebild (Prozent der Bildbreite/-höhe) */
+const HAT = { x: 45.8, y: 26.2 };
+function hatOffset(v: HTMLVideoElement): [number, number] | null {
+  const segs = hatTracks[(v.currentSrc || v.src).split('/').pop()!.slice(0, 8)];
+  if (!segs) return null;
+  for (const [t0, s] of segs) {
+    const n = s.length / 2;
+    const f = (v.currentTime - t0) * 8;
+    if (f < 0 || f > n - 1) continue;
+    const i = Math.floor(f);
+    const a = f - i;
+    const j = Math.min(i + 1, n - 1);
+    const g = (k: number, o: number) => (A64.indexOf(s[2 * k + o]) - 32) * 0.12;
+    return [g(i, 0) * (1 - a) + g(j, 0) * a, g(i, 1) * (1 - a) + g(j, 1) * a];
+  }
+  return null;
+}
+function hatLoop() {
+  requestAnimationFrame(hatLoop);
+  const v = activeLip?.classList.contains('on') ? activeLip : talkVideo.classList.contains('on') ? talkVideo : idleVideo;
+  const d = scene === 'room' && !room.classList.contains('book') ? hatOffset(v) : null;
+  if (!d) return void embHat.classList.remove('on');
+  embHat.style.left = `${HAT.x + d[0]}%`;
+  embHat.style.top = `${HAT.y + d[1]}%`;
+  embHat.classList.add('on');
+}
+requestAnimationFrame(hatLoop);
 
 class NoClip extends Error {}
 let stopSay: (() => void) | null = null;
@@ -418,11 +500,13 @@ function playLine(line: Line, tok: number, next: Line | undefined, useClip: bool
     const tick = () => {
       if (tok !== gen) return stop();
       const t = media.currentTime;
-      sceneTick(line, t);
+      let said = line.text;
       if (line.cues?.length) {
         const cue = line.cues.find(([s, e]) => t >= s - 0.05 && t <= e + 0.35);
-        showCaption(cue ? cue[2] : '');
-      } else showCaption(line.text);
+        said = cue ? cue[2] : '';
+      }
+      sceneTick(line, t, said);
+      showCaption(said);
       raf = requestAnimationFrame(tick);
     };
     media.onended = () => done(true);
@@ -704,8 +788,8 @@ addEventListener('keydown', (e) => {
     else if (micTap && listenBox.dataset.state === 'idle') micTap();
     else if (inCall) currentMedia.paused ? void currentMedia.play() : currentMedia.pause();
     else void call();
-  } else if (/^[1-8]$/.test(k) && pick) pick(people[Number(k) - 1]);
-  else if (scene === 'room' && /^[1-8]$/.test(k)) {
+  } else if (/^[1-9]$/.test(k) && pick && people[Number(k) - 1]) pick(people[Number(k) - 1]);
+  else if (scene === 'room' && /^[1-9]$/.test(k)) {
     const p = people[Number(k) - 1];
     if (p) void call(p);
   } else if (scene === 'room' && (k === 's' || k === 'S')) void call(closing);

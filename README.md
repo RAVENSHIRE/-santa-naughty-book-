@@ -29,7 +29,7 @@ Chrome oder Edge, Mikrofon erlauben, Taste **F** für Vollbild. Vorher einmal **
 | Taste | Wirkung |
 | --- | --- |
 | Leertaste | Kugel schütteln / Intro überspringen / Anruf starten / Pause |
-| 1–8 | Geschichte direkt abspielen – oder, während er zuhört: diesen Namen wählen |
+| 1–7 | Geschichte direkt abspielen – oder, während er zuhört: diesen Namen wählen |
 | S | Schlusswort |
 | M | Mikrofon testen (zeigt, was erkannt wurde) |
 | K | ElevenLabs-Schlüssel für die Spracherkennung (optional) |
@@ -48,6 +48,7 @@ Neu bauen mit `npm run build:single`.
 
 | Version | Stand | Fester Link (ändert sich nie) |
 | --- | --- | --- |
+| **V5** (3.12.) | Geschichten laufen im goldenen Buch (Titelseite, Bilder, gesprochener Satz als Buchseite), Samichlaus nur am Anfang/Ende im Bild; UBS-Schlüssel auf Mütze und Buch; Intro: «Ho ho ho» schon auf dem Schlitten, ohne Laufszene; 7 Personen, Schlusswort mit Rentier-Passage. | (Link folgt nach dem Hochladen) |
 | **V4** (30.11.) | Intro lippensynchron mit sauberem Ton, eingebaute Spracherkennung, 27 Szenen zu den Geschichten, alles 1080p. Commit `dce4091`. | https://rawcdn.githack.com/RAVENSHIRE/-santa-naughty-book-/dce4091c10b5170139566cf42cf8488ab3af26f2/demo/samichlaus-hotline.html |
 | **MVP 1** (30.11.) | Miniatur-Figur, Stimme Callum, Geschichten lippensynchron mit Untertiteln, Anruf mit Namenserkennung. Commit `238c4e6`. | https://rawcdn.githack.com/RAVENSHIRE/-santa-naughty-book-/238c4e6481762498e74633b869f22fa101fbb928/demo/samichlaus-hotline.html |
 

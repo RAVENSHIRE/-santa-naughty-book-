@@ -8,7 +8,7 @@
   }
  },
  "intro": {
-  "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/04b75360-3624-45a5-93dc-f694b2e9ec43.mp4",
+  "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/e8bd7c37-cabe-4eba-92b6-5f61334db523.mp4",
   "voice": "",
   "voiceDelay": 0,
   "videoVolume": 1.0,
@@ -256,23 +256,35 @@
    "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/3fdce85e-b761-4230-852c-54a549f26272.mp4",
    "scenes": [
     {
+     "at": 1.15,
+     "dur": 5.0,
+     "kind": "page",
+     "kicker": "Akte Nr. 1",
+     "title": "Roger",
+     "sub": "Der sparsame Superbanker"
+    },
+    {
      "at": 17.12,
-     "dur": 5.5,
+     "dur": 8.5,
      "kind": "still",
      "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/2e7849be-9e48-4317-938c-56ee83f514b1.jpg"
     },
     {
      "at": 29.56,
-     "dur": 5.5,
+     "dur": 8.5,
      "kind": "still",
      "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/3b3565d1-0d86-4f65-b153-c742967b81aa.jpg"
     },
     {
      "at": 43.32,
-     "dur": 5.0,
+     "dur": 7.0,
      "kind": "clip",
      "src": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261130_162550_f7837abb-c735-457a-a80e-7621d5ee1baf.mp4"
     }
+   ],
+   "book": [
+    1.15,
+    81.72
    ]
   },
   {
@@ -449,23 +461,35 @@
    "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/b8136d65-52a3-4b9b-8408-5172d1410f00.mp4",
    "scenes": [
     {
+     "at": 1.15,
+     "dur": 5.0,
+     "kind": "page",
+     "kicker": "Akte Nr. 2",
+     "title": "Sandro",
+     "sub": "Die UBS-Familiendynastie"
+    },
+    {
      "at": 19.94,
-     "dur": 5.5,
+     "dur": 8.5,
      "kind": "still",
      "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/07616079-8be2-41d5-b00c-3abe636226e8.jpg"
     },
     {
      "at": 44.46,
-     "dur": 5.0,
+     "dur": 7.0,
      "kind": "clip",
      "src": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261130_162549_b9a62d25-2e76-41b3-b15e-fe50b4610ce5.mp4"
     },
     {
      "at": 85.1,
-     "dur": 5.5,
+     "dur": 8.5,
      "kind": "still",
      "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/1ce01948-0645-49e8-81f5-bade3ca8c5d8.jpg"
     }
+   ],
+   "book": [
+    1.15,
+    133.74
    ]
   },
   {
@@ -650,23 +674,35 @@
    "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/1a334a4f-29ec-4fde-8158-05d091a7b4f8.mp4",
    "scenes": [
     {
+     "at": 1.28,
+     "dur": 5.0,
+     "kind": "page",
+     "kicker": "Akte Nr. 3",
+     "title": "Pavel",
+     "sub": "Der Aargauer Macho mit Maserati"
+    },
+    {
      "at": 14.64,
-     "dur": 5.5,
+     "dur": 8.5,
      "kind": "still",
      "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/c2442901-baf4-4124-8f0c-a8d9088930ef.jpg"
     },
     {
      "at": 51.38,
-     "dur": 5.0,
+     "dur": 7.0,
      "kind": "clip",
      "src": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261130_162548_17756e57-8ee9-4f3d-afa7-62c6abbe61cf.mp4"
     },
     {
      "at": 70.94,
-     "dur": 5.5,
+     "dur": 8.5,
      "kind": "still",
      "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/235c6249-3d1b-4e76-9c99-7ce12891580f.jpg"
     }
+   ],
+   "book": [
+    1.28,
+    137.44
    ]
   },
   {
@@ -879,23 +915,35 @@
    "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/c621b602-06f0-4ced-9035-12184498d00e.mp4",
    "scenes": [
     {
+     "at": 1.15,
+     "dur": 5.0,
+     "kind": "page",
+     "kicker": "Akte Nr. 4",
+     "title": "Simon",
+     "sub": "Der enttarnte Geheimagent auf der Vespa"
+    },
+    {
      "at": 7.44,
-     "dur": 5.5,
+     "dur": 8.5,
      "kind": "still",
      "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/0b6cf0f9-17ea-49e2-8b39-70e42e3a74bb.jpg"
     },
     {
      "at": 46.54,
-     "dur": 5.5,
+     "dur": 8.5,
      "kind": "still",
      "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/2c0f6aa9-23db-4456-a6e4-89db17824158.jpg"
     },
     {
      "at": 98.18,
-     "dur": 5.0,
+     "dur": 7.0,
      "kind": "clip",
      "src": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261130_162548_abf9c369-0078-41e0-a5d7-e2c3c79b437e.mp4"
     }
+   ],
+   "book": [
+    1.15,
+    122.84
    ]
   },
   {
@@ -1025,23 +1073,35 @@
    "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/fd10fb95-8acc-4637-bf0d-ee506fc4f51e.mp4",
    "scenes": [
     {
+     "at": 1.34,
+     "dur": 5.0,
+     "kind": "page",
+     "kicker": "Akte Nr. 5",
+     "title": "Nicola",
+     "sub": "Der UBS-Lebensretter"
+    },
+    {
      "at": 13.6,
-     "dur": 5.5,
+     "dur": 8.5,
      "kind": "still",
      "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/7d2e8a53-1df1-439f-b78c-2581ff33fad8.jpg"
     },
     {
      "at": 31.22,
-     "dur": 5.5,
+     "dur": 8.5,
      "kind": "still",
      "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/d1ebf84f-1958-424f-bd5b-ec72e7317510.jpg"
     },
     {
      "at": 48.44,
-     "dur": 5.0,
+     "dur": 7.0,
      "kind": "clip",
      "src": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261130_162554_ca951451-d8aa-46b3-9c2a-e03223462694.mp4"
     }
+   ],
+   "book": [
+    1.34,
+    85.16
    ]
   },
   {
@@ -1207,23 +1267,35 @@
    "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/b2611a9e-aeee-4ab1-ab64-6ed7650b386e.mp4",
    "scenes": [
     {
+     "at": 1.41,
+     "dur": 5.0,
+     "kind": "page",
+     "kicker": "Akte Nr. 6",
+     "title": "Matthias",
+     "sub": "Der charmante Zahlenkönig"
+    },
+    {
      "at": 24.14,
-     "dur": 5.5,
+     "dur": 8.5,
      "kind": "still",
      "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/541a14e5-3157-44d9-9a49-1e94ee9e1b71.jpg"
     },
     {
      "at": 38.4,
-     "dur": 5.0,
+     "dur": 7.0,
      "kind": "clip",
      "src": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261130_162550_b8c42155-a8e4-46e6-a406-5e6e73c2be0b.mp4"
     },
     {
      "at": 63.96,
-     "dur": 5.5,
+     "dur": 8.5,
      "kind": "still",
      "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/b1f0e214-a905-4c6c-a6a1-1e1967a3a975.jpg"
     }
+   ],
+   "book": [
+    1.41,
+    103.22
    ]
   },
   {
@@ -1379,283 +1451,41 @@
    "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/4f8fbfb8-35e6-4f99-826d-31d794e8c06b.mp4",
    "scenes": [
     {
-     "at": 29.62,
+     "at": 1.15,
      "dur": 5.0,
+     "kind": "page",
+     "kicker": "Akte Nr. 7",
+     "title": "Thomas",
+     "sub": "Der Vielflieger"
+    },
+    {
+     "at": 29.62,
+     "dur": 7.0,
      "kind": "clip",
      "src": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261130_162942_50c659b0-2487-4f8a-8163-35d5437b9cfe.mp4"
     },
     {
      "at": 39.8,
-     "dur": 5.5,
+     "dur": 8.5,
      "kind": "still",
      "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/55668dbf-e933-440e-880d-00542760f0f2.jpg"
     },
     {
      "at": 84.32,
-     "dur": 5.5,
+     "dur": 8.5,
      "kind": "still",
      "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/991918b3-795e-49bf-9537-2de891c0f290.jpg"
     }
-   ]
-  },
-  {
-   "id": "diego",
-   "name": "Diego",
-   "names": [
-    "Diego",
-    "Djego"
    ],
-   "title": "Der Chef, der seinen Chefposten verloren hat",
-   "audio": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261127_221640_ec5dc63c-05e5-4252-a972-01cb729388e1.mp3",
-   "text": "Und nun kommen wir zum Höhepunkt des heutigen Abends. Zu unserem Chef! Lieber Diego! Du bist der Zweitjüngste im Team. Intelligent, sympathisch, kompetent und offenbar bei allen beliebt. Der Samichlaus hat wirklich intensiv nach deinen Schwächen gesucht und bis auf eine Sache nichts gefunden! Dazu komme ich aber später. Das ist natürlich höchst verdächtig. Entweder bist du tatsächlich so perfekt … Oder du hast deine Personalakte bei der UBS so gründlich bereinigt, dass selbst die Compliance nichts mehr findet! Aber eines ist sicher: Wer in so jungen Jahren bereits Chef von diesem Haufen geworden ist, muss entweder aussergewöhnlich talentiert sein … Oder beim Stellenentscheid ist damals etwas gewaltig schiefgelaufen! Sportlich warst du jedenfalls schon immer! Als talentierter Innenverteidiger beim FC Seuzach in der 2. Liga warst du mit deiner Körpergrösse eine gefürchtete Waffe in der Defensive. Die gegnerischen Stürmer hatten vermutlich mehr Angst vor dir als unsere Kunden vor einer negativen Börsenperformance! Und man sieht dir noch heute an, dass du ein Sportler bist. Tennis, Fahrradfahren und neuerdings sogar Schöppelen gehören zu deinen Freizeitbeschäftigungen. Wobei wir auf das Schöppelen gleich noch zurückkommen. Aber Diego, bei aller Führungsstärke und sportlichen Disziplin: Deine private Agenda hast du offenbar überhaupt nicht im Griff! Deine Sixfull-Buebe würden nämlich liebend gerne wieder einmal mit dir nach Ibiza reisen. Aber einen gemeinsamen Termin mit dir zu finden, ist inzwischen schwieriger als eine Privataudienz beim Papst! Die Jungs fragen sich wahrscheinlich schon, ob sie für einen Termin bei dir zuerst ein Mandat abschliessen müssen. Diego, jetzt mal im Ernst: Dein iPhone hat doch auch eine Kalenderfunktion! Wobei … wenn man sein Handy auf Ibiza verliert, so wie du damals, nützt natürlich auch der beste Kalender nichts! Doch dieses Jahr hat sich in deinem Leben etwas Entscheidendes verändert. Du bist vor wenigen Tagen Vater einer kleinen Tochter geworden – Solean! Dazu gratuliert dir der Samichlaus von Herzen. Allerdings frage ich mich, ob du dir wirklich bewusst bist, was du da angerichtet hast. Jetzt hast du zu Hause eine neue Chefin, die das Sagen hat. Bei deiner Tochter funktionieren weder Mitarbeitergespräche noch Zielvereinbarungen. Und wenn sie nachts um drei eine Eskalation meldet, hilft dir auch kein Vaterschaftsurlaub mehr! Du wirst bald feststellen: Ein Team von Bankern zu führen, ist ein Kinderspiel. Denn deine neue Chefin wird dich Dinge lehren, die in keinem UBS-Führungsseminar vorkommen. Haushalt, Krisenmanagement und bedingungslose Unterordnung! Früher hast du beim FC Seuzach gegnerische Stürmer gestoppt. Heute versuchst du nachts um drei, den Milchfluss zu organisieren! Lieber Diego, geniesse deine letzten Jahre als vermeintlicher Chef. Denn zu Hause hast du die Führungsposition bereits verloren! Und was deine Sixfull-Buebe betrifft: Die nächste Ibiza-Reise kannst du vorläufig vergessen. Dein neues All-inclusive-Resort heisst Kinderzimmer – mit 24-Stunden-Service und ohne Happy Hour!",
-   "cues": [
-    [
-     0.0,
-     3.18,
-     "Und nun kommen wir zum Höhepunkt des heutigen Abends."
-    ],
-    [
-     3.72,
-     4.62,
-     "Zu unserem Chef!"
-    ],
-    [
-     5.02,
-     5.92,
-     "Lieber Diego!"
-    ],
-    [
-     6.12,
-     7.88,
-     "Du bist der Zweitjüngste im Team."
-    ],
-    [
-     8.5,
-     13.46,
-     "Intelligent, sympathisch, kompetent und offenbar bei allen beliebt."
-    ],
-    [
-     13.94,
-     20.44,
-     "Der Samichlaus hat wirklich intensiv nach deinen Schwächen gesucht und bis auf eine Sache nichts gefunden!"
-    ],
-    [
-     21.16,
-     22.8,
-     "Dazu komme ich aber später."
-    ],
-    [
-     23.2,
-     25.3,
-     "Das ist natürlich höchst verdächtig."
-    ],
-    [
-     25.56,
-     28.06,
-     "Entweder bist du tatsächlich so perfekt …"
-    ],
-    [
-     28.06,
-     36.3,
-     "Oder du hast deine Personalakte bei der UBS so gründlich bereinigt, dass selbst die Compliance nichts mehr findet!"
-    ],
-    [
-     36.76,
-     38.1,
-     "Aber eines ist sicher:"
-    ],
-    [
-     38.7,
-     45.96,
-     "Wer in so jungen Jahren bereits Chef von diesem Haufen geworden ist, muss entweder aussergewöhnlich talentiert sein …"
-    ],
-    [
-     45.96,
-     50.08,
-     "Oder beim Stellenentscheid ist damals etwas gewaltig schiefgelaufen!"
-    ],
-    [
-     51.24,
-     53.46,
-     "Sportlich warst du jedenfalls schon immer!"
-    ],
-    [
-     53.46,
-     63.34,
-     "Als talentierter Innenverteidiger beim FC Seuzach in der 2. Liga warst du mit deiner Körpergrösse eine gefürchtete Waffe in der Defensive."
-    ],
-    [
-     63.74,
-     70.08,
-     "Die gegnerischen Stürmer hatten vermutlich mehr Angst vor dir als unsere Kunden vor einer negativen Börsenperformance!"
-    ],
-    [
-     71.52,
-     74.44,
-     "Und man sieht dir noch heute an, dass du ein Sportler bist."
-    ],
-    [
-     74.8,
-     81.04,
-     "Tennis, Fahrradfahren und neuerdings sogar Schöppelen gehören zu deinen Freizeitbeschäftigungen."
-    ],
-    [
-     81.04,
-     83.92,
-     "Wobei wir auf das Schöppelen gleich noch zurückkommen."
-    ],
-    [
-     84.32,
-     88.14,
-     "Aber Diego, bei aller Führungsstärke und sportlichen Disziplin:"
-    ],
-    [
-     88.74,
-     92.28,
-     "Deine private Agenda hast du offenbar überhaupt nicht im Griff!"
-    ],
-    [
-     92.72,
-     98.12,
-     "Deine Sixfull-Buebe würden nämlich liebend gerne wieder einmal mit dir nach Ibiza reisen."
-    ],
-    [
-     98.46,
-     105.28,
-     "Aber einen gemeinsamen Termin mit dir zu finden, ist inzwischen schwieriger als eine Privataudienz beim Papst!"
-    ],
-    [
-     105.58,
-     111.7,
-     "Die Jungs fragen sich wahrscheinlich schon, ob sie für einen Termin bei dir zuerst ein Mandat abschliessen müssen."
-    ],
-    [
-     112.14,
-     113.66,
-     "Diego, jetzt mal im Ernst:"
-    ],
-    [
-     114.06,
-     116.62,
-     "Dein iPhone hat doch auch eine Kalenderfunktion!"
-    ],
-    [
-     117.08,
-     124.46,
-     "Wobei … wenn man sein Handy auf Ibiza verliert, so wie du damals, nützt natürlich auch der beste Kalender nichts!"
-    ],
-    [
-     124.94,
-     128.82,
-     "Doch dieses Jahr hat sich in deinem Leben etwas Entscheidendes verändert."
-    ],
-    [
-     129.46,
-     133.96,
-     "Du bist vor wenigen Tagen Vater einer kleinen Tochter geworden – Solean!"
-    ],
-    [
-     133.96,
-     137.1,
-     "Dazu gratuliert dir der Samichlaus von Herzen."
-    ],
-    [
-     137.5,
-     142.38,
-     "Allerdings frage ich mich, ob du dir wirklich bewusst bist, was du da angerichtet hast."
-    ],
-    [
-     143.02,
-     146.6,
-     "Jetzt hast du zu Hause eine neue Chefin, die das Sagen hat."
-    ],
-    [
-     146.98,
-     152.18,
-     "Bei deiner Tochter funktionieren weder Mitarbeitergespräche noch Zielvereinbarungen."
-    ],
-    [
-     152.58,
-     158.28,
-     "Und wenn sie nachts um drei eine Eskalation meldet, hilft dir auch kein Vaterschaftsurlaub mehr!"
-    ],
-    [
-     158.62,
-     159.88,
-     "Du wirst bald feststellen:"
-    ],
-    [
-     160.38,
-     163.42,
-     "Ein Team von Bankern zu führen, ist ein Kinderspiel."
-    ],
-    [
-     163.94,
-     169.58,
-     "Denn deine neue Chefin wird dich Dinge lehren, die in keinem UBS-Führungsseminar vorkommen."
-    ],
-    [
-     170.0,
-     174.26,
-     "Haushalt, Krisenmanagement und bedingungslose Unterordnung!"
-    ],
-    [
-     174.68,
-     178.38,
-     "Früher hast du beim FC Seuzach gegnerische Stürmer gestoppt."
-    ],
-    [
-     178.88,
-     182.5,
-     "Heute versuchst du nachts um drei, den Milchfluss zu organisieren!"
-    ],
-    [
-     182.88,
-     186.9,
-     "Lieber Diego, geniesse deine letzten Jahre als vermeintlicher Chef."
-    ],
-    [
-     187.4,
-     190.62,
-     "Denn zu Hause hast du die Führungsposition bereits verloren!"
-    ],
-    [
-     190.62,
-     196.68,
-     "Und was deine Sixfull-Buebe betrifft: Die nächste Ibiza-Reise kannst du vorläufig vergessen."
-    ],
-    [
-     197.14,
-     204.5,
-     "Dein neues All-inclusive-Resort heisst Kinderzimmer – mit 24-Stunden-Service und ohne Happy Hour!"
-    ]
-   ],
-   "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/30322747-2456-41e5-9144-060267a5fc01.mp4",
-   "scenes": [
-    {
-     "at": 53.66,
-     "dur": 5.5,
-     "kind": "still",
-     "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/fdb8ddf6-15f8-4c10-a51d-f14757b44f3a.jpg"
-    },
-    {
-     "at": 92.92,
-     "dur": 5.5,
-     "kind": "still",
-     "src": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261130_154247_95d6d071-5b30-40e3-87ce-d46b5223e345.png"
-    },
-    {
-     "at": 129.66,
-     "dur": 5.0,
-     "kind": "clip",
-     "src": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261130_162943_8f40f6d3-237b-45d2-ab2c-6844a69a3736.mp4"
-    }
+   "book": [
+    1.15,
+    123.68
    ]
   }
  ],
  "closing": {
-  "audio": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261127_221640_40516174-9316-47bc-8b06-9557d82b638c.mp3",
-  "text": "So, meine lieben UBS-Sünder! Ich habe mein goldenes Buch geschlossen. Und ich muss sagen: Was für ein Team! Wir haben einen Sparfuchs mit einem riesigen Ego. Einen Banker, der gleich seine ganze Familie bei der UBS untergebracht hat. Einen Aargauer Macho mit Maserati und weissen Socken. Einen stillen Geheimnisträger. Einen Gesundheitspapst mit Sanitäterausbildung. Einen charmanten Zahlenkönig. Einen Vielflieger, dessen Privatleben selbst für den Nachrichtendienst ein Rätsel wäre. Und einen jungen Chef, der gerade gelernt hat, dass die wahre Macht nicht im Büro, sondern im Kinderzimmer liegt. Wenn das keine schlagkräftige Truppe ist! Aber halt! Da fehlt noch etwas! Der Samichlaus hat nämlich noch einige weitere Namen in seinem goldenen Buch stehen. Und diese Menschen haben etwas gemeinsam: Sie müssen tagtäglich dafür sorgen, dass die acht zuvor erwähnten Spezialisten nicht vollkommen im Chaos versinken! Es ist die sehr geschätzte ImmoPartnerin «Suzi», der Riskmanager «Gaetano», die BEM «Jenny» und die bezaubernde Assistentin Sandy sowie weitere Wegbegleiter und Fachkräfte. Nennen wir Sie heute einfachheitshalber Assistenten. Ihr Assistenten seid es, die im Hintergrund die Fäden zusammenhaltet. Ihr organisiert, koordiniert, kontrolliert, unterstützt und verzweifelt an den Aufträgen und Pendenzen! Denn während die Kollegen Kundenberater fleissig Geschäfte abschliessen, grosse Reden schwingen und sich gegenseitig ihre Performancezahlen um die Ohren hauen, sorgt Ihr dafür, dass der Laden überhaupt funktioniert und nicht auseinander fliegt! Ohne euch wäre das Team Zürich Nord ungefähr so erfolgreich wie ein Maserati ohne Motor! Ihr haltet den Beratern den Rücken frei. Ihr entlastet, wo immer es geht. Ihr denkt mit, springt ein, löst Probleme und sorgt dafür, dass aus guten Ideen auch tatsächlich gute Resultate werden. Und seien wir ehrlich: Manchmal müsst ihr wahrscheinlich sogar Probleme lösen, von denen die Berater noch gar nicht wissen, dass sie sie selbst verursacht haben! Der Samichlaus hat deshalb eine klare Botschaft: Ihr Assistenten seid keine Nebendarsteller. Ihr seid ein entscheidender Teil dieses Erfolgs! Dank euch ist aus diesem Team eine beinahe unschlagbare Truppe geworden. Und dafür habt ihr ein ganz besonders dickes Lob verdient! Eigentlich sogar einen Extrabonus! Und deshalb hat er heute eine ganz besondere Entscheidung getroffen: Die acht Beraterkollegen werden euch heute Abend eine Runde spendieren! Und Roger … Du brauchst jetzt gar nicht erst nach einem Rabattcode zu suchen! Aber jetzt einmal ganz ohne Spass: Bei allen Macken, Eigenheiten und kleinen Verrücktheiten seid ihr ein grossartiges Team. Jeder bringt seine eigenen Stärken mit. Und genau diese Mischung macht euch aus. Der Samichlaus wünscht euch weiterhin viel Erfolg, Gesundheit und vor allem genügend Humor, um auch 2027 gemeinsam durchzustehen. Und jetzt habe ich nur noch eine letzte Bitte: Lasst uns endlich essen! Denn ich habe gehört, es gibt Fondue Chinoise. Ho, ho, ho! Der Samichlaus wünscht euch eine fröhliche Weihnachtszeit!",
+  "audio": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/25922ffb-d934-40b9-a78e-32bc15f41144.mp4",
+  "text": "So, meine lieben UBS-Sünder! Ich habe mein goldenes Buch geschlossen. Und ich muss sagen: Was für ein Team! Wir haben einen Sparfuchs mit einem riesigen Ego. Einen Banker, der gleich seine ganze Familie bei der UBS untergebracht hat. Einen Aargauer Macho mit Maserati und weissen Socken. Einen stillen Geheimnisträger. Einen Gesundheitspapst mit Sanitäterausbildung. Einen charmanten Zahlenkönig. Einen Vielflieger, dessen Privatleben selbst für den Nachrichtendienst ein Rätsel wäre. Und euer Chef? Tja … der hat sich bereits verabschiedet. Aber ein Rentier hat mir geflüstert, dass ihr bald eine neue Führung bekommt. Und im Team wird schon eifrig gerätselt: Wird es diesmal eine Frau? Und ist eine Frau überhaupt bereit für so einen wilden Haufen? Der Samichlaus sagt: Die Frage ist eher, ob dieser Haufen bereit ist für sie! Wenn das keine schlagkräftige Truppe ist! Aber halt! Da fehlt noch etwas! Der Samichlaus hat nämlich noch einige weitere Namen in seinem goldenen Buch stehen. Und diese Menschen haben etwas gemeinsam: Sie müssen tagtäglich dafür sorgen, dass die zuvor erwähnten Spezialisten nicht vollkommen im Chaos versinken! Es ist die sehr geschätzte ImmoPartnerin «Suzi», der Riskmanager «Gaetano», die BEM «Jenny» und die bezaubernde Assistentin Sandy sowie weitere Wegbegleiter und Fachkräfte. Nennen wir Sie heute einfachheitshalber Assistenten. Ihr Assistenten seid es, die im Hintergrund die Fäden zusammenhaltet. Ihr organisiert, koordiniert, kontrolliert, unterstützt und verzweifelt an den Aufträgen und Pendenzen! Denn während die Kollegen Kundenberater fleissig Geschäfte abschliessen, grosse Reden schwingen und sich gegenseitig ihre Performancezahlen um die Ohren hauen, sorgt Ihr dafür, dass der Laden überhaupt funktioniert und nicht auseinander fliegt! Ohne euch wäre das Team Zürich Nord ungefähr so erfolgreich wie ein Maserati ohne Motor! Ihr haltet den Beratern den Rücken frei. Ihr entlastet, wo immer es geht. Ihr denkt mit, springt ein, löst Probleme und sorgt dafür, dass aus guten Ideen auch tatsächlich gute Resultate werden. Und seien wir ehrlich: Manchmal müsst ihr wahrscheinlich sogar Probleme lösen, von denen die Berater noch gar nicht wissen, dass sie sie selbst verursacht haben! Der Samichlaus hat deshalb eine klare Botschaft: Ihr Assistenten seid keine Nebendarsteller. Ihr seid ein entscheidender Teil dieses Erfolgs! Dank euch ist aus diesem Team eine beinahe unschlagbare Truppe geworden. Und dafür habt ihr ein ganz besonders dickes Lob verdient! Eigentlich sogar einen Extrabonus! Und deshalb hat er heute eine ganz besondere Entscheidung getroffen: Die Beraterkollegen werden euch heute Abend eine Runde spendieren! Und Roger … Du brauchst jetzt gar nicht erst nach einem Rabattcode zu suchen! Aber jetzt einmal ganz ohne Spass: Bei allen Macken, Eigenheiten und kleinen Verrücktheiten seid ihr ein grossartiges Team. Jeder bringt seine eigenen Stärken mit. Und genau diese Mischung macht euch aus. Der Samichlaus wünscht euch weiterhin viel Erfolg, Gesundheit und vor allem genügend Humor, um auch 2027 gemeinsam durchzustehen. Und jetzt habe ich nur noch eine letzte Bitte: Lasst uns endlich essen! Denn ich habe gehört, es gibt Fondue Chinoise. Ho, ho, ho! Der Samichlaus wünscht euch eine fröhliche Weihnachtszeit!",
   "cues": [
    [
     0.28,
@@ -1713,216 +1543,373 @@
     "Einen Vielflieger, dessen Privatleben selbst für den Nachrichtendienst ein Rätsel wäre."
    ],
    [
-    30.46,
-    37.42,
-    "Und einen jungen Chef, der gerade gelernt hat, dass die wahre Macht nicht im Büro, sondern im Kinderzimmer liegt."
+    30.8,
+    34.58,
+    "Und euer Chef? Tja … der hat sich bereits verabschiedet."
    ],
    [
-    37.88,
-    40.12,
+    34.92,
+    38.72,
+    "Aber ein Rentier hat mir geflüstert, dass ihr bald eine neue Führung bekommt."
+   ],
+   [
+    39.48,
+    43.6,
+    "Und im Team wird schon eifrig gerätselt: Wird es diesmal eine Frau?"
+   ],
+   [
+    44.22,
+    47.42,
+    "Und ist eine Frau überhaupt bereit für so einen wilden Haufen?"
+   ],
+   [
+    47.92,
+    52.58,
+    "Der Samichlaus sagt: Die Frage ist eher, ob dieser Haufen bereit ist für sie!"
+   ],
+   [
+    53.15,
+    55.39,
     "Wenn das keine schlagkräftige Truppe ist!"
    ],
    [
-    40.58,
-    41.48,
+    55.85,
+    56.75,
     "Aber halt!"
    ],
    [
-    41.54,
-    42.5,
+    56.81,
+    57.77,
     "Da fehlt noch etwas!"
    ],
    [
-    43.1,
-    47.48,
+    58.37,
+    62.75,
     "Der Samichlaus hat nämlich noch einige weitere Namen in seinem goldenen Buch stehen."
    ],
    [
-    47.48,
-    50.1,
+    62.75,
+    65.37,
     "Und diese Menschen haben etwas gemeinsam:"
    ],
    [
-    50.1,
-    57.62,
-    "Sie müssen tagtäglich dafür sorgen, dass die acht zuvor erwähnten Spezialisten nicht vollkommen im Chaos versinken!"
+    65.37,
+    72.61,
+    "Sie müssen tagtäglich dafür sorgen, dass die zuvor erwähnten Spezialisten nicht vollkommen im Chaos versinken!"
    ],
    [
-    58.44,
-    70.26,
+    73.43,
+    85.25,
     "Es ist die sehr geschätzte ImmoPartnerin «Suzi», der Riskmanager «Gaetano», die BEM «Jenny» und die bezaubernde Assistentin Sandy sowie weitere Wegbegleiter und Fachkräfte."
    ],
    [
-    70.82,
-    73.84,
+    85.81,
+    88.83,
     "Nennen wir Sie heute einfachheitshalber Assistenten."
    ],
    [
-    74.4,
-    78.54,
+    89.39,
+    93.53,
     "Ihr Assistenten seid es, die im Hintergrund die Fäden zusammenhaltet."
    ],
    [
-    78.54,
-    86.08,
+    93.53,
+    101.07,
     "Ihr organisiert, koordiniert, kontrolliert, unterstützt und verzweifelt an den Aufträgen und Pendenzen!"
    ],
    [
-    86.66,
-    99.74,
+    101.65,
+    114.73,
     "Denn während die Kollegen Kundenberater fleissig Geschäfte abschliessen, grosse Reden schwingen und sich gegenseitig ihre Performancezahlen um die Ohren hauen, sorgt Ihr dafür, dass der Laden überhaupt funktioniert und nicht auseinander fliegt!"
    ],
    [
-    101.34,
-    107.42,
+    116.33,
+    122.41,
     "Ohne euch wäre das Team Zürich Nord ungefähr so erfolgreich wie ein Maserati ohne Motor!"
    ],
    [
-    107.42,
-    110.2,
+    122.41,
+    125.19,
     "Ihr haltet den Beratern den Rücken frei."
    ],
    [
-    110.74,
-    112.52,
+    125.73,
+    127.51,
     "Ihr entlastet, wo immer es geht."
    ],
    [
-    113.22,
-    121.24,
+    128.21,
+    136.23,
     "Ihr denkt mit, springt ein, löst Probleme und sorgt dafür, dass aus guten Ideen auch tatsächlich gute Resultate werden."
    ],
    [
-    121.88,
-    122.84,
+    136.87,
+    137.83,
     "Und seien wir ehrlich:"
    ],
    [
-    123.56,
-    130.74,
+    138.55,
+    145.73,
     "Manchmal müsst ihr wahrscheinlich sogar Probleme lösen, von denen die Berater noch gar nicht wissen, dass sie sie selbst verursacht haben!"
    ],
    [
-    131.42,
-    134.06,
+    146.41,
+    149.05,
     "Der Samichlaus hat deshalb eine klare Botschaft:"
    ],
    [
-    134.06,
-    136.96,
+    149.05,
+    151.95,
     "Ihr Assistenten seid keine Nebendarsteller."
    ],
    [
-    137.5,
-    140.08,
+    152.49,
+    155.07,
     "Ihr seid ein entscheidender Teil dieses Erfolgs!"
    ],
    [
-    140.62,
-    144.9,
+    155.61,
+    159.89,
     "Dank euch ist aus diesem Team eine beinahe unschlagbare Truppe geworden."
    ],
    [
-    145.52,
-    148.72,
+    160.51,
+    163.71,
     "Und dafür habt ihr ein ganz besonders dickes Lob verdient!"
    ],
    [
-    149.28,
-    150.5,
+    164.27,
+    165.49,
     "Eigentlich sogar einen Extrabonus!"
    ],
    [
-    152.02,
-    155.08,
+    167.01,
+    170.07,
     "Und deshalb hat er heute eine ganz besondere Entscheidung getroffen:"
    ],
    [
-    155.82,
-    159.58,
-    "Die acht Beraterkollegen werden euch heute Abend eine Runde spendieren!"
+    170.81,
+    174.31,
+    "Die Beraterkollegen werden euch heute Abend eine Runde spendieren!"
    ],
    [
-    159.58,
-    160.78,
+    174.31,
+    175.51,
     "Und Roger …"
    ],
    [
-    161.46,
-    164.48,
+    176.19,
+    179.21,
     "Du brauchst jetzt gar nicht erst nach einem Rabattcode zu suchen!"
    ],
    [
-    165.26,
-    166.66,
+    180.0,
+    181.39,
     "Aber jetzt einmal ganz ohne Spass:"
    ],
    [
-    167.82,
-    173.32,
+    182.56,
+    188.06,
     "Bei allen Macken, Eigenheiten und kleinen Verrücktheiten seid ihr ein grossartiges Team."
    ],
    [
-    174.04,
-    176.08,
+    188.77,
+    190.81,
     "Jeder bringt seine eigenen Stärken mit."
    ],
    [
-    176.56,
-    178.7,
+    191.3,
+    193.44,
     "Und genau diese Mischung macht euch aus."
    ],
    [
-    179.48,
-    188.78,
+    194.21,
+    203.51,
     "Der Samichlaus wünscht euch weiterhin viel Erfolg, Gesundheit und vor allem genügend Humor, um auch 2027 gemeinsam durchzustehen."
    ],
    [
-    188.78,
-    191.34,
+    203.51,
+    206.07,
     "Und jetzt habe ich nur noch eine letzte Bitte:"
    ],
    [
-    192.34,
-    193.52,
+    207.07,
+    208.25,
     "Lasst uns endlich essen!"
    ],
    [
-    194.14,
-    196.42,
+    208.88,
+    211.15,
     "Denn ich habe gehört, es gibt Fondue Chinoise."
    ],
    [
-    196.98,
-    197.9,
+    211.71,
+    212.63,
     "Ho, ho, ho!"
    ],
    [
-    198.54,
-    201.64,
+    213.27,
+    216.38,
     "Der Samichlaus wünscht euch eine fröhliche Weihnachtszeit!"
    ]
   ],
-  "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/f371c609-b60b-4b5f-afe2-2e1ab0fe64ad.mp4",
+  "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/25922ffb-d934-40b9-a78e-32bc15f41144.mp4",
   "scenes": [
    {
     "at": 7.32,
-    "dur": 5.5,
+    "dur": 8.5,
     "kind": "still",
     "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/5db44978-ca71-4935-b1c2-562b58621a9c.jpg"
    },
    {
-    "at": 71.02,
-    "dur": 5.5,
+    "at": 30.0,
+    "dur": 23.8,
+    "kind": "page",
+    "fixed": true,
+    "kicker": "Streng geheim",
+    "title": "Neue Führung gesucht",
+    "sub": "Ein Rentier hat geflüstert …"
+   },
+   {
+    "at": 86.01,
+    "dur": 8.5,
     "kind": "still",
     "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/1984a809-321b-42e3-b63a-fc4d812d4783.jpg"
    },
    {
-    "at": 194.34,
-    "dur": 5.0,
+    "at": 209.08,
+    "dur": 7.0,
     "kind": "clip",
     "src": "https://d8j0ntlcm91z4.cloudfront.net/user_3Lp2ZXJTZwN4xeFPGrAjLd5x39F/hf_20261130_162942_9f96c061-b9fb-453e-803f-1694ad401b1c.mp4"
    }
+  ],
+  "book": [
+   6.82,
+   208.48
+  ]
+ },
+ "hat": {
+  "89e69a60": [
+   [
+    0,
+    "ggggjplriYjbjgjajajejajajejaiYjbjbiYjdjojjjajYjdjgjijdiYiYjgjjjdiYjdjijijgjejbjajijijajejijdjijbjijejakljejbjljdjdjojbjbjgjdjYiVjYiViXiViXiViXiViX"
+   ]
+  ],
+  "0127fdd3": [
+   [
+    0,
+    "ggggjplriYjbjgjajajejajajejaiYjbjbiYjdjojjjajYjdjgjgjdiYiYjgjjjdiYjdjijijgjejbja"
+   ]
+  ],
+  "d8be1ab9": [
+   [
+    0,
+    "ggggjplriYjbjgjajajejajajejaiYjbjbiYjdjojjjajYjdjgjijdiYiYjgjjjdiYjdjijijgjejbjajijijaje"
+   ]
+  ],
+  "c47b6960": [
+   [
+    0,
+    "ggggjplriYjbjgjajajejajajejaiYjbjbiYjdjojjjajYjdjgjijdiYiYjgjjjdiYjdjijijgjejbjajijijaje"
+   ]
+  ],
+  "097a6b54": [
+   [
+    0,
+    "ggggjplriYjbjgjajajejajajejaiYjbjbiYjdjojjjajYjdjgjgjdiYiYjgjj"
+   ]
+  ],
+  "df27fb14": [
+   [
+    0,
+    "gggggggggggggggggggggggggggggegegegegegegegegggggggghihihiiiijjljlimioiohohohohohohohohohohohohohohohmhlhihghehehegegehggbheiigdheijgdgehigegdhggegdhghegehgggge"
+   ]
+  ],
+  "a47472b9": [
+   [
+    0,
+    "ggggjplriYjbjgjajajejajajejaiYjbjbiYjdjojjjajYjdjgjijdiYiYjgjjjdiYjdjijijgjejbjajijijajejijdjijbjijejakljejbjljdjdjojbjbjgjdjYiVjYiViXiViXiViXiViXiViXiXjbhggggg"
+   ]
+  ],
+  "3fdce85e": [
+   [
+    0,
+    "ggggjplriYjbjgjajajejajajejaiYjbjbiYjdjojjjajY"
+   ],
+   [
+    80.1,
+    "ggggggggjplriYjbjgjajajejajajejaiYjbjbiYjdjojjjajYjdjgjgjdiYiYjgjjjdiYjdjijijgjejbjajijijajejijdjijbjijejaklje"
+   ]
+  ],
+  "b8136d65": [
+   [
+    0,
+    "ggggjplriYjbjgjajajejajajejaiYjbjbiYjdjojjjajY"
+   ],
+   [
+    132.1,
+    "jdiYiajbjbiYjgjojgjYjajejijgjbiYjbjjjijbiYjejjjijgjejajdjjjejbjijgjdjijbjmjajdjmjbjejljbjgjm"
+   ]
+  ],
+  "1a334a4f": [
+   [
+    0,
+    "ggggjplriYjbjgjajajejajajejaiYjbjbiYjdjojjjajY"
+   ],
+   [
+    135.8,
+    "jajejijdjijbjijejakljejbjljdjdjojbjbjgjdjYiVjYiViXiViXiViXiViXiViXiXjbhggggggggghil0jbjajgjdja"
+   ]
+  ],
+  "c621b602": [
+   [
+    0,
+    "ggggjplriYjbjgjajajejajajejaiYjbjbiYjdjojjjajY"
+   ],
+   [
+    121.2,
+    "jgjdjajejbiajdjbiYjajbjajajljmjdjYjbjgjijeiaiYjejljejajajgjjjgjejdjajgjljbjbjjjdjgjejdjjjYjgjjjbjjjgjajljijYjgjejbiViXiXiViXiXiXiXiViXiViXiXjaiggggggggggglxjgiY"
+   ]
+  ],
+  "fd10fb95": [
+   [
+    0,
+    "ggggjplriYjbjgjajajejajajejaiYjbjbiYjdjojjjajY"
+   ],
+   [
+    83.6,
+    "jdiYiYjgjjjdiYjdjijijgjejbjajijijajejijdjijbjijejakljejbjljdjdjojbjbjgjdjYiVjYiViXiViXiViXiViXiViXiXjbhggggggggghil0jbjajgjdjajejbiajdjbiYjajbjajajljmjdjYjbjgjijeiaiYjejljeja"
+   ]
+  ],
+  "b2611a9e": [
+   [
+    0,
+    "ggggjplriYjbjgjajajejajajejaiYjbjbiYjdjojjjajYjd"
+   ],
+   [
+    101.6,
+    "jdiajbjdiYiajbjbiYjgjojgjYjajejijgjbiYjbjjjijbiYjejjjijgjejajdjjjejbjijgjd"
+   ]
+  ],
+  "4f8fbfb8": [
+   [
+    0,
+    "ggggjplriYjbjgjajajejajajejaiYjbjbiYjdjojjjajY"
+   ],
+   [
+    122.1,
+    "jbiYjajbjajajljmjdjYjbjgjijeiaiYjejljejajajgjjjgjejdjajgjljbjbjjjdjgjejdjjjYjgjjjbjjjgjajljijYjgjejbiViXiX"
+   ]
+  ],
+  "25922ffb": [
+   [
+    0,
+    "ggggjplriYjbjgjajajejajajejaiYjbjbiYjdjojjjajYjdjgjijdiYiYjgjjjdiYjdjijijgjejbjajijijajejijdjijbjijejakljejbjljdjdjojbjbjgjdjYiVjYiViX"
+   ],
+   [
+    206.9,
+    "iajdjbiYjajbjajajljmjdjYjbjgjijeiaiYjejljejajajgjjjgjejdjajgjljbjbjjjdjgjejdjjjYjgjjjbjjjgjajljijYjgjejbiVjYiXiViXiXiXiXiViXiViXiXjaiggggggggggglxjgiYjejejajd"
+   ]
   ]
  }
 }
