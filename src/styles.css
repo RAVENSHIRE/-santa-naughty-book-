@@ -125,7 +125,7 @@ body[data-scene='intro']:not(.rolling) #desk { opacity: 1; }
 }
 
 /* ---------- Stube ---------- */
-#room { overflow: hidden; }
+#room { overflow: hidden; background: #0a1220 center / cover no-repeat; }
 #room > video { transition: transform 1.8s var(--soft); }
 /* Ankommen: von etwas näher sanft zurückziehen */
 #room.arrive > video { transform: scale(1.06); transition: none; }

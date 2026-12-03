@@ -209,6 +209,11 @@ async function shakeGlobe() {
   introVideo.muted = true;
   introVideo.currentTime = 0;
   introVideo.play().then(() => { if (scene === 'desk') introVideo.pause(); }, () => {});
+  // iPhone: auch die Stuben-Videos im Tipp einmal anwerfen, sonst bleiben sie später schwarz
+  for (const v of [idleVideo, talkVideo]) {
+    v.muted = true;
+    v.play().then(() => { if (scene !== 'room') v.pause(); }, () => {});
+  }
   await sleep(1500);
   if (scene !== 'desk') return;
   // Licht zurücknehmen, damit das Bild genau ins erste Filmbild übergeht
@@ -239,6 +244,10 @@ function startIntro() {
   if (v.requestVideoFrameCallback) v.requestVideoFrameCallback(roll);
   else introVideo.addEventListener('playing', () => setTimeout(roll, 60), { once: true });
   setTimeout(roll, 1500);
+  // startet der Film nicht (iPhone im Stromsparmodus, langsames Netz) → nach 5 s direkt in die Stube
+  let started = false;
+  introVideo.addEventListener('playing', () => (started = true), { once: true });
+  setTimeout(() => { if (scene === 'intro' && !started && introVideo.currentTime < 0.3) void enterRoom(); }, 5000);
   void introVideo.play().catch(() => {
     // Ton blockiert → stumm weiter, Stimme kommt trotzdem
     introVideo.muted = true;
@@ -259,10 +268,15 @@ $('skipIntro').addEventListener('click', () => void enterRoom());
 idleVideo.src = show.room.idle;
 talkVideo.src = show.room.talk;
 idleVideo.poster = talkVideo.poster = show.room.poster;
+// Standbild der Stube als Hintergrund – falls ein Video (iPhone) nicht startet, ist es nie schwarz
+room.style.backgroundImage = `url("${show.room.poster}")`;
 let entering = false;
 async function enterRoom() {
   if (scene === 'room' || entering) return;
   entering = true;
+  // noch im Tipp (Überspringen): Stuben-Videos sofort anwerfen – das iPhone erlaubt es nur jetzt
+  void idleVideo.play().catch(() => {});
+  void talkVideo.play().catch(() => {});
   introVoice.onended = null;
   introVoice.pause();
   if (scene === 'intro') {
